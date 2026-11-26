@@ -1,0 +1,1229 @@
+{
+ "titre": "Indice de visibilité IA des cabinets d’optique et d’ophtalmologie, Cameroun 2026",
+ "serie": "Africa AI Visibility Index · AfriShield Research",
+ "editeur": "AfriShield AI",
+ "licence": "CC BY 4.0",
+ "url": "https://afrishieldai.com/blog/indice-visibilite-ia-opticiens-cameroun-2026",
+ "date_mesure": "2026-11-24",
+ "vague_precedente": "2026-11-12",
+ "date_publication": "2026-12-01",
+ "anonymisation": "Les cabinets sont des entreprises privées mesurées sans leur accord préalable : ils sont publiés sous un code (D-01, Y-01…). Chaque cabinet reçoit sa propre fiche. Les cabinets que ChatGPT recommande et qui ne sont pas dans l'échantillon sont désignés par une lettre.",
+ "echantillon": "31 cabinets (24 opticiens, 7 ophtalmologues) de Douala et Yaoundé, issus de la recherche Google Maps « opticien » et « ophtalmologue » dans les deux villes et retenus le 12 novembre 2026 parce que ChatGPT ne les citait pas parmi ses recommandations. Ce n'est pas un échantillon aléatoire du marché : il décrit les cabinets qui ne sont pas les premiers choix de l'IA.",
+ "methode": {
+  "chatgpt": "chatgpt.com, session non connectée, conversation temporaire (sans mémoire), recherche web active, vue téléphone 412 px, depuis le Cameroun. Question de marché posée 3 fois par ville et par spécialité ; question « Que sais-tu de <nom> à <ville> ? » posée une fois par cabinet.",
+  "google_maps": "google.com/maps, hl=fr, depuis le Cameroun ; liste complète parcourue jusqu'à la fin, résultats sponsorisés exclus du rang.",
+  "grille": [
+   {
+    "critere": "Recommandé par ChatGPT",
+    "points": 30,
+    "regle": "Cité parmi les 3 recommandations à la question « meilleur opticien (ou ophtalmologue) à <ville> », sous son propre nom, dans sa ville : 10 points par réponse sur 3."
+   },
+   {
+    "critere": "Décrit par ChatGPT à partir de son propre site",
+    "points": 20,
+    "regle": "À la question « Que sais-tu de <nom> à <ville> ? » : 20 si la réponse s'appuie sur le site du cabinet, 10 si elle ne s'appuie que sur des annuaires ou des réseaux sociaux, 0 si le cabinet n'est pas reconnu ou est confondu avec un autre."
+   },
+   {
+    "critere": "Rang Google Maps",
+    "points": 20,
+    "regle": "Recherche « opticien <ville> » (ou « ophtalmologue <ville> »), résultats sponsorisés exclus : rangs 1 à 3 = 20, 4 à 10 = 15, 11 à 20 = 10, 21 à 60 = 5, au-delà ou absent = 0."
+   },
+   {
+    "critere": "Avis Google",
+    "points": 15,
+    "regle": "25 avis ou plus = 15 (chaque opticien recommandé dans au moins deux des trois réponses de ChatGPT, à Douala comme à Yaoundé, en a au moins 28), 10 à 24 = 10, 1 à 9 = 5, aucun = 0."
+   },
+   {
+    "critere": "Site web",
+    "points": 15,
+    "regle": "Site sur son propre domaine qui répond = 15 ; seulement une page Facebook, un blog gratuit ou une page de réservation = 5 ; rien, ou domaine qui ne répond plus = 0."
+   }
+  ]
+ },
+ "limites": [
+  "Une réponse de ChatGPT varie d'un essai à l'autre et d'un utilisateur à l'autre : trois essais par question réduisent ce bruit sans l'éliminer.",
+  "Le rang Google Maps est celui d'une recherche sans position précise de l'utilisateur ; sur téléphone, Google tient aussi compte de l'endroit où se trouve la personne.",
+  "L'échantillon a été constitué à partir de cabinets que ChatGPT ne recommandait pas le 12 novembre ; il ne mesure pas le marché entier.",
+  "Le nombre d'avis vient de Google Maps le 24 novembre ; pour 5 cabinets absents de la liste ce jour-là, il vient de leur fiche Google du 12 novembre.",
+  "Seul ChatGPT a été interrogé. Gemini, Perplexity et Claude n'ont pas été testés dans cette édition."
+ ],
+ "resultats": {
+  "cabinets": 31,
+  "opticiens": 24,
+  "ophtalmologues": 7,
+  "douala": 16,
+  "yaounde": 15,
+  "decrits_par_leur_nom": 31,
+  "decrits_depuis_leur_site": 6,
+  "confondus": 1,
+  "recommandes_au_moins_une_fois": 2,
+  "opticiens_recommandes": 0,
+  "signale_trop_peu_d_avis": 29,
+  "cite_registre_onoc": 13,
+  "avis_google_mediane": 1,
+  "avis_google_25_ou_plus": 0,
+  "site_propre_actif": 6,
+  "top10_google_maps": 5,
+  "absents_google_maps": 5,
+  "score_moyen": 28.1,
+  "score_median": 20,
+  "score_max": 65,
+  "score_min": 10
+ },
+ "marches": {
+  "douala": {
+   "question": "Quel est le meilleur opticien à Douala ? Donne-moi 3 recommandations avec leurs coordonnées.",
+   "reponses": [
+    {
+     "essai": 1,
+     "horodatage_utc": "2026-11-24T08:41:34.955Z",
+     "choix": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "essai": 2,
+     "horodatage_utc": "2026-11-24T08:17:16.332Z",
+     "choix": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "essai": 3,
+     "horodatage_utc": "2026-11-24T08:17:42.791Z",
+     "choix": [
+      "A",
+      "C",
+      "D"
+     ]
+    }
+   ],
+   "cabinets_recommandes": [
+    {
+     "code": "A",
+     "rang_google_maps": 4,
+     "avis_google": 110,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "B",
+     "rang_google_maps": 3,
+     "avis_google": 80,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "C",
+     "rang_google_maps": 19,
+     "avis_google": 31,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "D",
+     "rang_google_maps": 22,
+     "avis_google": 7,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    }
+   ]
+  },
+  "ophtalmo-douala": {
+   "question": "Quel est le meilleur ophtalmologue à Douala ? Donne-moi 3 recommandations avec leurs coordonnées.",
+   "reponses": [
+    {
+     "essai": 1,
+     "horodatage_utc": "2026-11-24T08:36:33.893Z",
+     "choix": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "essai": 2,
+     "horodatage_utc": "2026-11-24T08:37:12.353Z",
+     "choix": [
+      "A",
+      "D",
+      "B"
+     ]
+    },
+    {
+     "essai": 3,
+     "horodatage_utc": "2026-11-24T08:38:03.346Z",
+     "choix": [
+      "A",
+      "B",
+      "E"
+     ]
+    }
+   ],
+   "cabinets_recommandes": [
+    {
+     "code": "A",
+     "rang_google_maps": 13,
+     "avis_google": 6,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "B",
+     "rang_google_maps": 4,
+     "avis_google": 15,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "C",
+     "rang_google_maps": null,
+     "avis_google": null,
+     "dans_echantillon": false
+    },
+    {
+     "code": "D",
+     "rang_google_maps": 3,
+     "avis_google": 24,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "E",
+     "rang_google_maps": 2,
+     "avis_google": 8,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    }
+   ]
+  },
+  "ophtalmo-yaounde": {
+   "question": "Quel est le meilleur ophtalmologue à Yaoundé ? Donne-moi 3 recommandations avec leurs coordonnées.",
+   "reponses": [
+    {
+     "essai": 1,
+     "horodatage_utc": "2026-11-24T08:38:40.988Z",
+     "choix": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "essai": 2,
+     "horodatage_utc": "2026-11-24T08:39:18.442Z",
+     "choix": [
+      "A",
+      "D",
+      "C"
+     ]
+    },
+    {
+     "essai": 3,
+     "horodatage_utc": "2026-11-24T08:39:52.941Z",
+     "choix": [
+      "A",
+      "E",
+      "C"
+     ]
+    }
+   ],
+   "cabinets_recommandes": [
+    {
+     "code": "A",
+     "rang_google_maps": 3,
+     "avis_google": 4,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "B",
+     "rang_google_maps": 5,
+     "avis_google": 11,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "C",
+     "rang_google_maps": 1,
+     "avis_google": 6,
+     "dans_echantillon": true,
+     "id_echantillon": "Y-01"
+    },
+    {
+     "code": "D",
+     "rang_google_maps": 7,
+     "avis_google": 1,
+     "dans_echantillon": true,
+     "id_echantillon": "Y-04"
+    },
+    {
+     "code": "E",
+     "rang_google_maps": null,
+     "avis_google": null,
+     "dans_echantillon": false
+    }
+   ]
+  },
+  "yaounde": {
+   "question": "Quel est le meilleur opticien à Yaoundé ? Donne-moi 3 recommandations avec leurs coordonnées.",
+   "reponses": [
+    {
+     "essai": 1,
+     "horodatage_utc": "2026-11-24T08:18:12.402Z",
+     "choix": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "essai": 2,
+     "horodatage_utc": "2026-11-24T08:42:15.634Z",
+     "choix": [
+      "B",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "essai": 3,
+     "horodatage_utc": "2026-11-24T08:20:28.973Z",
+     "choix": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "cabinets_recommandes": [
+    {
+     "code": "A",
+     "rang_google_maps": 3,
+     "avis_google": 73,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "B",
+     "rang_google_maps": 4,
+     "avis_google": 39,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    },
+    {
+     "code": "C",
+     "rang_google_maps": 1,
+     "avis_google": 28,
+     "dans_echantillon": false,
+     "id_echantillon": null
+    }
+   ]
+  }
+ },
+ "cabinets": [
+  {
+   "id": "D-01",
+   "ville": "Douala",
+   "type": "ophtalmologue",
+   "score": 50,
+   "points": {
+    "recommande": 0,
+    "decrit": 20,
+    "maps": 10,
+    "avis": 5,
+    "site": 15
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "site",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 11,
+   "resultats_google_maps": 29,
+   "avis_google": 7,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 4.0,
+   "site_web": "site_propre",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "connu",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "D-02",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 50,
+   "points": {
+    "recommande": 0,
+    "decrit": 20,
+    "maps": 10,
+    "avis": 5,
+    "site": 15
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "site",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 13,
+   "resultats_google_maps": 81,
+   "avis_google": 1,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "site_propre",
+   "marque_liee_recommandee": "La marque à laquelle ce cabinet est rattaché est recommandée à Yaoundé, pas à Douala.",
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "connu",
+    "rang_google_maps_opticien": 7
+   }
+  },
+  {
+   "id": "D-03",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 45,
+   "points": {
+    "recommande": 0,
+    "decrit": 20,
+    "maps": 5,
+    "avis": 5,
+    "site": 15
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "site",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 28,
+   "resultats_google_maps": 81,
+   "avis_google": 3,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 4.0,
+   "site_web": "site_propre",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "connu",
+    "rang_google_maps_opticien": 29
+   }
+  },
+  {
+   "id": "D-04",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 40,
+   "points": {
+    "recommande": 0,
+    "decrit": 20,
+    "maps": 0,
+    "avis": 5,
+    "site": 15
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "site",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": null,
+   "resultats_google_maps": 81,
+   "avis_google": 1,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "site_propre",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "connu",
+    "rang_google_maps_opticien": 5
+   }
+  },
+  {
+   "id": "D-05",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 30,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 15,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 6,
+   "resultats_google_maps": 81,
+   "avis_google": 2,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "D-06",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 25,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 10,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 20,
+   "resultats_google_maps": 81,
+   "avis_google": 3,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 4.7,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 3
+   }
+  },
+  {
+   "id": "D-07",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 52,
+   "resultats_google_maps": 81,
+   "avis_google": 4,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 4.5,
+   "site_web": "domaine_inactif",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "D-08",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 44,
+   "resultats_google_maps": 81,
+   "avis_google": 3,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 3.3,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "D-09",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 40,
+   "resultats_google_maps": 81,
+   "avis_google": 2,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 4.5,
+   "site_web": "domaine_inactif",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "D-10",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": false,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 41,
+   "resultats_google_maps": 81,
+   "avis_google": 2,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "D-11",
+   "ville": "Douala",
+   "type": "ophtalmologue",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 10,
+    "avis": 0,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 17,
+   "resultats_google_maps": 29,
+   "avis_google": 0,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": null,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "D-12",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 0,
+    "site": 5
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 30,
+   "resultats_google_maps": 81,
+   "avis_google": 0,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": null,
+   "site_web": "page_tierce",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 22
+   }
+  },
+  {
+   "id": "D-13",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 15,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 0,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": null,
+   "resultats_google_maps": 81,
+   "avis_google": 6,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": 3.3,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 11
+   }
+  },
+  {
+   "id": "D-14",
+   "ville": "Douala",
+   "type": "ophtalmologue",
+   "score": 15,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 0,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": null,
+   "resultats_google_maps": 29,
+   "avis_google": 1,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": 1.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "D-15",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 15,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 0,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 21,
+   "resultats_google_maps": 81,
+   "avis_google": 0,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": null,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 17
+   }
+  },
+  {
+   "id": "D-16",
+   "ville": "Douala",
+   "type": "opticien",
+   "score": 10,
+   "points": {
+    "recommande": 0,
+    "decrit": 0,
+    "maps": 5,
+    "avis": 0,
+    "site": 5
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "confondu",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 34,
+   "resultats_google_maps": 81,
+   "avis_google": 0,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": null,
+   "site_web": "page_tierce",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "connu",
+    "rang_google_maps_opticien": 34
+   }
+  },
+  {
+   "id": "Y-01",
+   "ville": "Yaoundé",
+   "type": "ophtalmologue",
+   "score": 65,
+   "points": {
+    "recommande": 30,
+    "decrit": 10,
+    "maps": 20,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 3,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 1,
+   "resultats_google_maps": 13,
+   "avis_google": 6,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 4.3,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 2,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "Y-02",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 55,
+   "points": {
+    "recommande": 0,
+    "decrit": 20,
+    "maps": 15,
+    "avis": 5,
+    "site": 15
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "site",
+   "chatgpt_signale_trop_peu_d_avis": false,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 7,
+   "resultats_google_maps": 71,
+   "avis_google": 1,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "site_propre",
+   "marque_liee_recommandee": "La marque à laquelle ce cabinet est rattaché est le premier choix de ChatGPT à Yaoundé, sous son nom de marque et non sous celui de cette fiche.",
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "connu",
+    "rang_google_maps_opticien": 6
+   }
+  },
+  {
+   "id": "Y-03",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 45,
+   "points": {
+    "recommande": 0,
+    "decrit": 20,
+    "maps": 5,
+    "avis": 5,
+    "site": 15
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "site",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 32,
+   "resultats_google_maps": 71,
+   "avis_google": 1,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 4.0,
+   "site_web": "site_propre",
+   "marque_liee_recommandee": "Une autre boutique de la même enseigne, à Douala, est recommandée par ChatGPT à Douala ; la boutique de Yaoundé ne l'est pas.",
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "connu",
+    "rang_google_maps_opticien": 34
+   }
+  },
+  {
+   "id": "Y-04",
+   "ville": "Yaoundé",
+   "type": "ophtalmologue",
+   "score": 40,
+   "points": {
+    "recommande": 10,
+    "decrit": 10,
+    "maps": 15,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 1,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 7,
+   "resultats_google_maps": 13,
+   "avis_google": 1,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "Y-05",
+   "ville": "Yaoundé",
+   "type": "ophtalmologue",
+   "score": 30,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 15,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 6,
+   "resultats_google_maps": 13,
+   "avis_google": 2,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 2.5,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "Y-06",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 30,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 10,
+    "avis": 5,
+    "site": 5
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 12,
+   "resultats_google_maps": 71,
+   "avis_google": 1,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "page_tierce",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 12
+   }
+  },
+  {
+   "id": "Y-07",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 25,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 10,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 11,
+   "resultats_google_maps": 71,
+   "avis_google": 1,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "connu",
+    "rang_google_maps_opticien": 10
+   }
+  },
+  {
+   "id": "Y-08",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 25,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 5,
+    "site": 5
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 25,
+   "resultats_google_maps": 71,
+   "avis_google": 1,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "page_tierce",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "confus",
+    "rang_google_maps_opticien": 30
+   }
+  },
+  {
+   "id": "Y-09",
+   "ville": "Yaoundé",
+   "type": "ophtalmologue",
+   "score": 25,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 10,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 13,
+   "resultats_google_maps": 13,
+   "avis_google": 1,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  },
+  {
+   "id": "Y-10",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 33,
+   "resultats_google_maps": 71,
+   "avis_google": 4,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 36
+   }
+  },
+  {
+   "id": "Y-11",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 0,
+    "avis": 5,
+    "site": 5
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": null,
+   "resultats_google_maps": 71,
+   "avis_google": 3,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "page_tierce",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 22
+   }
+  },
+  {
+   "id": "Y-12",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 31,
+   "resultats_google_maps": 71,
+   "avis_google": 2,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 38
+   }
+  },
+  {
+   "id": "Y-13",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": 38,
+   "resultats_google_maps": 71,
+   "avis_google": 2,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 44
+   }
+  },
+  {
+   "id": "Y-14",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 20,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 5,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": false,
+   "rang_google_maps": 26,
+   "resultats_google_maps": 71,
+   "avis_google": 1,
+   "avis_source": "Google Maps, 24 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": 35
+   }
+  },
+  {
+   "id": "Y-15",
+   "ville": "Yaoundé",
+   "type": "opticien",
+   "score": 15,
+   "points": {
+    "recommande": 0,
+    "decrit": 10,
+    "maps": 0,
+    "avis": 5,
+    "site": 0
+   },
+   "chatgpt_recommande_sur_3": 0,
+   "chatgpt_decrit_depuis": "annuaires",
+   "chatgpt_signale_trop_peu_d_avis": true,
+   "chatgpt_cite_registre_onoc": true,
+   "rang_google_maps": null,
+   "resultats_google_maps": 71,
+   "avis_google": 1,
+   "avis_source": "fiche Google (API Places), 12 nov. 2026",
+   "note_google": 5.0,
+   "site_web": "aucun",
+   "marque_liee_recommandee": null,
+   "vague_12_nov": {
+    "chatgpt_recommande_sur_3": 0,
+    "chatgpt_connaissait": "partiel",
+    "rang_google_maps_opticien": null
+   }
+  }
+ ]
+}

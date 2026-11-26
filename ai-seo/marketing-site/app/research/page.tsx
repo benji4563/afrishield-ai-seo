@@ -56,6 +56,20 @@ type Study = {
 
 const STUDIES: Study[] = [
   {
+    slug: 'indice-visibilite-ia-opticiens-cameroun-2026',
+    series: 'Africa AI Visibility Index · Santé',
+    title: 'Indice de visibilité IA des opticiens, Cameroun 2026',
+    lang: 'FR',
+    date: '1er décembre 2026',
+    sample: '31 cabinets d’optique et d’ophtalmologie de Douala et Yaoundé, mesurés le 24 novembre 2026 (première vague le 12 novembre). Anonymisés.',
+    finding:
+      'ChatGPT décrit les 31 cabinets par leur nom, mais n’en recommande que 2, et aucun des 24 opticiens. Pour 29 sur 31, il signale que les avis sont trop peu nombreux. Score moyen : 28,1 sur 100.',
+    datasets: [
+      { label: 'Données (JSON)', href: '/data/indice-visibilite-ia-opticiens-cameroun-2026-12.json' },
+      { label: 'Données (CSV)', href: '/data/indice-visibilite-ia-opticiens-cameroun-2026-12.csv' },
+    ],
+  },
+  {
     slug: 'africa-safari-hotel-ai-visibility-index-2026',
     series: 'Africa AI Visibility Index · Hospitality',
     title: 'Africa Safari & Hotel AI Visibility Index, pilot edition',
@@ -111,14 +125,14 @@ const STUDIES: Study[] = [
 
 const UPCOMING = [
   {
-    month: 'December 2026',
-    title: 'Clinic AI Visibility Index, Cameroon',
-    body: 'Opticians in Douala and Yaoundé: which practices ChatGPT and Google Maps actually recommend, and which they only know by name.',
-  },
-  {
     month: 'January 2027',
     title: 'Baromètre IA Nigeria',
     body: 'Thirty of Nigeria’s largest organisations, measured on the same eight-point grid as the Cameroon edition, so the two can be compared directly.',
+  },
+  {
+    month: 'February 2027',
+    title: 'Five-city study, wave 3, and the first AI Recommendation Tracker',
+    body: 'The same nine searches in Nairobi, Lagos, Accra, Johannesburg and Arusha, plus three months of fixed buyer questions put to ChatGPT, Gemini, Perplexity and Claude.',
   },
 ];
 

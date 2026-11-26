@@ -69,6 +69,50 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'indice-visibilite-ia-opticiens-cameroun-2026',
+    title:
+      'Indice de visibilité IA des opticiens au Cameroun 2026 : connus de ChatGPT, rarement recommandés',
+    cardTitle: 'Indice de visibilité IA des opticiens, Cameroun 2026',
+    metaTitle: 'Visibilité IA des opticiens au Cameroun',
+    description:
+      'Nous avons mesuré 31 cabinets d’optique et d’ophtalmologie de Douala et Yaoundé. ChatGPT les décrit tous par leur nom, mais n’en recommande que 2. Données ouvertes.',
+    lede:
+      'Le 24 novembre 2026, AfriShield Research a interrogé ChatGPT et Google Maps sur 31 cabinets d’optique et d’ophtalmologie de Douala et Yaoundé. ChatGPT les décrit tous les 31 par leur nom, mais n’en recommande que 2, deux ophtalmologues, et aucun des 24 opticiens. Pour 29 cabinets sur 31, il signale de lui-même que les avis sont trop peu nombreux. Score moyen : 28,1 sur 100.',
+    lang: 'fr',
+    category: 'Original research',
+    published: '2026-12-01',
+    modified: '2026-12-01',
+    readingMinutes: 11,
+    primaryKeyword: 'visibilité ia opticiens cameroun',
+    image: {
+      src: '/images/blog-indice-visibilite-ia-opticiens-cameroun-2026.webp',
+      alt: 'Deux mains tiennent une monture de lunettes noire devant un mur de présentation garni d’autres montures, dans une boutique d’optique.',
+    },
+    linkedin: `Demandez à ChatGPT ce qu’il sait de votre cabinet d’optique. Il connaît votre adresse, votre quartier, votre téléphone, parfois même votre numéro d’inscription à l’Ordre.
+
+Maintenant, demandez-lui le meilleur opticien de votre ville. Sans dire votre nom.
+
+C’est la deuxième question que pose un patient. Nous l’avons posée trois fois par ville, à Douala et à Yaoundé, et nous avons mesuré 31 cabinets d’optique et d’ophtalmologie le 24 novembre 2026.
+
+ChatGPT décrit les 31 cabinets par leur nom.
+Il n’en recommande que 2, deux ophtalmologues.
+Aucun des 24 opticiens n’est recommandé sous son propre nom.
+Pour 29 cabinets sur 31, il écrit lui-même que les avis sont trop peu nombreux pour juger.
+Les opticiens qu’il recommande ont entre 28 et 110 avis Google. La médiane de notre échantillon : 1 avis.
+
+C’est un peu comme un recruteur qui a lu votre CV en entier, qui en récite les dates, et qui appelle quand même quelqu’un d’autre.
+
+Nous avouons avoir appelé cela un Indice alors qu’il s’agit de 31 cabinets. Tableur des Opticiens sonnait moins bien.
+
+Les données anonymisées sont ouvertes, sous licence CC BY 4.0, avec la grille de notation complète.
+
+https://afrishieldai.com/blog/indice-visibilite-ia-opticiens-cameroun-2026
+
+#Optique #Cameroun #Douala #Yaounde #VisibiliteIA
+
+Si ChatGPT connaît déjà votre numéro d’inscription, il ne lui manque que vos avis. Le recruteur a lu le CV ; il attend les références.`,
+  },
+  {
     slug: 'seo-for-safari-companies-in-tanzania',
     title: 'SEO for Safari Companies in Tanzania: What Our Arusha and Moshi Audits Found',
     cardTitle: 'SEO for safari companies in Tanzania',
