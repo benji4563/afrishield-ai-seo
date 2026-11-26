@@ -62,6 +62,7 @@ reconcile.
 | visibilité ia pour espace de coworking à yaoundé | NICHE — coworking × Yaoundé × FR | `/blog/visibilite-ia-coworking-yaounde` | 2026-11-20 | Live |
 | ai visibility for opticians in lagos | NICHE — clinics × Lagos | `/blog/ai-visibility-for-opticians-in-lagos` | 2026-11-23 | Live |
 | seo for safari companies in tanzania | NICHE — hospitality × Arusha/Tanzania | `/blog/seo-for-safari-companies-in-tanzania` | 2026-11-24 | Live |
+| visibilité ia opticiens cameroun | NICHE — clinics × Douala/Yaoundé × own data (research) | `/blog/indice-visibilite-ia-opticiens-cameroun-2026` | 2026-12-01 | Prepared, awaiting Ben |
 
 ## Deliberately not targeted
 
