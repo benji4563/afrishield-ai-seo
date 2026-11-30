@@ -48,7 +48,7 @@ export function Nav() {
                 href={link.href}
                 data-cta-location="navigation"
                 data-cta-target={link.label.toLowerCase()}
-                className="font-mono text-label uppercase text-white/60 transition-colors hover:text-white"
+                className="text-[14px] font-medium text-white/70 transition-colors hover:text-white"
               >
                 {link.label}
               </Link>
@@ -104,7 +104,7 @@ export function Nav() {
                 data-cta-location="navigation"
                 data-cta-target={link.label.toLowerCase()}
                   onClick={() => setOpen(false)}
-                  className="font-mono text-label uppercase text-white/70"
+                  className="text-[16px] font-medium text-white/80"
                 >
                   {link.label}
                 </Link>

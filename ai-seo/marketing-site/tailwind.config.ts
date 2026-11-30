@@ -77,6 +77,10 @@ const config: Config = {
           from: { strokeDashoffset: 'var(--dash)' },
           to: { strokeDashoffset: '0' },
         },
+        'signal-draw': {
+          from: { strokeDashoffset: '34' },
+          to: { strokeDashoffset: '0' },
+        },
         'rise-in': {
           from: { opacity: '0', transform: 'translateY(14px)' },
           to: { opacity: '1', transform: 'translateY(0)' },
@@ -86,6 +90,8 @@ const config: Config = {
         'marquee-left': 'marquee-left 42s linear infinite',
         'marquee-right': 'marquee-right 42s linear infinite',
         'node-pulse': 'node-pulse 3.2s ease-in-out infinite',
+        // Answer Card connector: draws once after the hero settles, then holds.
+        'signal-draw': 'signal-draw 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.5s both',
         'rise-in': 'rise-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both',
         // Runs once on load, then holds. The global reduced-motion rule cuts it
         // to ~0ms, which lands straight on the final scale(1) frame.

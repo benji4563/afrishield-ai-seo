@@ -1,11 +1,13 @@
+import { NicheIcon } from '@/components/home/Artefacts';
+
 /** The verticals in the GEO plan agreed on 2026-11-18, in priority order. */
 const SECTORS = [
-  'Eye clinics & opticians',
-  'Private clinics',
-  'Hotels & lodges',
-  'Safari operators',
-  'Spas & salons',
-  'Coworking spaces',
+  { name: 'Eye clinics & opticians', icon: 'eye' },
+  { name: 'Private clinics', icon: 'clinic' },
+  { name: 'Hotels & lodges', icon: 'bed' },
+  { name: 'Safari operators', icon: 'binoculars' },
+  { name: 'Spas & salons', icon: 'spa' },
+  { name: 'Coworking spaces', icon: 'desk' },
 ];
 
 export function TrustStrip() {
@@ -13,13 +15,17 @@ export function TrustStrip() {
     <div className="border-y border-ink/10 bg-white py-9 text-ink">
       <div className="container-page">
         <div className="container-inner">
-          <p className="text-center font-mono text-label uppercase text-ink/45">
+          <p className="text-center text-small font-medium text-ink/55">
             Built for service businesses that get found or get forgotten
           </p>
           <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
             {SECTORS.map((sector) => (
-              <li key={sector} className="font-display text-[15px] font-semibold text-ink/60">
-                {sector}
+              <li
+                key={sector.name}
+                className="flex items-center gap-2.5 font-display text-[15px] font-semibold text-ink/65"
+              >
+                <NicheIcon name={sector.icon} className="h-6 w-6 shrink-0 text-green-600" />
+                {sector.name}
               </li>
             ))}
           </ul>

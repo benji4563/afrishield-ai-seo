@@ -45,7 +45,7 @@ export function CookieBanner() {
   };
 
   const button =
-    'inline-flex h-10 items-center justify-center px-4 font-mono text-[11.5px] font-medium uppercase tracking-[0.08em] transition-colors';
+    'inline-flex h-9 items-center justify-center px-1.5 font-mono text-[10.5px] font-medium uppercase tracking-[0.04em] transition-colors sm:h-10 sm:px-4 sm:text-[11.5px] sm:tracking-[0.08em]';
 
   return (
     <div
@@ -54,19 +54,20 @@ export function CookieBanner() {
       aria-labelledby="cookie-title"
       className="fixed inset-x-0 bottom-0 z-[70] border-t border-white/15 bg-ink text-white shadow-[0_-8px_30px_rgba(0,0,0,0.25)]"
     >
-      <div className="mx-auto max-w-container px-4 py-4 sm:px-6 sm:py-5">
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+      <div className="mx-auto max-w-container px-4 py-3 sm:px-6 sm:py-5">
+        <div className="flex flex-col gap-2.5 sm:gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <p id="cookie-title" className="font-display text-[15px] font-semibold">
+            <p id="cookie-title" className="font-display text-[14px] font-semibold sm:text-[15px]">
               Cookies on afrishieldai.com
             </p>
-            <p className="mt-1 text-small text-white/75">
+            <p className="mt-1 text-[12px] leading-snug text-white/75 sm:text-small">
               We use cookies to measure visits (Google Analytics) and to connect your enquiry to how you found us (HubSpot). They stay off unless you
               accept. <Link href="/privacy#cookies" className="underline hover:text-white">Read our privacy and cookie policy</Link>.
             </p>
           </div>
           {!customise && (
-            <div className="flex flex-wrap gap-2">
+            /* Compact on phones (2026-11-30): one row of three equal buttons, same choices. */
+            <div className="grid grid-cols-[1.35fr_1fr_1fr] gap-2 whitespace-nowrap sm:flex sm:flex-wrap">
               <button type="button" onClick={() => choose(false, false)} className={`${button} border border-white/30 hover:border-white`}>
                 Reject optional
               </button>
