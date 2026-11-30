@@ -18,7 +18,7 @@ export function TrustStrip() {
           <p className="text-center text-small font-medium text-ink/55">
             Built for service businesses that get found or get forgotten
           </p>
-          <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
+          <ul className="mx-auto mt-6 grid w-fit grid-cols-1 gap-x-12 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
             {SECTORS.map((sector) => (
               <li
                 key={sector.name}
