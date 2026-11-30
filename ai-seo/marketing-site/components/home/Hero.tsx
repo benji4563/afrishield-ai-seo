@@ -3,9 +3,7 @@ import { Button } from '@/components/ui/Button';
 import { Bluf } from '@/components/ui/Bluf';
 import { SITE } from '@/lib/site';
 import { GOOGLE_PROFILE_URL, REVIEW_TOTALS } from '@/lib/testimonials';
-
-/** The engines our work targets. A statement of scope, not a ranking claim. */
-const ENGINES = ['Google', 'ChatGPT', 'Perplexity', 'Gemini', 'Claude'];
+import { HeroAnswer } from '@/components/home/Artefacts';
 
 /**
  * Thin proof row under the hero. Every item links to something public and
@@ -21,7 +19,7 @@ function ProofRow() {
   const link = 'underline-offset-4 hover:text-ink hover:underline';
   return (
     <div className="border-y border-ink/10 py-5">
-      <ul className="flex flex-wrap items-center gap-x-8 gap-y-3 font-mono text-label uppercase text-ink/60">
+      <ul className="flex flex-wrap items-center gap-x-8 gap-y-3 text-small font-medium text-ink/65">
         <li>
           <a href={GOOGLE_PROFILE_URL} target="_blank" rel="noopener" className={link}>
             <span className="text-green-600" aria-hidden="true">★</span> {REVIEW_TOTALS.google.rating} on
@@ -49,30 +47,16 @@ function ProofRow() {
   );
 }
 
-function EngineCard({ className }: { className: string }) {
-  return (
-    <div
-      className={`w-fit rounded-card border border-white/60 bg-white/75 px-5 py-4 shadow-sm backdrop-blur-md ${className}`}
-    >
-      <p className="font-mono text-label uppercase text-green-700">Optimised for search and AI answers</p>
-      <ul className="mt-3 flex flex-wrap gap-2">
-        {ENGINES.map((engine) => (
-          <li
-            key={engine}
-            className="rounded-full border border-ink/10 bg-white px-3 py-1 text-[13px] font-medium text-ink"
-          >
-            {engine}
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
-
 export function Hero() {
   return (
     <section className="surface-light pb-[72px]">
       {/*
+       * Answer Card hero, 2026-11-30 (visual-transformation-2026-11, Concept A):
+       * the skyline said "Africa" but not what we sell. The photo is now a
+       * practitioner in one of our niches, and the engine card became a query
+       * chip and an AI answer card (labelled Example). Copy, buttons, H1 and
+       * tracking are unchanged. History of the previous hero below.
+       *
        * Daylight Lagos hero, 2026-11-04. A client called the site "dark", and
        * the side-by-side stock photo that replaced the dusk skyline read as
        * generic. This puts a bright Lagos waterfront skyline edge to edge, with
@@ -90,12 +74,12 @@ export function Hero() {
          */}
         <div className="absolute inset-y-0 right-0 -z-20 hidden overflow-hidden lg:block lg:w-[55%] xl:w-[62%]">
           <Image
-            src="/images/home-hero-lagos.webp"
-            alt="The Lagos skyline in daylight across the lagoon, with the Civic Centre tower and a speedboat on the water."
+            src="/images/home-hero-optician.webp"
+            alt="An optometrist in a white coat checks a patient's eyes with a pen light during an eye examination."
             fill
             priority
             sizes="(min-width: 1280px) 62vw, (min-width: 1024px) 55vw, 100vw"
-            className="animate-hero-settle object-cover object-[50%_40%]"
+            className="animate-hero-settle object-cover object-[78%_40%]"
           />
           <div
             aria-hidden="true"
@@ -151,19 +135,17 @@ export function Hero() {
                   Book a consultation
                 </Button>
               </div>
-              <p className="mt-6 font-mono text-label uppercase text-ink/60">
+              <p className="mt-6 text-small font-medium text-ink/65">
                 Free · One-page visibility report · Delivered within 48 hours
               </p>
-              <p className="mt-3 text-small text-ink/60">
-                <span className="text-green-600" aria-hidden="true">★</span>{' '}
-                {REVIEW_TOTALS.google.rating} on Google from {REVIEW_TOTALS.google.count} reviews ·
-                Publisher of the Baromètre IA Cameroun 2026
-              </p>
+              {/* The Google rating and the Baromètre are shown once, in the linked
+                  ProofRow under the hero (decision 2026-11-30); the unlinked repeat
+                  that sat here was removed. */}
             </div>
 
             {/* Frosted card: floats over the skyline from xl up; below the buttons on lg,
                 where floating it would collide with the small print. */}
-            <EngineCard className="hidden lg:mt-10 lg:block xl:absolute xl:bottom-[56px] xl:right-[max(70px,calc((100vw-1264px)/2+70px))] xl:mt-0" />
+            <HeroAnswer className="hidden lg:mt-10 lg:block xl:absolute xl:bottom-[56px] xl:right-[max(70px,calc((100vw-1264px)/2+70px))] xl:mt-0" />
 
             {/*
              * Below lg the text spans the whole width, so a photo behind it
@@ -171,16 +153,16 @@ export function Hero() {
              * its own full-bleed, full-colour band under the buttons. Same src
              * and sizes as the desktop image, so the browser fetches it once.
              */}
-            <div className="relative -mx-[30px] mt-12 aspect-[4/3] overflow-hidden md:-mx-[70px] lg:hidden">
+            <div className="relative -mx-[30px] mt-12 aspect-[16/10] overflow-hidden md:-mx-[70px] lg:hidden">
               <Image
-                src="/images/home-hero-lagos.webp"
-                alt="The Lagos skyline in daylight across the lagoon, with the Civic Centre tower and a speedboat on the water."
+                src="/images/home-hero-optician.webp"
+                alt="An optometrist in a white coat checks a patient's eyes with a pen light during an eye examination."
                 fill
                 sizes="(min-width: 1280px) 62vw, (min-width: 1024px) 55vw, 100vw"
-                className="animate-hero-settle object-cover object-[45%_40%]"
+                className="animate-hero-settle object-cover object-[62%_35%]"
               />
             </div>
-            <EngineCard className="mt-5 lg:hidden" />
+            <HeroAnswer className="relative z-10 -mt-10 mx-auto lg:hidden" />
           </div>
         </div>
       </div>

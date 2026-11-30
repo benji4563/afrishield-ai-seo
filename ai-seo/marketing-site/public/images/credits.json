@@ -1,38 +1,5 @@
 [
   {
-    "slot": "serve-small",
-    "file": "images/serve-small.jpg",
-    "query": "african shop owner small business",
-    "pexelsId": 30019690,
-    "pexelsUrl": "https://www.pexels.com/photo/young-shopkeeper-in-abuja-market-30019690/",
-    "photographer": "Muhammad-Taha Ibrahim",
-    "photographerUrl": "https://www.pexels.com/@planeteelevene",
-    "alt": "Portrait of a young man in a colorful shirt leaning on a market counter in Abuja, Nigeria.",
-    "avgColor": "#694841"
-  },
-  {
-    "slot": "serve-mid",
-    "file": "images/serve-mid.jpg",
-    "query": "african businesswoman office laptop",
-    "pexelsId": 5668845,
-    "pexelsUrl": "https://www.pexels.com/photo/thoughtful-black-businesswoman-working-on-project-in-office-5668845/",
-    "photographer": "Sora Shimazaki",
-    "photographerUrl": "https://www.pexels.com/@sora-shimazaki",
-    "alt": "Serious African American female employee wearing white formal shirt sitting at working desk with laptop and cup of coffee",
-    "avgColor": "#757A80"
-  },
-  {
-    "slot": "serve-corporate",
-    "file": "images/serve-corporate.jpg",
-    "query": "african corporate business meeting",
-    "pexelsId": 7640793,
-    "pexelsUrl": "https://www.pexels.com/photo/a-man-scolding-a-woman-sitting-at-a-desk-7640793/",
-    "photographer": "Yan Krukau",
-    "photographerUrl": "https://www.pexels.com/@yankrukov",
-    "alt": "An office meeting where a man argues with a woman over documents, causing tension.",
-    "avgColor": "#B3AAA4"
-  },
-  {
     "slot": "home-band",
     "file": "images/home-band.jpg",
     "query": "african entrepreneurs team working",
@@ -313,17 +280,6 @@
     "photographerUrl": "https://www.pexels.com/@silverkblack",
     "alt": "Two businessmen concentrating on a tablet, collaborating in a modern office setting.",
     "avgColor": "#606964"
-  },
-  {
-    "slot": "home-hero",
-    "file": "images/home-hero-nairobi.webp",
-    "query": "nairobi skyline",
-    "pexelsId": 29069329,
-    "pexelsUrl": "https://www.pexels.com/photo/stunning-nairobi-skyline-at-dusk-29069329/",
-    "photographer": "Ken Mwaura",
-    "photographerUrl": "https://www.pexels.com/@mwauraken",
-    "alt": "The Nairobi skyline at dusk, with office towers lit against a deep blue sky.",
-    "avgColor": "#4B6F89"
   },
   {
     "slot": "blog-how-to-appear-on-google-maps-in-lagos",
@@ -657,5 +613,49 @@
     "photographerUrl": "https://www.pexels.com/@edmond-dantes",
     "alt": "Three people working on laptops at separate wooden desks in a bright shared office with large windows and potted plants.",
     "avgColor": "#A4A095"
+  },
+  {
+    "slot": "home-hero",
+    "file": "images/home-hero-optician.webp",
+    "query": "black optometrist",
+    "pexelsId": 7580252,
+    "pexelsUrl": "https://www.pexels.com/photo/woman-in-white-suit-looking-at-mans-eye-with-pen-flashlight-7580252/",
+    "photographer": "cottonbro studio",
+    "photographerUrl": "https://www.pexels.com/@cottonbro",
+    "alt": "An optometrist in a white coat checks a patient's eyes with a pen light during an eye examination.",
+    "avgColor": "#9D968E"
+  },
+  {
+    "slot": "serve-small",
+    "file": "images/serve-small-dentist.jpg",
+    "query": "black dentist clinic",
+    "pexelsId": 16903232,
+    "pexelsUrl": "https://www.pexels.com/photo/a-woman-getting-her-teeth-checked-by-a-dentist-16903232/",
+    "photographer": "Shedrack Salami",
+    "photographerUrl": "https://www.pexels.com/@xtrovarts",
+    "alt": "A dentist in blue scrubs examines a patient in a dental clinic in Lagos, Nigeria.",
+    "avgColor": "#526D74"
+  },
+  {
+    "slot": "serve-mid",
+    "file": "images/serve-mid-lodge.jpg",
+    "query": "safari lodge staff",
+    "pexelsId": 34185212,
+    "pexelsUrl": "https://www.pexels.com/photo/group-of-women-in-uniform-outdoors-smiling-34185212/",
+    "photographer": "Speak Media Uganda",
+    "photographerUrl": "https://www.pexels.com/@speakmediauganda",
+    "alt": "Four smiling lodge staff in matching uniforms on the wooden steps of a lodge in Uganda.",
+    "avgColor": "#847149"
+  },
+  {
+    "slot": "serve-corporate",
+    "file": "images/serve-corporate-accountant.jpg",
+    "query": "african accountant office client",
+    "pexelsId": 7821714,
+    "pexelsUrl": "https://www.pexels.com/photo/man-in-black-suit-sitting-in-front-of-woman-in-brown-blazer-7821714/",
+    "photographer": "RDNE Stock project",
+    "photographerUrl": "https://www.pexels.com/@rdne",
+    "alt": "An accountant in a suit reviews financial documents with a client across an office desk.",
+    "avgColor": "#96846E"
   }
 ]

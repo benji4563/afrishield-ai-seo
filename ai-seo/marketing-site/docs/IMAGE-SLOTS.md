@@ -33,12 +33,26 @@ is free for commercial use; `credits.json` records each photographer.
 | OG image | `app/layout.tsx` metadata | None (text card falls back) | 1200×630, `public/og/default.png` |
 | Favicon | — | Next default | Signal-node mark, green.600 on transparent |
 
-## The hero is intentionally illustration-free
+## The hero: "Answer Card" (since 2026-11-30)
 
-`components/signature/SignalNode.tsx` is the hero graphic — the company mark
-drawn live, with the links animating outward on a stagger. That is the site's
-signature element and it should not be replaced with a photograph or a dashboard
-screenshot. See `docs/brand-guidelines.md`.
+The homepage hero pairs a **niche practitioner photo** (`public/images/home-hero-optician.webp`,
+Pexels, see `credits.json`) with an **HTML answer artefact** (`HeroAnswer` in
+`components/home/Artefacts.tsx`): a query chip linked by a signal-node line to an
+AI answer card. This replaced the Lagos skyline, which said "Africa" but not what
+we sell. Decided in the visual-transformation plan (Concept A), approved by Ben
+on 2026-11-30.
+
+Rules for the artefacts (hero, Services thumbnails):
+
+- Always visibly labelled **Example**; never name a real business. The recommended
+  business is "your clinic", "your lodge" and so on.
+- Text and inline SVG, brand tokens only — no screenshots, no image requests.
+- The signal-node mark survives as the connector line (draws once, respects
+  reduced motion); `SignalNode.tsx` stays in the nav and footer logo.
+
+Photography: one warm grade (lifted shadows, slight warm shift, muted greens),
+real practitioners in our niches (eye care, clinics, lodges, safari), African
+subjects. Replace Pexels with an own shoot when one exists.
 
 ## If you generate images
 
