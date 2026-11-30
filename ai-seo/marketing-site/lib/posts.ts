@@ -69,6 +69,55 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'coworking-space-marketing-in-nairobi',
+    title: 'Coworking Space Marketing in Nairobi: Getting Found on Google and AI',
+    cardTitle: 'Coworking space marketing in Nairobi',
+    metaTitle: 'Coworking Space Marketing in Nairobi',
+    description:
+      'Coworking space marketing in Nairobi: what live searches show, why listing sites publish prices first, and what Google and ChatGPT need from a space.',
+    lede:
+      'Three Nairobi coworking searches were checked on 30 November 2026. Listing and booking sites held three and four of the ten first-page results, and no independent space showed a price in its snippet. This guide covers neighbourhood targeting, the four kinds of member, listing sites, the facts members check, AI crawler access and review rules.',
+    category: 'Local visibility',
+    published: '2026-11-30',
+    modified: '2026-11-30',
+    readingMinutes: 10,
+    primaryKeyword: 'coworking space marketing in nairobi',
+    image: {
+      src: '/images/blog-coworking-space-marketing-in-nairobi.webp',
+      alt: 'Three people working on laptops at separate wooden desks in a bright shared office with large windows and potted plants.',
+    },
+    linkedin: `"Do you have backup power?"
+
+If you run a coworking space in Nairobi, you have answered that question on WhatsApp more times than you have refilled the coffee machine. That one is fine. The expensive version is the person who never asks you, because they asked ChatGPT from a hotel in Westlands and it named somebody else.
+
+Think of Google as a member who books without a tour. It cannot walk in, hear the generator take over or test the Wi-Fi on a Tuesday afternoon. It reads what is written about you, and it believes what it reads. ChatGPT works the same way.
+
+We ran three Nairobi coworking searches on 30 November.
+
+For "coworking space Westlands day pass", four independent spaces made page one. Not one of them showed a price in its snippet. The booking sites did, in KES.
+
+For "how much does a coworking space cost in Nairobi per month", the first result was a single operator's own price page. Plain text, prices in KES, ahead of every listing site.
+
+What actually moves a Nairobi space:
+
+- A complete Google Business Profile, with the pin on the real entrance.
+- One page per neighbourhood: Westlands, Kilimani, Upper Hill. "Centrally located" matches nothing anyone types.
+- Day, monthly and meeting-room prices in KES on your own site.
+- Power, internet, company invoices and access hours written down, not explained on the phone.
+- A robots.txt that lets OAI-SearchBot in. OpenAI says sites that block it are not shown in ChatGPT search answers.
+- A review request to every member after week one. No free day pass for five stars: Google's policy forbids it.
+
+Google also states, in writing, that nobody can pay for a better local ranking. That includes agencies like us, which is a sentence our sales team has asked us to stop quoting.
+
+The full guide, with the search data:
+
+https://afrishieldai.com/blog/coworking-space-marketing-in-nairobi
+
+#Nairobi #Kenya #Coworking #GoogleMaps #AIVisibility
+
+So, do you have backup power? Write the answer on your website, and let the generator do the talking.`,
+  },
+  {
     slug: 'marketing-digital-clinique-cameroun',
     title:
       'Marketing digital pour une clinique au Cameroun : ce que la déontologie permet, et ce qui amène des patients',

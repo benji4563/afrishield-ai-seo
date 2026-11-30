@@ -645,5 +645,17 @@
     "photographerUrl": "https://www.pexels.com/@ninthgrid-2149521550",
     "alt": "Un médecin en chemise blanche parle à un patient en chemise bleue assis de l’autre côté d’un bureau, le brassard d’un tensiomètre au bras, dans un cabinet de consultation lumineux.",
     "avgColor": "#B5B1B0"
+  },
+  {
+    "slot": "blog-coworking-space-marketing-in-nairobi",
+    "file": "images/blog-coworking-space-marketing-in-nairobi.webp",
+    "source": "Pexels",
+    "query": "african coworking space",
+    "pexelsId": 8547280,
+    "pexelsUrl": "https://www.pexels.com/photo/people-sitting-near-the-wooden-tables-while-working-on-laptop-8547280/",
+    "photographer": "Edmond Dantès",
+    "photographerUrl": "https://www.pexels.com/@edmond-dantes",
+    "alt": "Three people working on laptops at separate wooden desks in a bright shared office with large windows and potted plants.",
+    "avgColor": "#A4A095"
   }
 ]
