@@ -11,7 +11,7 @@
  */
 
 const EXAMPLE = (
-  <span className="rounded-full border border-ink/15 px-2 py-[3px] text-[10.5px] font-medium leading-none text-ink/55">
+  <span className="rounded-full border border-ink/15 px-2 py-[3px] text-[10.5px] font-medium leading-none text-ink/70">
     Example
   </span>
 );
@@ -57,7 +57,7 @@ export function HeroAnswer({ className = '' }: { className?: string }) {
           frame prices listed online.
         </p>
         <div className="mt-4 border-t border-ink/10 pt-3">
-          <p className="text-[11.5px] font-medium text-ink/55">Optimised for search and AI answers</p>
+          <p className="text-[11.5px] font-medium text-ink/70">Optimised for search and AI answers</p>
           <ul className="mt-2 flex flex-wrap gap-1.5">
             {ENGINES.map((engine) => (
               <li
@@ -99,10 +99,10 @@ export function ThumbSearchRow() {
   return (
     <div className={thumb} aria-hidden="true">
       <span className={corner}>{EXAMPLE}</span>
-      <div className="flex items-center gap-2 rounded-full border border-ink/10 bg-white px-3 py-1 text-[11.5px] text-ink/60">
+      <div className="flex items-center gap-2 rounded-full border border-ink/10 bg-white px-3 py-1 text-[11.5px] text-ink/70">
         <span className="h-2.5 w-2.5 rounded-full border-[1.5px] border-ink/40" /> private clinic Lagos
       </div>
-      <p className="mt-2.5 text-[11px] text-ink/45">yourclinic.com › services</p>
+      <p className="mt-2.5 text-[11px] text-ink/70">yourclinic.com › services</p>
       <p className="text-[13px] font-semibold text-green-700">Your Clinic — Private care in Lekki</p>
     </div>
   );
@@ -130,11 +130,11 @@ export function ThumbCalendar() {
   return (
     <div className={thumb} aria-hidden="true">
       <span className={corner}>{EXAMPLE}</span>
-      <p className="text-[11px] font-semibold text-ink/60">This week</p>
+      <p className="text-[11px] font-semibold text-ink/70">This week</p>
       <div className="mt-2 grid max-w-[80%] grid-cols-5 gap-1.5">
         {days.map((d, i) => (
           <div key={i} className="text-center">
-            <p className="text-[10px] text-ink/45">{d}</p>
+            <p className="text-[10px] text-ink/70">{d}</p>
             <div
               className={`mt-1 h-7 rounded-[3px] border ${posts[i] ? 'border-green-600/50 bg-green-50' : 'border-ink/10 bg-white'}`}
             />
@@ -156,7 +156,7 @@ export function ThumbMapPin() {
       </svg>
       <div>
         <p className="text-[13px] font-semibold text-ink">Your lodge</p>
-        <p className="text-[11.5px] text-ink/60">
+        <p className="text-[11.5px] text-ink/70">
           <span className="text-green-700">★★★★★</span> 4.9 · Arusha
         </p>
         <p className="text-[11px] text-green-700">Open now · Directions</p>

@@ -15,7 +15,7 @@ export function TrustStrip() {
     <div className="border-y border-ink/10 bg-white py-9 text-ink">
       <div className="container-page">
         <div className="container-inner">
-          <p className="text-center text-small font-medium text-ink/55">
+          <p className="text-center text-small font-medium text-ink/70">
             Built for service businesses that get found or get forgotten
           </p>
           <ul className="mx-auto mt-6 grid w-fit grid-cols-1 gap-x-12 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">

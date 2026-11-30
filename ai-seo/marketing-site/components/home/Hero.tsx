@@ -138,7 +138,7 @@ export function Hero() {
               <p className="mt-6 text-small font-medium text-ink/65">
                 Free · One-page visibility report · Delivered within 48 hours
               </p>
-              <p className="mt-3 text-small text-ink/60">
+              <p className="mt-3 text-small text-ink/70">
                 <span className="text-green-600" aria-hidden="true">★</span>{' '}
                 {REVIEW_TOTALS.google.rating} on Google from {REVIEW_TOTALS.google.count} reviews ·
                 Publisher of the Baromètre IA Cameroun 2026

@@ -86,15 +86,15 @@ export function Services() {
             <h3 className="h3">{service.name}</h3>
             <dl className="mt-5 space-y-3 text-small">
               <div>
-                <dt className="text-[12.5px] font-semibold text-ink/55">The problem</dt>
+                <dt className="text-[12.5px] font-semibold text-ink/70">The problem</dt>
                 <dd className="mt-1 body-dim-light">{service.problem}</dd>
               </div>
               <div>
-                <dt className="text-[12.5px] font-semibold text-ink/55">What we do</dt>
+                <dt className="text-[12.5px] font-semibold text-ink/70">What we do</dt>
                 <dd className="mt-1 body-dim-light">{service.work}</dd>
               </div>
               <div>
-                <dt className="text-[12.5px] font-semibold text-ink/55">What you get</dt>
+                <dt className="text-[12.5px] font-semibold text-ink/70">What you get</dt>
                 <dd className="mt-1 text-ink">{service.benefit}</dd>
               </div>
             </dl>
