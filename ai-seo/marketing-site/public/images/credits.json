@@ -657,5 +657,17 @@
     "photographerUrl": "https://www.pexels.com/@rdne",
     "alt": "An accountant in a suit reviews financial documents with a client across an office desk.",
     "avgColor": "#96846E"
+  },
+  {
+    "slot": "blog-visibilite-google-opticien-yaounde",
+    "file": "images/blog-visibilite-google-opticien-yaounde.webp",
+    "source": "Pexels",
+    "query": "optician african",
+    "pexelsId": 6749730,
+    "pexelsUrl": "https://www.pexels.com/photo/man-wearing-optical-trial-lens-frame-6749730/",
+    "photographer": "Antoni Shkraba",
+    "photographerUrl": "https://www.pexels.com/@shkrabaanthony",
+    "alt": "Un homme souriant porte une monture d’essai d’opticien devant ses yeux, dans un cabinet d’examen de la vue aux murs clairs, un appareil de mesure en arrière-plan.",
+    "avgColor": "#CDBDB1"
   }
 ]

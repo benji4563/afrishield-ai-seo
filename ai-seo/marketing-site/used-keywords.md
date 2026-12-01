@@ -65,6 +65,7 @@ reconcile.
 | hotel marketing in arusha | NICHE — hospitality × Arusha | `/blog/hotel-marketing-in-arusha` | 2026-11-26 | Live |
 | marketing digital pour clinique au cameroun | NICHE — clinics × Cameroon × FR | `/blog/marketing-digital-clinique-cameroun` | 2026-11-27 | Live |
 | coworking space marketing in nairobi | NICHE — coworking × Nairobi | `/blog/coworking-space-marketing-in-nairobi` | 2026-11-30 | Live |
+| visibilité google pour opticien à yaoundé | NICHE — clinics × Yaoundé × FR | `/blog/visibilite-google-opticien-yaounde` | 2026-12-01 | Live |
 
 ## Deliberately not targeted
 

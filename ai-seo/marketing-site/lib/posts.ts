@@ -69,6 +69,55 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'visibilite-google-opticien-yaounde',
+    title:
+      'Visibilité Google pour un opticien à Yaoundé : prouver son agrément, puis être trouvé et cité par l’IA',
+    cardTitle: 'Visibilité Google d’un opticien à Yaoundé',
+    metaTitle: 'Visibilité Google d’un opticien à Yaoundé',
+    description:
+      'Visibilité Google pour un opticien à Yaoundé : publier son inscription à l’Ordre, aligner son nom sur le registre, être vérifiable par Google et l’IA.',
+    lede:
+      'Le 13 janvier 2023, l’Ordre National des Opticiens du Cameroun a fermé des établissements clandestins à Yaoundé. Son annuaire en ligne consacre les lignes 1 à 76 à la région du Centre, toutes à Yaoundé, avec numéros d’inscription et d’autorisation. Ce guide explique comment un cabinet publie ces preuves, aligne son nom sur le registre et choisit des mots conformes à la loi n° 99/001.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-01',
+    modified: '2026-12-01',
+    readingMinutes: 10,
+    primaryKeyword: 'visibilité google pour opticien à yaoundé',
+    image: {
+      src: '/images/blog-visibilite-google-opticien-yaounde.webp',
+      alt: 'Un homme souriant porte une monture d’essai d’opticien devant ses yeux, dans un cabinet d’examen de la vue aux murs clairs, un appareil de mesure en arrière-plan.',
+    },
+    linkedin: `« Vous êtes agréé ? »
+
+Si vous tenez un cabinet d'optique à Yaoundé, cette question arrive maintenant au comptoir, parfois avant « combien coûtent les verres ». Les fermetures de cabinets clandestins de janvier 2023 sont passées par là.
+
+La bonne nouvelle : la preuve existe. Elle est dans un cadre au mur, derrière votre comptoir.
+
+La mauvaise : Google ne passe jamais derrière le comptoir. ChatGPT non plus.
+
+Pensez à un patient qui appelle avant de venir. Il ne voit pas le cadre. Il écoute ce qu'on lui dit, puis il recoupe. Google et les assistants d'IA font pareil : ils lisent votre site, votre fiche Google, puis l'annuaire de l'Ordre, et ils comparent.
+
+Ce que montre l'annuaire en ligne de l'Ordre National des Opticiens du Cameroun : la région du Centre occupe les lignes 1 à 76, toutes à Yaoundé. Pour chaque cabinet, un numéro d'inscription, un numéro d'arrêté, le nom de l'opticien responsable. Et une dizaine de noms qui finissent par « Sarl », que personne ne lit sur l'enseigne.
+
+Ce qui change la donne, en une après-midi :
+
+Publier sur votre page À propos votre numéro d'inscription, votre numéro d'arrêté et le nom de l'opticien responsable.
+Relier en une phrase le nom de l'enseigne à la raison sociale du registre.
+Garder le nom de l'enseigne sur la fiche Google : ses consignes n'acceptent « SARL » que s'il figure sur la devanture.
+Écrire « examen de la vue », pas « consultation » : la loi n° 99/001 réserve les consultations ophtalmologiques à l'ophtalmologue.
+
+Nous vendons de la visibilité. Nous venons d'écrire un guide entier pour dire que la meilleure preuve d'un opticien se recopie gratuitement depuis son propre mur. Notre service commercial a été prévenu.
+
+Le guide complet, en français :
+
+https://afrishieldai.com/blog/visibilite-google-opticien-yaounde
+
+#Yaoundé #Cameroun #Opticien #GoogleMaps #VisibilitéIA
+
+Alors, vous êtes agréé ? Le cadre au mur dit oui. Il est temps que votre site le dise aussi.`,
+  },
+  {
     slug: 'coworking-space-marketing-in-nairobi',
     title: 'Coworking Space Marketing in Nairobi: Getting Found on Google and AI',
     cardTitle: 'Coworking space marketing in Nairobi',

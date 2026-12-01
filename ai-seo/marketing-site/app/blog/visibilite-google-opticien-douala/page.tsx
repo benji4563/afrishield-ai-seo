@@ -435,6 +435,15 @@ export default function Post() {
           passe avant vous sur Google et dont vous pouvez être fier d’apparaître.
         </p>
 
+        <p>
+          Pour aller plus loin sur ce point, notre guide de la{' '}
+          <a href="/blog/visibilite-google-opticien-yaounde">
+            visibilité Google pour un opticien à Yaoundé
+          </a>{' '}
+          explique comment publier ses numéros d’inscription et d’autorisation, et relier le nom de
+          l’enseigne à celui du registre.
+        </p>
+
         <h2 id="etapes">Dans quel ordre tout corriger</h2>
 
         <p>
