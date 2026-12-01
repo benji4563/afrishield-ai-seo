@@ -2,20 +2,20 @@ import { Section, SectionHeader } from '@/components/ui/Section';
 
 const SEGMENTS = [
   {
-    img: '/images/serve-small.jpg',
-    alt: 'A young African shop owner at his kiosk stocked with goods.',
+    img: '/images/serve-small-dentist.jpg',
+    alt: 'A dentist in blue scrubs examines a patient in a dental clinic in Lagos, Nigeria.',
     label: 'Small business',
     body: 'The shop, the salon, the one-person practice. Found by the neighbourhood already looking for them.',
   },
   {
-    img: '/images/serve-mid.jpg',
-    alt: 'An African businesswoman working on a laptop in an office.',
+    img: '/images/serve-mid-lodge.jpg',
+    alt: 'Four smiling lodge staff in matching uniforms on the wooden steps of a lodge in Uganda.',
     label: 'Growing & mid-market',
     body: 'Several services, more than one city, and competitors who already invest in being found.',
   },
   {
-    img: '/images/serve-corporate.jpg',
-    alt: 'An African corporate team reviewing charts and documents in a meeting.',
+    img: '/images/serve-corporate-accountant.jpg',
+    alt: 'An accountant in a suit reviews financial documents with a client across an office desk.',
     label: 'Corporate & professional',
     body: 'Firms where trust drives the sale — insurers, accountants, lawyers, consultancies.',
   },

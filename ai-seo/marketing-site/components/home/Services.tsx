@@ -1,6 +1,14 @@
 import Link from 'next/link';
 import { Section, SectionHeader } from '@/components/ui/Section';
 import { SITE } from '@/lib/site';
+import {
+  ThumbAiAnswer,
+  ThumbCalendar,
+  ThumbMapPin,
+  ThumbSchema,
+  ThumbSearchRow,
+  ThumbWhatsApp,
+} from '@/components/home/Artefacts';
 
 /**
  * Services by customer outcome. Every link goes to a page that already exists;
@@ -14,6 +22,7 @@ const VISIBILITY = [
     benefit: 'More chances to be the business an assistant recommends.',
     href: '/geo-services',
     target: 'geo_services',
+    Thumb: ThumbAiAnswer,
   },
   {
     name: 'AI SEO for Google',
@@ -22,6 +31,7 @@ const VISIBILITY = [
     benefit: 'Steady, measurable visibility for the services that pay.',
     href: '/solutions',
     target: 'solutions',
+    Thumb: ThumbSearchRow,
   },
   {
     name: 'Technical SEO and AI-crawler access',
@@ -30,6 +40,7 @@ const VISIBILITY = [
     benefit: 'Nothing technical stands between your pages and the people searching.',
     href: '/how-it-works',
     target: 'how_it_works',
+    Thumb: ThumbSchema,
   },
   {
     name: 'Content strategy',
@@ -38,6 +49,7 @@ const VISIBILITY = [
     benefit: 'Pages that keep earning visits and enquiries after they publish.',
     href: '/blog',
     target: 'blog',
+    Thumb: ThumbCalendar,
   },
   {
     name: 'Local SEO and Google Business Profile',
@@ -46,6 +58,7 @@ const VISIBILITY = [
     benefit: 'Found by the people already looking in your city.',
     href: '/ai-seo',
     target: 'local_seo',
+    Thumb: ThumbMapPin,
   },
 ];
 
@@ -69,18 +82,19 @@ export function Services() {
       <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {VISIBILITY.map((service) => (
           <article key={service.name} className="card-light flex flex-col">
+            <service.Thumb />
             <h3 className="h3">{service.name}</h3>
             <dl className="mt-5 space-y-3 text-small">
               <div>
-                <dt className="font-mono text-label uppercase text-ink/45">The problem</dt>
+                <dt className="text-[12.5px] font-semibold text-ink/70">The problem</dt>
                 <dd className="mt-1 body-dim-light">{service.problem}</dd>
               </div>
               <div>
-                <dt className="font-mono text-label uppercase text-ink/45">What we do</dt>
+                <dt className="text-[12.5px] font-semibold text-ink/70">What we do</dt>
                 <dd className="mt-1 body-dim-light">{service.work}</dd>
               </div>
               <div>
-                <dt className="font-mono text-label uppercase text-ink/45">What you get</dt>
+                <dt className="text-[12.5px] font-semibold text-ink/70">What you get</dt>
                 <dd className="mt-1 text-ink">{service.benefit}</dd>
               </div>
             </dl>
@@ -98,7 +112,8 @@ export function Services() {
         {/* AI business automation: EVA is live and sold to clients. It has no
             page yet, so it links to WhatsApp; the voice line is a real demo. */}
         <article className="card-light flex flex-col border-green-600/40 bg-white">
-          <p className="font-mono text-label uppercase text-green-600">AI business automation</p>
+          <ThumbWhatsApp />
+          <p className="text-[12.5px] font-semibold text-green-600">AI business automation</p>
           <h3 className="h3 mt-4">EVA and AI voice agents</h3>
           <p className="mt-4 text-small body-dim-light">
             <strong className="font-medium text-ink">EVA</strong> answers your customers on WhatsApp,

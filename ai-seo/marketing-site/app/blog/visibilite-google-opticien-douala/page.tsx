@@ -435,6 +435,15 @@ export default function Post() {
           passe avant vous sur Google et dont vous pouvez être fier d’apparaître.
         </p>
 
+        <p>
+          Pour aller plus loin sur ce point, notre guide de la{' '}
+          <a href="/blog/visibilite-google-opticien-yaounde">
+            visibilité Google pour un opticien à Yaoundé
+          </a>{' '}
+          explique comment publier ses numéros d’inscription et d’autorisation, et relier le nom de
+          l’enseigne à celui du registre.
+        </p>
+
         <h2 id="etapes">Dans quel ordre tout corriger</h2>
 
         <p>
@@ -476,6 +485,15 @@ export default function Post() {
           n’est pas notre meilleure idée commerciale de l’année. Enfin, si le cabinet n’est pas
           encore inscrit à l’Ordre, c’est par là qu’il faut commencer : une meilleure visibilité
           amène des patients qui finiront par vérifier.
+        </p>
+
+        <p>
+          Pour une clinique ou un centre médical, les règles de déontologie changent la donne :
+          nous les détaillons dans{' '}
+          <a href="/blog/marketing-digital-clinique-cameroun">
+            notre guide du marketing digital pour une clinique au Cameroun
+          </a>
+          .
         </p>
 
         <p>

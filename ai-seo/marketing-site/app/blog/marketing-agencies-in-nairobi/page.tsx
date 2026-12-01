@@ -275,6 +275,12 @@ export default function Post() {
           , and it transfers to Nairobi without much editing.
         </p>
 
+        <p>
+          For one Nairobi sector worked through in full, with live search results, see our guide to{' '}
+          <a href="/blog/coworking-space-marketing-in-nairobi">coworking space marketing in Nairobi</a>,
+          where members search by neighbourhood and the listing sites publish prices before the spaces do.
+        </p>
+
         <h2 id="kenya-reach">Where Kenyan customers can be reached in 2026</h2>
 
         <p>

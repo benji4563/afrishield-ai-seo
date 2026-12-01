@@ -62,7 +62,11 @@ reconcile.
 | visibilité ia pour espace de coworking à yaoundé | NICHE — coworking × Yaoundé × FR | `/blog/visibilite-ia-coworking-yaounde` | 2026-11-20 | Live |
 | ai visibility for opticians in lagos | NICHE — clinics × Lagos | `/blog/ai-visibility-for-opticians-in-lagos` | 2026-11-23 | Live |
 | seo for safari companies in tanzania | NICHE — hospitality × Arusha/Tanzania | `/blog/seo-for-safari-companies-in-tanzania` | 2026-11-24 | Live |
-| visibilité ia opticiens cameroun | NICHE — clinics × Douala/Yaoundé × own data (research) | `/blog/indice-visibilite-ia-opticiens-cameroun-2026` | 2026-12-01 | Prepared, awaiting Ben |
+| hotel marketing in arusha | NICHE — hospitality × Arusha | `/blog/hotel-marketing-in-arusha` | 2026-11-26 | Live |
+| marketing digital pour clinique au cameroun | NICHE — clinics × Cameroon × FR | `/blog/marketing-digital-clinique-cameroun` | 2026-11-27 | Live |
+| coworking space marketing in nairobi | NICHE — coworking × Nairobi | `/blog/coworking-space-marketing-in-nairobi` | 2026-11-30 | Live |
+| visibilité google pour opticien à yaoundé | NICHE — clinics × Yaoundé × FR | `/blog/visibilite-google-opticien-yaounde` | 2026-12-01 | Live |
+| visibilité ia opticiens cameroun | NICHE — clinics × Douala/Yaoundé × own data (research) | `/blog/indice-visibilite-ia-opticiens-cameroun-2026` | 2026-12-01 | Live |
 
 ## Deliberately not targeted
 

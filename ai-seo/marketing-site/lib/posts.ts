@@ -113,6 +113,205 @@ https://afrishieldai.com/blog/indice-visibilite-ia-opticiens-cameroun-2026
 Si ChatGPT connaît déjà votre numéro d’inscription, il ne lui manque que vos avis. Le recruteur a lu le CV ; il attend les références.`,
   },
   {
+    slug: 'visibilite-google-opticien-yaounde',
+    title:
+      'Visibilité Google pour un opticien à Yaoundé : prouver son agrément, puis être trouvé et cité par l’IA',
+    cardTitle: 'Visibilité Google d’un opticien à Yaoundé',
+    metaTitle: 'Visibilité Google d’un opticien à Yaoundé',
+    description:
+      'Visibilité Google pour un opticien à Yaoundé : publier son inscription à l’Ordre, aligner son nom sur le registre, être vérifiable par Google et l’IA.',
+    lede:
+      'Le 13 janvier 2023, l’Ordre National des Opticiens du Cameroun a fermé des établissements clandestins à Yaoundé. Son annuaire en ligne consacre les lignes 1 à 76 à la région du Centre, toutes à Yaoundé, avec numéros d’inscription et d’autorisation. Ce guide explique comment un cabinet publie ces preuves, aligne son nom sur le registre et choisit des mots conformes à la loi n° 99/001.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-01',
+    modified: '2026-12-01',
+    readingMinutes: 10,
+    primaryKeyword: 'visibilité google pour opticien à yaoundé',
+    image: {
+      src: '/images/blog-visibilite-google-opticien-yaounde.webp',
+      alt: 'Un homme souriant porte une monture d’essai d’opticien devant ses yeux, dans un cabinet d’examen de la vue aux murs clairs, un appareil de mesure en arrière-plan.',
+    },
+    linkedin: `« Vous êtes agréé ? »
+
+Si vous tenez un cabinet d'optique à Yaoundé, cette question arrive maintenant au comptoir, parfois avant « combien coûtent les verres ». Les fermetures de cabinets clandestins de janvier 2023 sont passées par là.
+
+La bonne nouvelle : la preuve existe. Elle est dans un cadre au mur, derrière votre comptoir.
+
+La mauvaise : Google ne passe jamais derrière le comptoir. ChatGPT non plus.
+
+Pensez à un patient qui appelle avant de venir. Il ne voit pas le cadre. Il écoute ce qu'on lui dit, puis il recoupe. Google et les assistants d'IA font pareil : ils lisent votre site, votre fiche Google, puis l'annuaire de l'Ordre, et ils comparent.
+
+Ce que montre l'annuaire en ligne de l'Ordre National des Opticiens du Cameroun : la région du Centre occupe les lignes 1 à 76, toutes à Yaoundé. Pour chaque cabinet, un numéro d'inscription, un numéro d'arrêté, le nom de l'opticien responsable. Et une dizaine de noms qui finissent par « Sarl », que personne ne lit sur l'enseigne.
+
+Ce qui change la donne, en une après-midi :
+
+Publier sur votre page À propos votre numéro d'inscription, votre numéro d'arrêté et le nom de l'opticien responsable.
+Relier en une phrase le nom de l'enseigne à la raison sociale du registre.
+Garder le nom de l'enseigne sur la fiche Google : ses consignes n'acceptent « SARL » que s'il figure sur la devanture.
+Écrire « examen de la vue », pas « consultation » : la loi n° 99/001 réserve les consultations ophtalmologiques à l'ophtalmologue.
+
+Nous vendons de la visibilité. Nous venons d'écrire un guide entier pour dire que la meilleure preuve d'un opticien se recopie gratuitement depuis son propre mur. Notre service commercial a été prévenu.
+
+Le guide complet, en français :
+
+https://afrishieldai.com/blog/visibilite-google-opticien-yaounde
+
+#Yaoundé #Cameroun #Opticien #GoogleMaps #VisibilitéIA
+
+Alors, vous êtes agréé ? Le cadre au mur dit oui. Il est temps que votre site le dise aussi.`,
+  },
+  {
+    slug: 'coworking-space-marketing-in-nairobi',
+    title: 'Coworking Space Marketing in Nairobi: Getting Found on Google and AI',
+    cardTitle: 'Coworking space marketing in Nairobi',
+    metaTitle: 'Coworking Space Marketing in Nairobi',
+    description:
+      'Coworking space marketing in Nairobi: what live searches show, why listing sites publish prices first, and what Google and ChatGPT need from a space.',
+    lede:
+      'Three Nairobi coworking searches were checked on 30 November 2026. Listing and booking sites held three and four of the ten first-page results, and no independent space showed a price in its snippet. This guide covers neighbourhood targeting, the four kinds of member, listing sites, the facts members check, AI crawler access and review rules.',
+    category: 'Local visibility',
+    published: '2026-11-30',
+    modified: '2026-11-30',
+    readingMinutes: 10,
+    primaryKeyword: 'coworking space marketing in nairobi',
+    image: {
+      src: '/images/blog-coworking-space-marketing-in-nairobi.webp',
+      alt: 'Three people working on laptops at separate wooden desks in a bright shared office with large windows and potted plants.',
+    },
+    linkedin: `"Do you have backup power?"
+
+If you run a coworking space in Nairobi, you have answered that question on WhatsApp more times than you have refilled the coffee machine. That one is fine. The expensive version is the person who never asks you, because they asked ChatGPT from a hotel in Westlands and it named somebody else.
+
+Think of Google as a member who books without a tour. It cannot walk in, hear the generator take over or test the Wi-Fi on a Tuesday afternoon. It reads what is written about you, and it believes what it reads. ChatGPT works the same way.
+
+We ran three Nairobi coworking searches on 30 November.
+
+For "coworking space Westlands day pass", four independent spaces made page one. Not one of them showed a price in its snippet. The booking sites did, in KES.
+
+For "how much does a coworking space cost in Nairobi per month", the first result was a single operator's own price page. Plain text, prices in KES, ahead of every listing site.
+
+What actually moves a Nairobi space:
+
+- A complete Google Business Profile, with the pin on the real entrance.
+- One page per neighbourhood: Westlands, Kilimani, Upper Hill. "Centrally located" matches nothing anyone types.
+- Day, monthly and meeting-room prices in KES on your own site.
+- Power, internet, company invoices and access hours written down, not explained on the phone.
+- A robots.txt that lets OAI-SearchBot in. OpenAI says sites that block it are not shown in ChatGPT search answers.
+- A review request to every member after week one. No free day pass for five stars: Google's policy forbids it.
+
+Google also states, in writing, that nobody can pay for a better local ranking. That includes agencies like us, which is a sentence our sales team has asked us to stop quoting.
+
+The full guide, with the search data:
+
+https://afrishieldai.com/blog/coworking-space-marketing-in-nairobi
+
+#Nairobi #Kenya #Coworking #GoogleMaps #AIVisibility
+
+So, do you have backup power? Write the answer on your website, and let the generator do the talking.`,
+  },
+  {
+    slug: 'marketing-digital-clinique-cameroun',
+    title:
+      'Marketing digital pour une clinique au Cameroun : ce que la déontologie permet, et ce qui amène des patients',
+    cardTitle: 'Marketing digital d’une clinique au Cameroun',
+    metaTitle: 'Marketing digital : clinique au Cameroun',
+    description:
+      'Marketing digital pour clinique au Cameroun : ce que le Code de déontologie interdit, et ce qui remplit l’agenda : fiche Google, WhatsApp, avis, site.',
+    lede:
+      'Le décret n° 83-166 du 12 avril 1983 portant Code de déontologie des médecins du Cameroun interdit la publicité et la réclame sans but exclusivement scientifique ou éducatif. Le marketing digital d’une clinique à Douala ou à Yaoundé repose donc sur l’information : une fiche Google complète, un numéro WhatsApp qui répond, des avis demandés à chaque patient et une page par service.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-11-27',
+    modified: '2026-11-27',
+    readingMinutes: 10,
+    primaryKeyword: 'marketing digital pour clinique au cameroun',
+    image: {
+      src: '/images/blog-marketing-digital-clinique-cameroun.webp',
+      alt: 'Un médecin en chemise blanche parle à un patient en chemise bleue assis de l’autre côté d’un bureau, le brassard d’un tensiomètre au bras, dans un cabinet de consultation lumineux.',
+    },
+    linkedin: `« Docteur, on vous propose un pack croissance : publicité par pathologie, concours sur Instagram, une consultation offerte au gagnant. »
+
+Si vous dirigez une clinique à Douala ou à Yaoundé, vous avez déjà reçu cette brochure. Elle est en FCFA. Elle a visiblement été écrite pour un autre pays.
+
+Petit détail : au Cameroun, le Code de déontologie des médecins, décret n° 83-166 du 12 avril 1983, interdit tout procédé de publicité ou de réclame sans but exclusivement scientifique ou éducatif. Il fixe même la taille de la plaque sur la porte : 25 cm sur 30.
+
+Le texte date de 1983. Il n'avait pas prévu Instagram. Mais il se transpose très bien : informer, oui. Vanter, non.
+
+Et bonne nouvelle, informer est justement ce qui marche sur Google et dans ChatGPT.
+
+Pensez à Google comme à un patient qui ne franchit jamais la porte. Il ne voit ni votre laboratoire ni vos médecins. Il lit ce qui est écrit sur vous, et il croit ce qu'il lit.
+
+Ce qu'il lui faut, dans l'ordre :
+
+Une fiche Google revendiquée, avec le repère sur la bonne entrée, les vrais horaires et le bon numéro.
+Un WhatsApp au nom de la clinique, tenu par l'accueil. C'est votre vrai système de rendez-vous.
+Un avis demandé à chaque patient après la consultation. À tous, sans cadeau, et sans jamais confirmer en public qu'une personne est patiente.
+Une page par service sur votre site, qui explique au lieu de promettre.
+
+Google l'écrit lui-même : aucun paiement ne fait monter dans le classement local.
+
+Nous vendons de la visibilité, et nous venons d'expliquer comment faire les trois premières étapes gratuitement. Notre service commercial reste très digne.
+
+Le guide complet, en français :
+
+https://afrishieldai.com/blog/marketing-digital-clinique-cameroun
+
+#Cameroun #Douala #Yaoundé #SantéPrivée #MarketingMédical
+
+Gardez la brochure du pack croissance. Elle fait un excellent sous-main.`,
+  },
+  {
+    slug: 'hotel-marketing-in-arusha',
+    title: 'Hotel Marketing in Arusha: Getting Found on Google and AI',
+    cardTitle: 'Hotel marketing in Arusha',
+    metaTitle: 'Hotel Marketing in Arusha: Google and AI',
+    description:
+      'Hotel marketing in Arusha: what four live hotel searches show, why booking platforms win the broad ones, and how a lodge wins the narrow ones.',
+    lede:
+      'Four Arusha hotel searches were checked on 26 November 2026. The broad search returned one hotel website in ten results; a narrow search for lodges in Usa River returned four. This guide covers the three Arusha hotel markets, the role of safari operators in choosing first-night beds, what OTA commission pays for, and what AI assistants need before they name a hotel.',
+    category: 'Local visibility',
+    published: '2026-11-26',
+    modified: '2026-11-26',
+    readingMinutes: 10,
+    primaryKeyword: 'hotel marketing in arusha',
+    image: {
+      src: '/images/blog-hotel-marketing-in-arusha.webp',
+      alt: 'A man in khaki clothes stands outside a raised tented lodge room with a green corrugated roof, yellow flowers and forested hills behind, near Arusha, Tanzania.',
+    },
+    linkedin: `Every Arusha hotelier knows this booking. It arrives at eleven at night, through a platform, from a guest whose first WhatsApp message says: we found you on your Instagram, loved the verandas.
+
+They did find you. Then they searched your name and clicked the first result. It was not your website.
+
+Lovely verandas. Somebody else's commission.
+
+On 26 November we ran four Arusha hotel searches and counted whose pages came back.
+
+Best hotel in Arusha: one hotel website in ten results.
+Hotel near Kilimanjaro airport: one.
+Where to stay in Arusha before a safari: six of the ten were written by safari operators.
+Lodge in Usa River Arusha: four lodges' own sites. The narrower the search, the more room for the property.
+
+Think of the market in town. The stall with no sign still sells to its regulars. Everyone else buys from whoever wrote the price on a board.
+
+The board, for a hotel or lodge:
+
+Driving times to the airport, to town and to the park gate, written in text.
+One page per room type, with a from-price in USD.
+A page for safari operators: transfer times, late check-in, parking for the vehicle, a trade contact. On a safari package, they choose the bed.
+A Google Business Profile with every field filled in.
+
+We are a company that spent a Thursday counting search results so a hotel would not have to. Not our most glamorous Thursday.
+
+The full guide, with the order of work:
+
+https://afrishieldai.com/blog/hotel-marketing-in-arusha
+
+#Arusha #Tanzania #HotelMarketing #DirectBookings #Hospitality
+
+Keep the verandas. Just make sure the next guest who searches for them lands on your own page.`,
+  },
+  {
     slug: 'seo-for-safari-companies-in-tanzania',
     title: 'SEO for Safari Companies in Tanzania: What Our Arusha and Moshi Audits Found',
     cardTitle: 'SEO for safari companies in Tanzania',
