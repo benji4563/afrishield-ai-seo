@@ -67,6 +67,7 @@ reconcile.
 | coworking space marketing in nairobi | NICHE — coworking × Nairobi | `/blog/coworking-space-marketing-in-nairobi` | 2026-11-30 | Live |
 | visibilité google pour opticien à yaoundé | NICHE — clinics × Yaoundé × FR | `/blog/visibilite-google-opticien-yaounde` | 2026-12-01 | Live |
 | visibilité ia opticiens cameroun | NICHE — clinics × Douala/Yaoundé × own data (research) | `/blog/indice-visibilite-ia-opticiens-cameroun-2026` | 2026-12-01 | Live |
+| hotel marketing in zanzibar for direct bookings | NICHE — hospitality × Zanzibar | `/blog/hotel-marketing-in-zanzibar` | 2026-12-03 | Live |
 
 ## Deliberately not targeted
 

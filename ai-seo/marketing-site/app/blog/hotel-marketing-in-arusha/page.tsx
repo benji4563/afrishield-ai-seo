@@ -297,6 +297,9 @@ export default function Post() {
           property that disappears from them disappears from most guests. The aim is to change the mix,
           which our guide to{' '}
           <a href="/blog/how-to-reduce-ota-commission">reducing OTA commission</a> sets out step by step.
+          For the guest who already knows the property&rsquo;s name, our guide to{' '}
+          <a href="/blog/hotel-marketing-in-zanzibar">hotel marketing in Zanzibar for direct bookings</a>{' '}
+          covers putting the official site in Google&rsquo;s booking options.
         </p>
 
         <h2 id="ai">What an assistant needs before it names a hotel</h2>

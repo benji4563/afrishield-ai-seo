@@ -681,5 +681,17 @@
     "photographerUrl": "https://www.pexels.com/@shkrabaanthony",
     "alt": "Un homme souriant porte une monture d’essai d’opticien devant ses yeux, dans un cabinet d’examen de la vue aux murs clairs, un appareil de mesure en arrière-plan.",
     "avgColor": "#CDBDB1"
+  },
+  {
+    "slot": "blog-hotel-marketing-in-zanzibar",
+    "file": "images/blog-hotel-marketing-in-zanzibar.webp",
+    "source": "Pexels",
+    "query": "zanzibar beach bungalow",
+    "pexelsId": 40437674,
+    "pexelsUrl": "https://www.pexels.com/photo/scenic-beachfront-huts-in-zanzibar-tanzania-40437674/",
+    "photographer": "Mark",
+    "photographerUrl": "https://www.pexels.com/@mark-391112938",
+    "alt": "A row of thatched beach huts and wooden decks behind a white sand beach lined with palm trees on the coast of Zanzibar.",
+    "avgColor": "#9F9387"
   }
 ]

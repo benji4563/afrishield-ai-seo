@@ -69,6 +69,57 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'hotel-marketing-in-zanzibar',
+    title: 'Hotel Marketing in Zanzibar for Direct Bookings',
+    cardTitle: 'Hotel marketing in Zanzibar for direct bookings',
+    metaTitle: 'Zanzibar Hotel Marketing: Direct Bookings',
+    description:
+      'Hotel marketing in Zanzibar for direct bookings: why the name search decides who earns the commission, and how to list your site in Google’s booking options.',
+    lede:
+      'Three Zanzibar hotel searches were checked on 3 December 2026. The island-wide search returned no hotel website in ten results; a search for hotels in Paje returned five. This guide covers why direct bookings are lost when guests search a hotel by name, Google’s free booking links, beach-level pages, the booking route on a phone and what AI assistants need.',
+    category: 'Local visibility',
+    published: '2026-12-03',
+    modified: '2026-12-03',
+    readingMinutes: 10,
+    primaryKeyword: 'hotel marketing in zanzibar for direct bookings',
+    image: {
+      src: '/images/blog-hotel-marketing-in-zanzibar.webp',
+      alt: 'A row of thatched beach huts and wooden decks behind a white sand beach lined with palm trees on the coast of Zanzibar.',
+    },
+    linkedin: `Every Zanzibar hotelier has had this guest. They arrive, they love the place, and at dinner they say: we saw your sunrise video months ago, we knew we had to come.
+
+Lovely. Then you check the booking. It came through a platform.
+
+They found you on your own video. They chose you before they searched. And when they searched your name, the first place to book you was somebody else.
+
+Same sunrise. Somebody else's commission.
+
+On 3 December we ran three Zanzibar hotel searches and counted whose pages came back.
+
+Best boutique hotel in Zanzibar: no hotel website in ten results. Three of the ten were Facebook groups, strangers asking strangers.
+Hotel in Paje: five hotels' own sites.
+Boutique hotel in Stone Town: two small independent hotels at positions one and two, above every platform.
+
+Think of a guest who walks all the way to your gate, then finds it locked and a man outside selling your rooms. That is the name search when your own site is not in Google's booking options.
+
+What changes it:
+
+Google shows free booking links on hotel name searches. No fee, and no one can buy a better place among them. Your booking engine provider can usually connect you.
+A direct booking route that confirms on a phone at ten at night, Zanzibar time.
+A reason to book direct that is not a lower price: a transfer, a late check-out, a dinner.
+A page for your own beach, written the way guests search.
+
+We are a company that spent a morning counting search results so a hotel would not have to. The sea was nicer.
+
+The full guide:
+
+https://afrishieldai.com/blog/hotel-marketing-in-zanzibar
+
+#Zanzibar #Tanzania #HotelMarketing #DirectBookings #Hospitality
+
+Keep posting the sunrise. Just make sure the gate is open when they come looking.`,
+  },
+  {
     slug: 'indice-visibilite-ia-opticiens-cameroun-2026',
     title:
       'Indice de visibilité IA des opticiens au Cameroun 2026 : connus de ChatGPT, rarement recommandés',
