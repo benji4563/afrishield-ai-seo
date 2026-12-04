@@ -237,3 +237,5 @@
 .ah-item { display: flex; align-items: center; gap: 40px; padding-right: 40px; white-space: nowrap; font-family: var(--font-mono, ui-monospace), monospace; font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .72); }
 .ah-item::after { content: ""; width: 6px; height: 6px; background: #5CBE91; transform: rotate(45deg); }
 @keyframes ah-marquee { to { transform: translateX(-50%); } }
+/* Start the photo under the fixed 68px nav so the doctor's smile stays in view. */
+@media (min-width: 1024px) { .ah-bg { top: 64px; } }

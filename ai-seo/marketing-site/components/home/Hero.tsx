@@ -86,7 +86,7 @@ export function Hero() {
             fill
             priority
             sizes={PHOTO.sizes}
-            className="object-cover object-[70%_35%]"
+            className="object-cover object-[72%_0%]"
           />
         </div>
 
