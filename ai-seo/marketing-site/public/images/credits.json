@@ -693,5 +693,17 @@
     "photographerUrl": "https://www.pexels.com/@mark-391112938",
     "alt": "A row of thatched beach huts and wooden decks behind a white sand beach lined with palm trees on the coast of Zanzibar.",
     "avgColor": "#9F9387"
+  },
+  {
+    "slot": "blog-espace-coworking-douala-google-chatgpt",
+    "file": "images/blog-espace-coworking-douala-google-chatgpt.webp",
+    "source": "Pexels",
+    "query": "african coworking office",
+    "pexelsId": 9301254,
+    "pexelsUrl": "https://www.pexels.com/photo/man-and-woman-looking-at-laptop-screen-9301254/",
+    "photographer": "Mikhail Nilov",
+    "photographerUrl": "https://www.pexels.com/@mikhail-nilov",
+    "alt": "Une femme debout se penche vers un homme assis devant un ordinateur portable, dans un open space lumineux aux bureaux en bois clair.",
+    "avgColor": "#A0998F"
   }
 ]

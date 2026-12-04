@@ -455,6 +455,11 @@ export default function Post() {
           <a href="/blog/visibilite-google-opticien-douala">
             notre guide de la visibilité Google d’un opticien à Douala
           </a>
+          . Pour un espace installé à Douala, où les sociétés liées au port cherchent salles de
+          réunion et domiciliation, lisez{' '}
+          <a href="/blog/espace-coworking-douala-google-chatgpt">
+            notre guide pour faire trouver un coworking à Douala sur Google et ChatGPT
+          </a>
           .
         </p>
 

@@ -69,6 +69,51 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'espace-coworking-douala-google-chatgpt',
+    title: 'Espace de coworking à Douala : être trouvé sur Google et ChatGPT',
+    cardTitle: 'Coworking à Douala : Google et ChatGPT',
+    metaTitle: 'Coworking à Douala : Google et ChatGPT',
+    description:
+      'Espace de coworking à Douala : être trouvé sur Google et ChatGPT avec une fiche validée, des prix en FCFA, une page de quartier et la règle de domiciliation.',
+    lede:
+      'Quatre recherches Google sur les coworkings de Douala ont été relevées le 4 décembre 2026. Sur « espace de coworking Douala », les sites des espaces indépendants occupaient quatre des dix premiers résultats, et huit extraits sur dix affichaient un prix sur la recherche d’Akwa. Ce guide couvre les sites d’annonces, la page de quartier, les prix en FCFA, la domiciliation et ChatGPT.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-04',
+    modified: '2026-12-04',
+    readingMinutes: 10,
+    primaryKeyword: 'espace de coworking à douala : être trouvé sur google et chatgpt',
+    image: {
+      src: '/images/blog-espace-coworking-douala-google-chatgpt.webp',
+      alt: 'Une femme debout se penche vers un homme assis devant un ordinateur portable, dans un open space lumineux aux bureaux en bois clair.',
+    },
+    linkedin: `Tout gestionnaire de coworking à Douala connaît ce message WhatsApp de 21 h 40 :
+« Bonsoir, vous avez une salle pour demain 9 h ? Mon client arrive de N'Djamena. »
+
+Vous avez la salle. Le client, lui, a déjà réservé ailleurs. À 21 h 30, il avait posé la question à Google.
+
+Le 4 décembre, nous avons compté la première page de Google pour « espace de coworking Douala ».
+Sur dix résultats : deux réseaux internationaux, deux sites d'annonces, deux pages Facebook et Instagram. Quatre places seulement pour les sites des espaces indépendants.
+
+Sur « coworking Akwa Douala prix journée », huit extraits sur dix affichaient un prix. Le premier résultat n'était même pas un site : une publication dans un groupe Facebook, avec le prix de la journée.
+
+C'est le marché, tout simplement. Le vendeur qui annonce son prix vend pendant que son voisin attend qu'on lui demande.
+
+Ce qui fait la différence, en clair :
+→ une fiche Google validée, au nom exact de l'espace
+→ les prix en FCFA écrits sur le site, pas sur une affiche Instagram
+→ une page sur votre quartier, repères compris
+→ et une règle à expliquer à vos clients : une société seulement domiciliée chez vous ne peut pas créer sa fiche Google à votre adresse. Google l'interdit pour les bureaux virtuels.
+
+Nous avons écrit tout le guide gratuitement, y compris la partie qui ne coûte rien. Notre comptable l'a noté.
+
+https://afrishieldai.com/blog/espace-coworking-douala-google-chatgpt
+
+#Douala #Coworking #Cameroun #GoogleMaps #VisibilitéIA
+
+La salle de 9 h est toujours libre, d'ailleurs. Le prochain client de N'Djamena tapera peut-être votre quartier. Autant que la réponse y soit écrite.`,
+  },
+  {
     slug: 'hotel-marketing-in-zanzibar',
     title: 'Hotel Marketing in Zanzibar for Direct Bookings',
     cardTitle: 'Hotel marketing in Zanzibar for direct bookings',

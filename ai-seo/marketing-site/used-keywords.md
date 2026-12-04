@@ -68,6 +68,7 @@ reconcile.
 | visibilité google pour opticien à yaoundé | NICHE — clinics × Yaoundé × FR | `/blog/visibilite-google-opticien-yaounde` | 2026-12-01 | Live |
 | visibilité ia opticiens cameroun | NICHE — clinics × Douala/Yaoundé × own data (research) | `/blog/indice-visibilite-ia-opticiens-cameroun-2026` | 2026-12-01 | Live |
 | hotel marketing in zanzibar for direct bookings | NICHE — hospitality × Zanzibar | `/blog/hotel-marketing-in-zanzibar` | 2026-12-03 | Live |
+| espace de coworking à douala : être trouvé sur google et chatgpt | NICHE — coworking × Douala × FR | `/blog/espace-coworking-douala-google-chatgpt` | 2026-12-04 | Live |
 
 ## Deliberately not targeted
 
