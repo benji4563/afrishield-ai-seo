@@ -47,127 +47,171 @@ function ProofRow() {
   );
 }
 
+/** H1 words, split so each can rise in. The text content is unchanged. */
+const H1_WORDS = ['Are', 'your', 'customers', 'finding', 'your', 'business', 'on', 'Google', 'and'];
+const H1_GREEN_FROM = 7; // "Google and AI search?" is green; "AI search?" is underlined
+const H1_MARK = 'AI search?';
+
+/** Decorative engine ribbon under the hero; aria-hidden, so it adds no copy. */
+const RIBBON = ['Google Search', 'Google Maps', 'ChatGPT', 'Gemini', 'Perplexity', 'Claude', 'Copilot'];
+
+const PHOTO = {
+  src: '/images/home-hero-clinic.webp',
+  alt: "A smiling doctor in a white coat listens to a patient's chest with a stethoscope.",
+  // Same src and sizes for both placements, so the browser fetches it once.
+  sizes: '100vw',
+};
+
 export function Hero() {
   return (
     <section className="surface-light pb-[72px]">
       {/*
-       * Answer Card hero, 2026-11-30 (visual-transformation-2026-11, Concept A):
-       * the skyline said "Africa" but not what we sell. The photo is now a
-       * practitioner in one of our niches, and the engine card became a query
-       * chip and an AI answer card (labelled Example). Copy, buttons, H1 and
-       * tracking are unchanged. History of the previous hero below.
+       * Cinematic hero, 2026-12-04. Ben's brief: an African clinic scene (a
+       * Black female doctor with a Black patient) and a hero that feels like a
+       * top digital platform, not flat - benchmark: the Ojong Consulting hero.
+       * The hero alone goes dark (ink, like the nav it sits under) with the
+       * photo full-bleed on a slow zoom; every section below stays light, so
+       * the 2026-11-04 "the site is dark" feedback still holds for the page.
+       * H1 text, copy, buttons, destinations and tracking are unchanged.
        *
-       * Daylight Lagos hero, 2026-11-04. A client called the site "dark", and
-       * the side-by-side stock photo that replaced the dusk skyline read as
-       * generic. This puts a bright Lagos waterfront skyline edge to edge, with
-       * a cream wash on the left so the ink headline keeps full contrast and
-       * the city stays clear on the right. Copy, buttons and the H1 are
-       * unchanged from the original hero.
+       * History: Answer Card hero (2026-11-30, optometrist photo on cream);
+       * daylight Lagos skyline (2026-11-04); dusk skyline before that.
        */}
-      <div className="relative isolate overflow-hidden pb-[56px] pt-[108px] md:pt-[132px] lg:pb-[120px] lg:pt-[160px]">
-        {/*
-         * On large screens the photo fills only the right 55-62%, so the Civic
-         * Centre tower lands beside the headline rather than behind it; a
-         * full-width photo put the busiest part of the skyline under the H1.
-         * Its left edge feathers into the cream page colour. overflow-hidden keeps
-         * the load-in zoom (scale 1.06) from spilling past that feather.
-         */}
-        <div className="absolute inset-y-0 right-0 -z-20 hidden overflow-hidden lg:block lg:w-[55%] xl:w-[62%]">
+      <div className="ah-hero">
+        {/* Desktop: the photo fills the hero behind an ink wash. */}
+        <div className="ah-bg hidden lg:block" aria-hidden="true">
           <Image
-            src="/images/home-hero-optician.webp"
-            alt="An optometrist in a white coat checks a patient's eyes with a pen light during an eye examination."
+            src={PHOTO.src}
+            alt=""
             fill
             priority
-            sizes="(min-width: 1280px) 62vw, (min-width: 1024px) 55vw, 100vw"
-            className="animate-hero-settle object-cover object-[78%_40%]"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-y-0 left-0 w-2/5 bg-gradient-to-r from-bone to-transparent"
+            sizes={PHOTO.sizes}
+            className="object-cover object-[70%_35%]"
           />
         </div>
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 -z-10 hidden h-24 bg-gradient-to-t from-bone to-transparent lg:block"
-        />
 
         <div className="container-page">
           <div className="container-inner">
-            <div className="animate-rise-in max-w-[640px]">
-              {/*
-               * Conversion rework, 2026-11 (reports/homepage-conversion-audit-2026-11-23.md):
-               * the free AI-visibility check is the first step, the call second.
-               *
-               * The brand name stays inside the H1, on its own line. Google
-               * resolves "AfriShield AI" to afrishield.org - a different company
-               * - partly because this page's primary heading once never said the
-               * name. The question is the headline; the name keeps the entity.
-               */}
-              <h1 className="mt-0">
-                <span className="eyebrow-light block">
-                  AfriShield AI<span className="hidden sm:inline"> · AI visibility for African businesses</span>
-                </span>
-                <span className="sr-only">: </span>
-                <span className="h1 mt-4 block max-w-[19ch] sm:mt-6">
-                  Are your customers finding your business on Google and AI search?
-                </span>
-              </h1>
-              <p className="mt-5 max-w-[52ch] text-lead text-ink/75 sm:mt-7">
-                Discover whether ChatGPT, Gemini, Perplexity and Google can find and
-                recommend your business. Get a clear assessment of your online
-                visibility and what to improve to attract more customers.
-              </p>
-              <div className="mt-7 flex flex-wrap gap-3 sm:mt-9">
-                <Button
-                  href="/ai-visibility-check"
-                  variant="accent-light"
-                  className="h-12 w-full px-4 text-[12.5px] sm:w-auto sm:px-7 sm:text-[14px]"
-                  cta={{ location: 'hero', target: 'free_check' }}
+            <div className="flex flex-col pb-14 pt-[112px] md:pt-[136px] lg:min-h-[min(calc(100svh-52px),900px)] lg:justify-center lg:pb-[150px] lg:pt-[150px]">
+              <div className="max-w-[660px]">
+                {/*
+                 * Conversion rework, 2026-11 (reports/homepage-conversion-audit-2026-11-23.md):
+                 * the free AI-visibility check is the first step, the call second.
+                 *
+                 * The brand name stays inside the H1, on its own line. Google
+                 * resolves "AfriShield AI" to afrishield.org - a different company
+                 * - partly because this page's primary heading once never said the
+                 * name. The question is the headline; the name keeps the entity.
+                 */}
+                <h1 className="mt-0">
+                  <span className="eyebrow-dark ah-eyebrow ah-fade">
+                    <span>
+                      AfriShield AI<span className="hidden sm:inline"> · AI visibility for African businesses</span>
+                    </span>
+                  </span>
+                  <span className="sr-only">: </span>
+                  <span className="h1 mt-5 block max-w-[19ch] text-white sm:mt-7">
+                    {H1_WORDS.map((word, i) => (
+                      <span key={i}>
+                        <span className="ah-w">
+                          <span
+                            className={i >= H1_GREEN_FROM ? 'text-green-300' : undefined}
+                            style={{ animationDelay: `${0.12 + i * 0.07}s` }}
+                          >
+                            {word}
+                          </span>
+                        </span>{' '}
+                      </span>
+                    ))}
+                    <span className="ah-w">
+                      <span className="ah-mark" style={{ animationDelay: `${0.12 + H1_WORDS.length * 0.07}s` }}>
+                        {H1_MARK}
+                        <svg viewBox="0 0 400 18" preserveAspectRatio="none" aria-hidden="true">
+                          <path d="M2 13 C 90 3, 210 3, 398 9" />
+                        </svg>
+                      </span>
+                    </span>
+                  </span>
+                </h1>
+                <p
+                  className="ah-slide mt-6 max-w-[52ch] text-lead text-white/80 sm:mt-8"
+                  style={{ animationDelay: '0.75s' }}
                 >
-                  Get my free AI visibility check
-                </Button>
-                <Button
-                  href="/contact"
-                  variant="ghost-light"
-                  className="h-12 bg-white/70 backdrop-blur-sm"
-                  cta={{ location: 'hero', target: 'consultation' }}
-                >
-                  Book a consultation
-                </Button>
+                  Discover whether ChatGPT, Gemini, Perplexity and Google can find and
+                  recommend your business. Get a clear assessment of your online
+                  visibility and what to improve to attract more customers.
+                </p>
+                <div className="ah-fade mt-8 flex flex-wrap gap-3 sm:mt-10" style={{ animationDelay: '0.9s' }}>
+                  <Button
+                    href="/ai-visibility-check"
+                    variant="accent"
+                    className="h-12 w-full px-4 text-[12.5px] shadow-[0_10px_40px_-10px_rgba(92,190,145,0.6)] sm:w-auto sm:px-7 sm:text-[14px]"
+                    cta={{ location: 'hero', target: 'free_check' }}
+                  >
+                    Get my free AI visibility check
+                  </Button>
+                  <Button
+                    href="/contact"
+                    variant="ghost-dark"
+                    className="h-12 bg-white/5 backdrop-blur-sm"
+                    cta={{ location: 'hero', target: 'consultation' }}
+                  >
+                    Book a consultation
+                  </Button>
+                </div>
+                <p className="ah-fade mt-6 text-small font-medium text-white/70" style={{ animationDelay: '1.05s' }}>
+                  Free · One-page visibility report · Delivered within 48 hours
+                </p>
+                {/* The Google rating and the Baromètre are shown once, in the linked
+                    ProofRow under the hero (decision 2026-11-30). */}
               </div>
-              <p className="mt-6 text-small font-medium text-ink/65">
-                Free · One-page visibility report · Delivered within 48 hours
-              </p>
-              {/* The Google rating and the Baromètre are shown once, in the linked
-                  ProofRow under the hero (decision 2026-11-30); the unlinked repeat
-                  that sat here was removed. */}
-            </div>
 
-            {/* Frosted card: floats over the skyline from xl up; below the buttons on lg,
-                where floating it would collide with the small print. */}
-            <HeroAnswer className="hidden lg:mt-10 lg:block xl:absolute xl:bottom-[56px] xl:right-[max(70px,calc((100vw-1264px)/2+70px))] xl:mt-0" />
+              {/* Desktop: the Answer Card floats over the photo, bottom right. */}
+              <div
+                className="ah-fade hidden xl:absolute xl:bottom-[104px] xl:right-[max(70px,calc((100vw-1264px)/2+70px))] xl:block"
+                style={{ animationDelay: '1.25s' }}
+              >
+                <HeroAnswer tone="dark" className="ah-float" />
+              </div>
+              <div className="ah-fade mt-12 hidden lg:block xl:hidden" style={{ animationDelay: '1.25s' }}>
+                <HeroAnswer tone="dark" />
+              </div>
 
-            {/*
-             * Below lg the text spans the whole width, so a photo behind it
-             * would have to be washed out to a ghost. Instead the skyline gets
-             * its own full-bleed, full-colour band under the buttons. Same src
-             * and sizes as the desktop image, so the browser fetches it once.
-             */}
-            <div className="relative -mx-[30px] mt-12 aspect-[16/10] overflow-hidden md:-mx-[70px] lg:hidden">
-              <Image
-                src="/images/home-hero-optician.webp"
-                alt="An optometrist in a white coat checks a patient's eyes with a pen light during an eye examination."
-                fill
-                sizes="(min-width: 1280px) 62vw, (min-width: 1024px) 55vw, 100vw"
-                className="animate-hero-settle object-cover object-[62%_35%]"
-              />
+              {/* Below lg: the photo becomes a framed, full-colour panel. */}
+              <div className="relative mt-12 lg:hidden">
+                <div className="ah-frame relative aspect-[4/3] rounded-card sm:aspect-[16/10]">
+                  <Image
+                    src={PHOTO.src}
+                    alt={PHOTO.alt}
+                    fill
+                    sizes={PHOTO.sizes}
+                    className="object-cover object-[62%_40%]"
+                  />
+                </div>
+                <div className="ah-fade relative z-10 -mt-16 px-3 sm:-mt-20" style={{ animationDelay: '1.1s' }}>
+                  <HeroAnswer tone="dark" className="mx-auto" />
+                </div>
+              </div>
             </div>
-            <HeroAnswer className="relative z-10 -mt-10 mx-auto lg:hidden" />
+          </div>
+        </div>
+
+        <div className="ah-ribbon lg:absolute lg:inset-x-0 lg:bottom-0" aria-hidden="true">
+          <div className="ah-track">
+            {[0, 1].map((copy) => (
+              <div key={copy} className="flex">
+                {RIBBON.map((name) => (
+                  <span key={name} className="ah-item">
+                    {name}
+                  </span>
+                ))}
+              </div>
+            ))}
           </div>
         </div>
       </div>
 
-      <div className="container-page">
+      <div className="container-page mt-[56px]">
         <div className="container-inner">
           {/* GEO answer block — factual, entity-dense, in the server HTML. */}
           <ProofRow />

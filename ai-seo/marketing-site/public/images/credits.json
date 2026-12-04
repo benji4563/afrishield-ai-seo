@@ -628,14 +628,16 @@
   },
   {
     "slot": "home-hero",
-    "file": "images/home-hero-optician.webp",
-    "query": "black optometrist",
-    "pexelsId": 7580252,
-    "pexelsUrl": "https://www.pexels.com/photo/woman-in-white-suit-looking-at-mans-eye-with-pen-flashlight-7580252/",
-    "photographer": "cottonbro studio",
-    "photographerUrl": "https://www.pexels.com/@cottonbro",
-    "alt": "An optometrist in a white coat checks a patient's eyes with a pen light during an eye examination.",
-    "avgColor": "#9D968E"
+    "file": "images/home-hero-clinic.webp",
+    "query": "black doctor patient",
+    "source": "Unsplash",
+    "unsplashUrl": "https://unsplash.com/photos/a-doctor-holding-a-stethoscope-l0OrK3HRWdI",
+    "photographer": "Nappy",
+    "photographerUrl": "https://unsplash.com/@nappystudio",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "edit": "Mirrored horizontally so the patient sits under the headline",
+    "alt": "A smiling doctor in a white coat listens to a patient's chest with a stethoscope.",
+    "avgColor": "#5E5650"
   },
   {
     "slot": "serve-small",

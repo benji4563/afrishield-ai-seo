@@ -33,14 +33,25 @@ const ENGINES = ['Google', 'ChatGPT', 'Perplexity', 'Gemini', 'Claude'];
  * Hero artefact: a query chip linked by a signal line to an AI answer card.
  * Replaces the old engine card and keeps its wording and engine list.
  */
-export function HeroAnswer({ className = '' }: { className?: string }) {
+export function HeroAnswer({
+  className = '',
+  tone = 'light',
+}: {
+  className?: string;
+  /** 'dark' when the card sits on the ink hero: the query bubble turns to glass. */
+  tone?: 'light' | 'dark';
+}) {
+  const bubble =
+    tone === 'dark'
+      ? 'border border-white/20 bg-white/10 backdrop-blur-md'
+      : 'bg-ink';
   return (
     <figure
       className={`w-full max-w-[380px] ${className}`}
-      aria-label="Example: a customer asks an AI assistant for the best optician near them, and the answer recommends your clinic."
+      aria-label="Example: a patient asks an AI assistant for the best clinic near them, and the answer recommends your clinic."
     >
-      <div className="ml-auto w-fit max-w-[300px] rounded-[18px] rounded-br-[4px] bg-ink px-4 py-2.5 text-[14px] leading-snug text-white shadow-md">
-        Best optician near me in Douala?
+      <div className={`ml-auto w-fit max-w-[300px] rounded-[18px] rounded-br-[4px] px-4 py-2.5 text-[14px] leading-snug text-white shadow-md ${bubble}`}>
+        Best clinic near me in Douala?
       </div>
       <SignalLine className="ml-auto mr-10 h-8 w-3" />
       <div className="rounded-card border border-white/70 bg-white/90 p-4 shadow-lg backdrop-blur-md">
@@ -52,9 +63,9 @@ export function HeroAnswer({ className = '' }: { className?: string }) {
           {EXAMPLE}
         </div>
         <p className="mt-3 text-[14px] leading-relaxed text-ink">
-          For an eye test in Douala, <mark className="bg-green-50 px-1 font-semibold text-ink">your clinic</mark> is a
+          For a consultation in Douala, <mark className="bg-green-50 px-1 font-semibold text-ink">your clinic</mark> is a
           strong choice: <span className="whitespace-nowrap">4.8 ★ on Google</span>, open until 19:00 in Akwa, with
-          frame prices listed online.
+          consultation prices listed online.
         </p>
         <div className="mt-4 border-t border-ink/10 pt-3">
           <p className="text-[11.5px] font-medium text-ink/70">Optimised for search and AI answers</p>
