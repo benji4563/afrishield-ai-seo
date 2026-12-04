@@ -181,3 +181,61 @@
     animation-play-state: paused;
   }
 }
+
+/* ------------------------------------------------------------------------
+   Cinematic homepage hero, 2026-12-04 (namespaced ah-*). CSS only, no JS.
+   Pattern taken from the Ojong Consulting hero: full-bleed photo on a slow
+   Ken Burns zoom, an ink wash for the headline, a green glow and dot grid,
+   headline words rising in, and the Answer Card floating on top. The global
+   prefers-reduced-motion rule above cuts every animation to its end frame.
+   ------------------------------------------------------------------------ */
+.ah-hero { position: relative; isolation: isolate; overflow: hidden; background: #14140F; color: #fff; }
+.ah-bg { position: absolute; inset: -4%; z-index: -3; animation: ah-kenburns 28s ease-in-out infinite alternate; }
+.ah-bg img { filter: saturate(.92) contrast(1.04); }
+@keyframes ah-kenburns { from { transform: scale(1.04); } to { transform: scale(1.13) translate3d(-1.5%, -1%, 0); } }
+.ah-hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none;
+  background:
+    radial-gradient(55% 60% at 8% 18%, rgba(92, 190, 145, .22), transparent 70%),
+    linear-gradient(180deg, transparent 70%, #14140F 100%),
+    linear-gradient(90deg, #14140F 0%, rgba(20, 20, 15, .94) 30%, rgba(20, 20, 15, .62) 52%, rgba(20, 20, 15, .12) 78%, rgba(20, 20, 15, .05) 100%);
+}
+.ah-hero::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .09;
+  background-image: radial-gradient(rgba(255, 255, 255, .95) 1px, transparent 1px); background-size: 22px 22px;
+  -webkit-mask-image: linear-gradient(90deg, #000, transparent 58%); mask-image: linear-gradient(90deg, #000, transparent 58%);
+}
+/* Below lg the photo is a framed panel, so the wash only needs the glow. */
+@media (max-width: 1023px) {
+  .ah-hero::before { background: radial-gradient(80% 45% at 10% 8%, rgba(92, 190, 145, .24), transparent 70%); }
+  .ah-hero::after { -webkit-mask-image: linear-gradient(180deg, #000, transparent 45%); mask-image: linear-gradient(180deg, #000, transparent 45%); }
+}
+.ah-eyebrow { display: flex; align-items: center; gap: 14px; }
+.ah-eyebrow::before { content: ""; width: 38px; height: 1px; background: #5CBE91; flex: none; }
+.ah-w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .22em; margin-bottom: -.22em; }
+.ah-w > span { display: inline-block; animation: ah-rise .9s cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes ah-rise { from { transform: translateY(108%); } to { transform: none; } }
+.ah-mark { position: relative; display: inline-block; white-space: nowrap; color: #5CBE91; }
+.ah-mark svg { position: absolute; left: -1%; bottom: -.06em; width: 102%; height: .3em; overflow: visible; pointer-events: none; }
+.ah-mark path { stroke: #5CBE91; stroke-width: 3; fill: none; stroke-linecap: round; stroke-dasharray: 420; stroke-dashoffset: 420; animation: ah-draw 1.2s 1.15s cubic-bezier(.22, 1, .36, 1) forwards; }
+@keyframes ah-draw { to { stroke-dashoffset: 0; } }
+.ah-fade { animation: ah-fadeup .8s cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes ah-fadeup { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+/* The lead paragraph slides without fading, so it never delays first paint. */
+.ah-slide { animation: ah-slide .8s cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes ah-slide { from { transform: translateY(14px); } to { transform: none; } }
+.ah-float { animation: ah-float 7s ease-in-out 2s infinite; }
+@keyframes ah-float { 50% { transform: translateY(-10px); } }
+.ah-frame { position: relative; overflow: hidden; animation: ah-unveil 1.2s .3s cubic-bezier(.22, 1, .36, 1) both; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .7); }
+@keyframes ah-unveil { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+.ah-frame img { animation: ah-settle 1.6s .3s cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes ah-settle { from { transform: scale(1.15); } to { transform: scale(1); } }
+.ah-frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(20, 20, 15, .55)); pointer-events: none; }
+.ah-ribbon { border-top: 1px solid rgba(255, 255, 255, .1); background: rgba(20, 20, 15, .72); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); overflow: hidden; padding: 16px 0; }
+.ah-track { display: flex; width: max-content; animation: ah-marquee 40s linear infinite; }
+.ah-ribbon:hover .ah-track { animation-play-state: paused; }
+.ah-item { display: flex; align-items: center; gap: 40px; padding-right: 40px; white-space: nowrap; font-family: var(--font-mono, ui-monospace), monospace; font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .72); }
+.ah-item::after { content: ""; width: 6px; height: 6px; background: #5CBE91; transform: rotate(45deg); }
+@keyframes ah-marquee { to { transform: translateX(-50%); } }
+/* Start the photo under the fixed 68px nav so the doctor's smile stays in view. */
+@media (min-width: 1024px) { .ah-bg { top: 64px; } }
