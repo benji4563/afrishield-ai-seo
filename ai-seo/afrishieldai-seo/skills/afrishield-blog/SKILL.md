@@ -57,6 +57,23 @@ Read the top 2–3 ranking pages for the keyword. You are looking for what they 
 cover (you must cover it too), what they all miss (your angle), and roughly how long
 they run. Pull the "People also ask" questions — they become FAQ entries.
 
+**Write it down as a brief before drafting (added 2026-11-25, operating loop in the
+`afrishield-geo-plan` skill).** Save `brief-<slug>.md` in
+`Afrishield Business Operations/05 Website Operations/Blog briefs/` (outside the repo,
+which is public), with: the keyword and its queue basis; the 2–3 page-one URLs read;
+**must cover** (what every ranking page covers); **gap** (what none of them covers that
+AfriShield can, ideally its own data or a named African city); the PAA questions for the
+FAQ; the target money page and two related posts to link. After drafting, score the draft
+against that brief on the rubric in the `afrishield-blog-post` routine (12 points since
+2026-12-05). A draft under 8 after one revision is not published: it is held for Ben with
+the brief and the score.
+
+**Answer-first standard (since 2026-12-05, every post).** Read
+`C:\Users\hp\Documents\AFRISHIELD\.claude\skills\answer-first-content\SKILL.md` before the
+brief. The brief also names the **search intent**, the **"before you decide"** items and
+the **next step** matched to that intent; the score is the 12-point rubric in
+`agentic-seo-loop/templates/score-rubric.md` (hold under 8 after one revision).
+
 ## 3. Write the post
 
 Copy the structure of `app/blog/answer-engine-optimization/page.tsx` exactly into
@@ -64,8 +81,23 @@ Copy the structure of `app/blog/answer-engine-optimization/page.tsx` exactly int
 
 `metadata` → `TOC` array → `FAQ` array → three `StructuredData` blocks
 (`blogPostingJsonLd`, `faqPageJsonLd`, `breadcrumbJsonLd`) → `PostShell` wrapping
-`ShortAnswer` → `Scene` → 7–9 `<h2>` sections with matching TOC ids → one comparison
-table (`<figure><table>`) → the FAQ (rendered by `PostShell`).
+`ShortAnswer` → `NextStep` → `Scene` → 7–9 `<h2>` sections with matching TOC ids, one
+of them a **"Before you decide"** section → one comparison table (`<figure><table>`) →
+the FAQ (rendered by `PostShell`).
+
+- **`NextStep`** (exported from `components/blog/PostLayout.tsx` since 2026-12-05) goes
+  right after `</ShortAnswer>` (and before the hero image). One sentence and one link,
+  matched to the intent in the brief: informational → `/ai-visibility-check` (the free
+  check) or a related guide; commercial investigation → `/pricing` or a comparison post;
+  transactional/local → the city page (`/ai-seo/<city>`) or `/contact`. Usage:
+  `<NextStep href="/ai-visibility-check" label="Run the free AI visibility check">Want to
+  know whether ChatGPT already names your clinic?</NextStep>`. Plain, no humor, no hype.
+  If `NextStep` is not exported (an older checkout), use a plain `<p>` with a `Link`.
+- **"Before you decide"** answers the brief's decision items for this reader: costs or
+  cost factors (a price only from a dated source, never invented), options, who it suits
+  and who should wait or avoid it (this is where the honest-against-interest passage
+  usually lives), risks, questions to ask, what to expect after. Its first sentence
+  answers the heading like every other H2.
 
 Components live in `components/blog/PostLayout.tsx` (`PostShell`, `ShortAnswer`,
 `Scene`); JSON-LD helpers in `lib/structured-data.ts`; `PostMeta` in `lib/posts.ts`.
@@ -133,6 +165,16 @@ Non-negotiables:
   auto-retiring is reversible (a human can always re-queue it with a narrower angle
   later) and keeps the pipeline moving without a human in the loop.
 - At least one passage that is honest against interest (when *not* to buy).
+- **No common-sense declarations (board: Koray).** A claim any non-expert could write
+  ("reviews matter", "the most common problem we see") must name the entity, attribute
+  or value behind it — a named body, a dated observation, a number with its source — or
+  be cut. Words like "most", "often", "common" need a figure or a source; never invent
+  one to keep the sentence. (BR-2026-11-21-1)
+- **City pages are not twins (board: Koray).** A vertical × city post shares no FAQ
+  answer and no repeated sentence with a sibling post on the same template, and carries
+  at least three facts that hold only for its city (a named quartier with a reason, a
+  local entity, a dated local observation). Diff it against the sibling before
+  publishing. (BR-2026-11-21-2)
 - ~1,700–2,200 words.
 
 ### The string-literal gotcha (this breaks the build)

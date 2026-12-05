@@ -33,6 +33,35 @@ export function ShortAnswer({ children }: { children: React.ReactNode }) {
   );
 }
 
+/**
+ * The next step matched to the post's search intent, placed right after the
+ * ShortAnswer (answer-first-content standard, 2026-12-05). One sentence and one
+ * internal link. Clicks are tracked as cta_click with location `blog_next_step`.
+ */
+export function NextStep({
+  href,
+  label,
+  children,
+}: {
+  href: string;
+  label: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <p className="mt-5 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-body text-slate">
+      <span>{children}</span>
+      <Link
+        href={href}
+        data-cta-location="blog_next_step"
+        data-cta-target={href}
+        className="font-semibold text-green-700 underline decoration-green-600/40 underline-offset-4 hover:text-green-600 hover:decoration-green-600"
+      >
+        {label} &rarr;
+      </Link>
+    </p>
+  );
+}
+
 export function Scene({ children }: { children: React.ReactNode }) {
   return (
     <div className="my-10 border-y border-ink/10 py-8">
