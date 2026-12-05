@@ -21,6 +21,7 @@ transcript) / `shallow` (title+description fallback).
 | 2026-11-28 | AL3b4kmgsb4 | Claude Code Google Ads: Steal Your Competitor's Best Ads ($730K Earned) | skipped-off-niche | shallow |
 | 2026-11-28 | PvGnb8tKtgw | Claude Code SEO: Steal Your Competitor's Traffic (5 Prompts) | skipped-nothing-new | deep |
 | 2026-11-28 | yjOj5ZFybZI | Claude Code Removed The Last Reason To Use WordPress (And Elementor) | skipped-off-niche | shallow |
+| 2026-12-05 | IxUKbs-VF2g | Upwork Just Got 10x Easier Thanks To Claude Code (Free Agent) | skipped-off-niche | shallow |
 
 Note: `8VyHKDSyCCo` and `LabRBZp2ODk` were first logged 2026-07-29 at `shallow`
 depth (both `ingested`); the 2026-08-05 run re-read them at `deep` depth with a
@@ -35,3 +36,5 @@ kept since they're technically different videoIds.
 Note (2026-10-12): both SEO videos read in full from yt-dlp `en-orig` captions. They walk through the same commands that already exist here as the `local-seo` suite, so nothing new. The Google Ads videos and the general Claude Code masterclass are outside the SEO/GEO niche. `M2KJ5-sFbbg` (SEO audit, 2026-08-30) was not reached and is left unlogged for the next run.
 
 Note (2026-11-28): `PvGnb8tKtgw` read in full (captions). Competitor top pages, keyword and backlink gaps, citation discovery by exact-match phone search, GBP category copying and LLM source mining all already exist here through the keyword engine, `serp_competition.py` and the `local-seo` suite. The one corroborating point (ask each AI prompt several times and rephrase it before concluding where answers come from) is noted in the 2026-11-28 report. `M2KJ5-sFbbg` from the last run is no longer in the six newest and stays unlogged.
+
+Note (2026-12-05): the one new upload is about winning Upwork jobs with Claude Code, not SEO/GEO or this service's client base. Nothing read.

@@ -108,6 +108,10 @@ Non-negotiables:
 
 - The **primary keyword is answered outright in the `ShortAnswer`**, within the
   first 100 words, phrased naturally. It is the featured-snippet / AI-answer target.
+- **The ShortAnswer's first sentence carries evidence (board: Koray).** It names at least
+  one specific entity (a regulator, a place, a Google feature, a source) and one value or
+  date, not a generic definition like "X rests on a profile, reviews and a site"; the
+  evidence must not wait for sentence two. (BR-2026-12-05-1)
 - **Humor / voice skill (mandatory — every post, including automated auto-poster
   runs).** Invoke the **`seo-blog-humor-style`** skill and apply its locked-in
   humor/voice reference to the whole draft. Load it *before* writing and keep it

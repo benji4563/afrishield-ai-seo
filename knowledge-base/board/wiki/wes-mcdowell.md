@@ -9,6 +9,7 @@ a small-business visitor into a client?
 - The #1 Secret to DOMINATING Local SEO — https://www.youtube.com/watch?v=Qs2eLDRZceM
 - How to Increase Website Conversions (playlist) — https://www.youtube.com/playlist?list=PL2MA6QzfYgVowKifwvLSjPwETVnCaAsmn
 - How to Outrank 99% of Local Businesses on Google (SEO Tier List) — https://www.youtube.com/@WesMcDowellInc/videos
+- The Era of the Website Is Over. Here's What's Replacing It. — https://www.youtube.com/watch?v=vIy3i1RScwA
 
 ## Core ideas
 - **Homepage blueprint.** A service-business homepage must instantly answer *what you
@@ -88,3 +89,14 @@ message-first design · social proof · local SEO tier list.
   the easiest AI-answer gap). **Tension with the settled strategy:** he would demote
   the 3-posts-a-week blog behind weekly video; flagged to Ben, not acted on. —
   https://www.youtube.com/watch?v=xnqmiEz9-fA
+- **2026-12-05** — The booking page, in detail. A visitor who arrives already trusting
+  you should get a page that sells only the next step, not you again: say plainly what
+  the call or offer is and what they get even if they do not buy (and that it is free, if
+  it is), what happens after they say yes in three steps, and proof from people like
+  them; then one action, no menu, no other links. He prefers a booking calendar to a form
+  because the visitor then knows when contact happens, and he renamed a client's
+  "discovery call" to say what it is for. His AEO list repeats 2026-10-12 (what you do,
+  for whom and where, cost or cost factors, process with proof), and his usage figures
+  are his own, not checked here. For AfriShield this is a checklist for the free-check
+  and contact pages. **Tension with the settled strategy** (third time): video over the
+  blog; flagged, not acted on. — https://www.youtube.com/watch?v=vIy3i1RScwA

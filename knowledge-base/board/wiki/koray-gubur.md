@@ -9,6 +9,8 @@ topical authority and semantic coverage a search *or* answer engine can trust?
 - Technical SEO & Semantic SEO with Koray — https://www.youtube.com/watch?v=5PAoIhyalsg
 - Semantic SEO Strategy: Case Study — How Google Ranks — https://www.youtube.com/watch?v=CzMiZk-XZXU
 - How to get topical authority in 2026 — https://www.youtube.com/watch?v=SLSHSuJ8pQk · articles at https://www.holisticseo.digital/
+- Why the Same Content Ranks Differently: Visual Semantics — https://www.youtube.com/watch?v=zmBPOI9k7r8
+- How Google and LLMs Decide Which Page Deserves the Query — https://www.youtube.com/watch?v=dEUHYzBRI0w
 
 ## Core ideas
 - **Topical authority.** You earn rankings by covering a topic *comprehensively and
@@ -137,3 +139,20 @@ context · "Koraynese" (his precise, coined terminology).
   - *not adopted: manipulative* — distributing fake "authorship signature" phrases
     through prompts so AI text cannot be detected; linking a new site while keeping
     Googlebot out until launch.
+- **2026-12-05** — Visual semantics, in more detail than 2026-08-05. He says a page is
+  segmented by its layout before its text is embedded, and that three things weight a
+  block: its size, how central it is, and how high on the page it sits; he claims moving
+  lower sections into tabs near the top raises their weight (his reading of Google
+  research, not verified here). His practical method is to have an AI agent compare only
+  the above-the-fold area of eight to ten ranking pages: what each shows, what a reader
+  can infer, and which actions it offers (compare, find, book, calculate). For a
+  low-authority African agency site, that comparison is a cheap way to see what a
+  money page's first screen is missing against local competitors. — https://www.youtube.com/watch?v=zmBPOI9k7r8
+- **2026-12-05** — "Algorithmic authorship". He sorts content into factual or opinion
+  and structured or loose, says each query wants a particular mix, and repeats that the
+  opening six or seven sentences decide the first ranking guess. New here is a method for
+  the opening definition: search the exact phrase "<topic> is" in quotes, collect the
+  definition sentences the ranking pages use, and write one that is richer and more
+  specific than all of them. For AfriShield this is the working method behind the
+  ShortAnswer rule BR-2026-12-05-1: this week all five posts opened their ShortAnswer
+  with a generic sentence and named the entity only later. — https://www.youtube.com/watch?v=dEUHYzBRI0w

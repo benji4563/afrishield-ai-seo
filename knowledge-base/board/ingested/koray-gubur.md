@@ -16,6 +16,9 @@ transcript) / `shallow` (title+description fallback).
 | 2026-10-12 | VLDa_RoczYI | Topical Authority and Answer Engine Optimization: How LLMs Actually Retrieve Content | ingested | deep |
 | 2026-11-28 | JjRqqRKjdkA | How Google Judges Your Page Before It Even Crawls It | ingested | deep |
 | 2026-11-28 | D9vOo4ZrkR4 | How Many Pages Per Day Before Google Kills Your Site? | ingested | deep |
+| 2026-12-05 | YoF3RpV_jCg | He Built a $2M SEO Course With $0 Marketing | skipped-off-niche | shallow |
+| 2026-12-05 | zmBPOI9k7r8 | Why the Same Content Ranks Differently: Visual Semantics | ingested | deep |
+| 2026-12-05 | dEUHYzBRI0w | How Google and LLMs Decide Which Page Deserves the Query | ingested | deep |
 
 Note: `Mq0umjlnnUM` is already listed as a source in `wiki/koray-gubur.md` from
 an earlier (pre-ledger) seeding pass — logged here now so it isn't re-flagged
@@ -36,3 +39,5 @@ be the tiebreaker.
 Note (2026-10-12): both videos read in full from yt-dlp `en-orig` captions. The Firecrawl scrape of each watch URL returned a cached page with the chapter list but no transcript. Each video mixes usable ideas with tactics recorded in the wiki as `not adopted: manipulative`.
 
 Note (2026-11-28): both read in full from yt-dlp `en-orig` captions, no Firecrawl. `zmBPOI9k7r8`, `dEUHYzBRI0w` and `D7P6-b1XtxE` (17-31 Oct, on-niche) were not reached under the 2-per-advisor cap and are left unlogged for the next run.
+
+Note (2026-12-05): `zmBPOI9k7r8` and `dEUHYzBRI0w` read in full from yt-dlp `en-orig` captions (the two newest on-niche videos left over from 2026-11-28). `YoF3RpV_jCg` is an interview about marketing an SEO course, judged off-niche from the title. `D7P6-b1XtxE` (external topical maps, 17 Oct) is still not reached under the 2-per-advisor cap and stays unlogged.

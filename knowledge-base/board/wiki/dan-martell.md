@@ -9,6 +9,7 @@ time and build a system that scales without him?
 - How to Make $1M in the NEW Era of AI (2026) — https://www.youtube.com/watch?v=MgCm4-xpx2Q
 - How to start a SaaS business — https://www.youtube.com/watch?v=44CfRbavZYQ
 - "Business is Hard Until You Build These Systems"
+- How to Build a 1-Person Business with AI Agents — https://www.youtube.com/watch?v=YD8uRumP8cM
 
 ## Core ideas
 - **Buy Back Principle.** Don't hire to grow; hire to *buy back your time*. Audit how
@@ -82,3 +83,12 @@ work on it vs. in it · leverage.
   and audit calls could follow this script, and recorded WhatsApp or video calls are
   the "game tape". His insistence on taking payment while a prospect is driving is a
   pressure tactic, not adopted. — https://www.youtube.com/watch?v=nsFKkeQg-V0
+- **2026-12-05** — A build order and a checklist for agents. Order: inbox and calendar
+  first, then client delivery, then marketing, then sales support, so new clients are not
+  won before they can be served. Each agent needs four things: the owner's own data
+  (past replies, calls, templates), a written procedure, a schedule, and a "sensor" that
+  reports each run and flags what is stuck; it only learns if the owner's edits to its
+  drafts are fed back. He also has the sales agent save the week's objections for the
+  marketing agent to turn into next week's topics. For AfriShield, the sensor test applies
+  to every routine (does each run leave a report Ben reads?), and client objections from
+  calls are an unused source for the blog queue. — https://www.youtube.com/watch?v=YD8uRumP8cM

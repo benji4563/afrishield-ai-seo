@@ -25,6 +25,8 @@ transcript) / `shallow` (title+description fallback).
 | 2026-11-28 | SJywU4UQryQ | How to Build an AI Agent for Every Part of Your Life | skipped-off-niche | shallow |
 | 2026-11-28 | 9Cf416w4JJI | Copy This Strategy to 10X Your Business (Fast) | skipped-off-niche | shallow |
 | 2026-11-28 | Hgd1rxrIYGM | How to make more money with AI (for every income level) | skipped-off-niche | shallow |
+| 2026-12-05 | 71sy24VxYDA | Give me 28 minutes, and I'll save you 30 years of business mistakes | skipped-off-niche | shallow |
+| 2026-12-05 | YD8uRumP8cM | How to Build a 1-Person Business with AI Agents | ingested | deep |
 
 Note (2026-07-29, shallow pass): the environment's network policy blocked
 direct access to youtube.com, so no auto-transcript could be fetched;
@@ -41,3 +43,5 @@ longer-form business/AI-leverage content — first wiki update logged this run.
 Note (2026-10-12): `wtaRjOFqdyU` read in full from yt-dlp `en-orig` captions and kept because it bears on producing content for this service. The other five are motivation or tool round-ups.
 
 Note (2026-11-28): `nsFKkeQg-V0` read in full from captions because it bears on selling this service. `YD8uRumP8cM` (1-person business with AI agents, 18 Nov) was not reached and is left unlogged for the next run.
+
+Note (2026-12-05): `YD8uRumP8cM` read in full from captions because it bears on running this service with agents. `71sy24VxYDA` is a general business-lessons video like `TSr_qLZ-8YY`, off-niche from the title.
