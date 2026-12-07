@@ -707,5 +707,17 @@
     "photographerUrl": "https://www.pexels.com/@mikhail-nilov",
     "alt": "Une femme debout se penche vers un homme assis devant un ordinateur portable, dans un open space lumineux aux bureaux en bois clair.",
     "avgColor": "#A0998F"
+  },
+  {
+    "slot": "blog-visibilite-google-cabinet-dentaire-douala",
+    "file": "images/blog-visibilite-google-cabinet-dentaire-douala.webp",
+    "source": "Pexels",
+    "query": "dental clinic africa",
+    "pexelsId": 16903232,
+    "pexelsUrl": "https://www.pexels.com/photo/a-woman-getting-her-teeth-checked-by-a-dentist-16903232/",
+    "photographer": "Shedrack Salami",
+    "photographerUrl": "https://www.pexels.com/@xtrovarts",
+    "alt": "Une dentiste en blouse bleue, masque et charlotte, examine une patiente allongée dans le fauteuil d’un cabinet dentaire.",
+    "avgColor": "#526D74"
   }
 ]

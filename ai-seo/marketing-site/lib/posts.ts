@@ -69,6 +69,48 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'visibilite-google-cabinet-dentaire-douala',
+    title: 'Visibilité Google pour un cabinet dentaire à Douala',
+    cardTitle: 'Cabinet dentaire à Douala : Google et IA',
+    metaTitle: 'Cabinet dentaire Douala : Google et IA',
+    description:
+      'Visibilité Google pour un cabinet dentaire à Douala : horaires d’urgence sur la fiche, page urgences, une page par soin avec ses tarifs en FCFA, et ChatGPT.',
+    lede:
+      'Deux recherches Google sur les dentistes de Douala ont été relevées le 7 décembre 2026. Sur « dentiste urgence Douala », les quatre premiers résultats étaient des pages urgences de cabinets, et un annuaire médical affichait le tarif de consultation de chaque dentiste inscrit. Ce guide couvre la fiche Google, la page urgences, les pages de soins, les tarifs et ChatGPT.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-07',
+    modified: '2026-12-07',
+    readingMinutes: 10,
+    primaryKeyword: 'visibilité google pour cabinet dentaire à douala',
+    image: {
+      src: '/images/blog-visibilite-google-cabinet-dentaire-douala.webp',
+      alt: 'Une dentiste en blouse bleue, masque et charlotte, examine une patiente allongée dans le fauteuil d’un cabinet dentaire.',
+    },
+    linkedin: `Tout dentiste de Douala connaît l'appel du dimanche à 7 h :
+« Docteur, vous êtes ouvert ? J'ai mal depuis hier soir. »
+
+Parfois, vous êtes ouvert. Mais le patient qui a cherché la veille à 22 h ne vous a pas appelé. Il a réservé ailleurs.
+
+Le 7 décembre, nous avons regardé la première page de Google pour « dentiste urgence Douala ».
+Les quatre premiers résultats étaient des pages « Urgences » écrites par des cabinets. Pas des articles de santé. Pas des annuaires. Des cabinets qui ont simplement écrit : voici ce qui est une urgence, voici notre numéro, voici nos horaires du dimanche.
+
+C'est comme une pharmacie de garde. Elle n'est pas meilleure que les autres. Elle est juste la seule dont la croix verte est allumée quand vous passez.
+
+Ce que nous avons aussi relevé :
+→ un annuaire médical publie déjà le tarif de consultation des dentistes de Douala qui y sont inscrits : de 1 000 à 15 000 FCFA, médiane 10 000 FCFA
+→ votre patient compare donc les prix, que votre site affiche le vôtre ou non
+→ un cabinet marqué « Fermé » le dimanche sur Google n'existe pas pour celui qui cherche un dimanche
+
+Le guide complet est gratuit, en français, et la moitié des étapes ne coûte rien. Nous l'avons fait relire par notre service commercial, qui a dû s'asseoir.
+
+https://afrishieldai.com/blog/visibilite-google-cabinet-dentaire-douala
+
+#Douala #Dentiste #Cameroun #GoogleMaps #VisibilitéIA
+
+Pour un cabinet dentaire, la croix verte, c'est une page urgences et des horaires vrais. L'appel de 7 h viendra plus tôt. Et chez vous.`,
+  },
+  {
     slug: 'espace-coworking-douala-google-chatgpt',
     title: 'Espace de coworking à Douala : être trouvé sur Google et ChatGPT',
     cardTitle: 'Coworking à Douala : Google et ChatGPT',

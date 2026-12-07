@@ -493,6 +493,10 @@ export default function Post() {
           <a href="/blog/marketing-digital-clinique-cameroun">
             notre guide du marketing digital pour une clinique au Cameroun
           </a>
+          . Pour un cabinet dentaire, où le patient cherche souvent en urgence, voir{' '}
+          <a href="/blog/visibilite-google-cabinet-dentaire-douala">
+            notre guide de la visibilité Google pour un cabinet dentaire à Douala
+          </a>
           .
         </p>
 
