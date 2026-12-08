@@ -37,6 +37,48 @@ type Payload = {
   businessType?: string;
   source?: string;
   ref?: string;
+  /** Visibility-score funnel (/score, /visibility-score); see lib/score.ts. */
+  score?: ScorePayload;
+};
+
+/**
+ * Extra fields sent only by the score funnel. Every one is optional, and a
+ * lead without them is handled exactly as before. They go to the new
+ * site_leads columns (migration 20261208120000_score_funnel.sql) and, for
+ * HubSpot, into `message`: no custom HubSpot property is ever used (see above).
+ */
+type ScorePayload = {
+  scoreId?: string;
+  score?: number;
+  answers?: Record<string, string>;
+  segment?: string;
+  src?: string;
+  leadRef?: string;
+  consent?: boolean;
+  lang?: string;
+  businessType?: string;
+  city?: string;
+  need?: string;
+  timing?: string;
+  campaign?: string;
+};
+
+type ScoreColumns = {
+  score_id: string | null;
+  score: number;
+  answers: Record<string, string> | null;
+  segment: string | null;
+  src: string | null;
+  lead_ref: string | null;
+  consent: boolean;
+  consent_at: string | null;
+  lang: string | null;
+  business_type: string | null;
+  city: string | null;
+  need: string | null;
+  timing: string | null;
+  temperature: string;
+  campaign: string | null;
 };
 
 type StoredLead = {
@@ -50,6 +92,7 @@ type StoredLead = {
   sourcePage: string;
   ref: string | null;
   receivedAt: string;
+  score?: ScoreColumns | null;
 };
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -83,23 +126,33 @@ async function storeLead(lead: StoredLead): Promise<boolean | null> {
   };
   if (!key.startsWith('sb_')) headers.Authorization = `Bearer ${key}`;
 
+  const base = {
+    name: lead.name,
+    email: lead.email || null,
+    phone: lead.phone || null,
+    company: lead.company || null,
+    website: lead.website || null,
+    tier: lead.tier || null,
+    message: lead.message,
+    source_page: lead.sourcePage,
+    ref: lead.ref,
+    received_at: lead.receivedAt,
+  };
+
   try {
-    const response = await fetch(`${url.replace(/\/$/, '')}/rest/v1/site_leads`, {
+    const endpoint = `${url.replace(/\/$/, '')}/rest/v1/site_leads`;
+    let response = await fetch(endpoint, {
       method: 'POST',
       headers,
-      body: JSON.stringify({
-        name: lead.name,
-        email: lead.email || null,
-        phone: lead.phone || null,
-        company: lead.company || null,
-        website: lead.website || null,
-        tier: lead.tier || null,
-        message: lead.message,
-        source_page: lead.sourcePage,
-        ref: lead.ref,
-        received_at: lead.receivedAt,
-      }),
+      body: JSON.stringify(lead.score ? { ...base, ...lead.score } : base),
     });
+    // Score columns rejected (e.g. the score migration is not applied yet):
+    // store the lead without them rather than lose it. The score is still in
+    // `message`, so nothing is lost.
+    if (!response.ok && lead.score) {
+      console.error('[contact] Supabase rejected the score columns, retrying without them:', response.status, await response.text().catch(() => ''));
+      response = await fetch(endpoint, { method: 'POST', headers, body: JSON.stringify(base) });
+    }
     if (!response.ok) {
       const errorBody = await response.text().catch(() => '');
       console.error('[contact] Supabase rejected the lead:', response.status, errorBody, JSON.stringify(lead));
@@ -150,6 +203,95 @@ async function forwardToHubSpot(properties: Record<string, string>, email: strin
   }
 }
 
+const SEGMENTS = new Set(['invisible', 'fragile', 'visible']);
+const NEEDS = new Set(['bookings', 'whatsapp', 'google', 'unsure']);
+const TIMINGS = new Set(['holidays', 'january', 'curious']);
+const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+function clean(value: unknown, max = 80): string | null {
+  if (typeof value !== 'string') return null;
+  const trimmed = value.trim().slice(0, max);
+  return trimmed || null;
+}
+
+/**
+ * Validates the score block and computes the commercial temperature at
+ * submission time. WhatsApp has not been opened yet at that moment, so a lead
+ * starts at warm at most; /api/score/event raises it to hot when the visitor
+ * opens WhatsApp. Returns null when the payload carries no usable score.
+ */
+function readScore(raw: ScorePayload | undefined): ScoreColumns | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const value = Number(raw.score);
+  if (!Number.isFinite(value) || value < 0 || value > 100) return null;
+  const scoreValue = Math.round(value);
+
+  const answers: Record<string, string> = {};
+  if (raw.answers && typeof raw.answers === 'object') {
+    for (const [key, answer] of Object.entries(raw.answers).slice(0, 12)) {
+      const k = clean(key, 20);
+      const a = clean(answer, 40);
+      if (k && a) answers[k] = a;
+    }
+  }
+
+  const segment = clean(raw.segment, 12);
+  const need = clean(raw.need, 12);
+  const timing = clean(raw.timing, 12);
+  const src = clean(raw.src, 30)?.toLowerCase().replace(/[^a-z0-9-]/g, '') || null;
+  const lang = raw.lang === 'en' ? 'en' : raw.lang === 'fr' ? 'fr' : null;
+  const consent = raw.consent === true;
+  const scoreId = clean(raw.scoreId, 36);
+
+  const lowScore = scoreValue < 70;
+  const soon = timing === 'holidays' || timing === 'january';
+  const temperature = !lowScore ? 'cold' : soon ? 'warm' : 'cold';
+
+  return {
+    score_id: scoreId && UUID_PATTERN.test(scoreId) ? scoreId : null,
+    score: scoreValue,
+    answers: Object.keys(answers).length ? answers : null,
+    segment: segment && SEGMENTS.has(segment) ? segment : null,
+    src,
+    lead_ref: clean(raw.leadRef, 120),
+    consent,
+    consent_at: consent ? new Date().toISOString() : null,
+    lang,
+    business_type: clean(raw.businessType, 40),
+    city: clean(raw.city, 40),
+    need: need && NEEDS.has(need) ? need : null,
+    timing: timing && TIMINGS.has(timing) ? timing : null,
+    temperature,
+    campaign: clean(raw.campaign, 30),
+  };
+}
+
+/** The score block as plain lines for HubSpot's `message`. */
+function scoreSummary(score: ScoreColumns): string {
+  const answers = score.answers
+    ? Object.entries(score.answers)
+        .map(([k, v]) => `${k}=${v}`)
+        .join(', ')
+    : '';
+  return [
+    `Visibility score: ${score.score}/100 (${score.segment ?? 'n/a'}, self-reported)`,
+    `Temperature at sign-up: ${score.temperature} (WhatsApp click recorded separately)`,
+    score.business_type ? `Score business type: ${score.business_type}` : '',
+    score.city ? `City: ${score.city}` : '',
+    score.need ? `Needs most: ${score.need}` : '',
+    score.timing ? `When: ${score.timing}` : '',
+    answers ? `Answers: ${answers}` : '',
+    `Consent to tips: ${score.consent ? 'yes' : 'no'}`,
+    score.src ? `src: ${score.src}` : '',
+    score.lead_ref ? `Lead ref: ${score.lead_ref}` : '',
+    score.lang ? `Lang: ${score.lang}` : '',
+    score.campaign ? `Campaign: ${score.campaign}` : '',
+    score.score_id ? `Score id: ${score.score_id}` : '',
+  ]
+    .filter(Boolean)
+    .join('\n');
+}
+
 export async function POST(request: Request) {
   let body: Payload;
 
@@ -190,6 +332,7 @@ export async function POST(request: Request) {
   }
 
   const sourcePage = body.source?.trim() || request.headers.get('referer') || '/contact';
+  const score = readScore(body.score);
 
   // Everything that is not a standard HubSpot field rides in `message`, so a
   // missing custom property can never sink a lead again.
@@ -199,6 +342,7 @@ export async function POST(request: Request) {
       body.businessType?.trim() ? `Business type: ${body.businessType.trim()}` : '',
       body.tier?.trim() ? `Tier interest: ${body.tier.trim()}` : '',
       phone ? `WhatsApp/phone: ${phone}` : '',
+      score ? scoreSummary(score) : '',
       `Source: ${sourcePage}`,
       `Received: ${new Date().toISOString()}`,
     ]
@@ -235,6 +379,7 @@ export async function POST(request: Request) {
       sourcePage,
       ref,
       receivedAt: new Date().toISOString(),
+      score,
     }),
   ]);
 
