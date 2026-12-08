@@ -243,7 +243,7 @@ export const QUESTIONS: Question[] = [
     fix: {
       fr: {
         food: 'Mettez le menu du réveillon et vos prix en ligne. Le client veut savoir combien il va payer avant de se déplacer.',
-        beauty: 'Mettez vos prestations et vos tarifs en ligne. « C’est combien les tresses ? » est la question qu’on vous pose le plus sur WhatsApp.',
+        beauty: 'Mettez vos prestations et vos tarifs en ligne. « C’est combien les tresses ? » est l’une des questions qu’on vous pose le plus sur WhatsApp.',
         other: 'Mettez vos services et vos prix en ligne. Le client veut savoir avant de se déplacer.',
       },
       en: {
@@ -354,7 +354,7 @@ export const COPY = {
       invisible: {
         title: 'Invisible',
         text:
-          'Aujourd’hui, un client qui cherche un {type} à {city} sur Google ou sur ChatGPT a peu de chances de tomber sur vous. Ceux qui vous trouvent quand même n’ont pas votre {offer} ni de réponse rapide. La bonne nouvelle : les 3 corrections ci-dessous coûtent peu et se font en quelques jours.',
+          'Aujourd’hui, un client qui cherche un {type} à {city} sur Google ou sur ChatGPT a peu de chances de tomber sur vous. Ceux qui vous trouvent quand même n’ont pas votre {offer} ni de réponse rapide. La bonne nouvelle : les 3 corrections ci-dessous sont simples, et la plupart se font en quelques jours.',
       },
       fragile: {
         title: 'Fragile',
@@ -429,7 +429,7 @@ export const COPY = {
       invisible: {
         title: 'Invisible',
         text:
-          'Today, a customer searching for a {type} in {city} on Google or ChatGPT is unlikely to land on you. Those who find you anyway cannot see your {offer} or get a quick reply. The good news: the 3 fixes below cost little and take a few days.',
+          'Today, a customer searching for a {type} in {city} on Google or ChatGPT is unlikely to land on you. Those who find you anyway cannot see your {offer} or get a quick reply. The good news: the 3 fixes below are simple, and most take only a few days.',
       },
       fragile: {
         title: 'Fragile',
