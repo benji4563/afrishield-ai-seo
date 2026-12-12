@@ -24,6 +24,7 @@ transcript) / `shallow` (title+description fallback).
 | 2026-11-28 | MqQAt48v298 | This coach had no time for youtube (so we fixed it) | skipped-off-niche | shallow |
 | 2026-11-28 | mmIWpdXk_wQ | Nobody Wants Your Free Advice on YouTube | skipped-off-niche | shallow |
 | 2026-12-05 | vIy3i1RScwA | The Era of the Website Is Over. Here's What's Replacing It. | ingested | deep |
+| 2026-12-12 | rRszvqzv3aw | The Only AI Tools You Need for YouTube in 2027 | skipped-off-niche | shallow |
 
 Note (dedup, 2026-08-05 run): all three videoIds above were first logged
 2026-07-29 at `shallow` depth (`RwEs5VdH_ZQ` and `HsLLTvosGJw` as `ingested`;
@@ -38,3 +39,5 @@ Note (2026-10-12): the five skipped uploads are about making or growing a YouTub
 Note (2026-11-28): six of seven uploads are about growing a YouTube channel. `xnqmiEz9-fA` read in full from captions.
 
 Note (2026-12-05): `vIy3i1RScwA` read in full from captions; the website-as-last-step thesis repeats 2026-10-12, the booking-page structure is new.
+
+Note (2026-12-12): the one new upload is about YouTube tools, not a website, conversion or search. Nothing read.

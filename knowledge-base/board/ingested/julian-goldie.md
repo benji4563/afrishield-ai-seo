@@ -35,6 +35,12 @@ transcript) / `shallow` (title+description fallback).
 | 2026-12-05 | cuUiEbwHTHM | How I Manage 26 AI Agents Without Losing My Mind | skipped-off-niche | shallow |
 | 2026-12-05 | GYC7JE5rEEM | Your Hermes Agent Is Capable of So Much More | skipped-off-niche | shallow |
 | 2026-12-05 | 1Zq4axKcuKQ | GPT-6 Astra Takes the Director's Chair With Higgsfield MCP | skipped-off-niche | shallow |
+| 2026-12-12 | TbQfjLdTKUc | Google's Gemma 4 Gembassy is INSANE | skipped-off-niche | shallow |
+| 2026-12-12 | rTjKH14NCmg | Claude Code 2.1.341 Is WILD! | skipped-off-niche | shallow |
+| 2026-12-12 | 5-2FOB1xt_8 | NEW Claude Code Skill is WILD! | skipped-off-niche | shallow |
+| 2026-12-12 | KP9-pQqZ0Bo | 10 NEW Hermes Agent Skills are INSANE! | skipped-off-niche | shallow |
+| 2026-12-12 | KEfnUkcqdbE | THIS Google Flow Update Is INSANE! | skipped-off-niche | shallow |
+| 2026-12-12 | o1WNB2sHs-Y | GPT-6.3 Astra AI SEO! | skipped-off-niche | shallow |
 
 Note: depth is `shallow` for all entries — the environment's network policy
 blocks direct access to youtube.com (yt-dlp/direct curl get a 403 at the
@@ -50,3 +56,5 @@ Note (2026-10-12, local weekly task): all six newest uploads are AI-tool launch 
 Note (2026-11-28): all ten newest uploads are AI-tool launch or agent-demo videos, including the one with a ranking title (a tool demo). Filtered on title, nothing read.
 
 Note (2026-12-05): all six newest uploads are AI-tool or agent videos. Filtered on title, nothing read.
+
+Note (2026-12-12): all six new uploads are AI-tool or agent videos, including the one with "AI SEO" in the title (a model demo). Filtered on title, nothing read.

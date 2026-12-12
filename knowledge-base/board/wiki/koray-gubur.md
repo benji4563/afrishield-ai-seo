@@ -11,6 +11,7 @@ topical authority and semantic coverage a search *or* answer engine can trust?
 - How to get topical authority in 2026 — https://www.youtube.com/watch?v=SLSHSuJ8pQk · articles at https://www.holisticseo.digital/
 - Why the Same Content Ranks Differently: Visual Semantics — https://www.youtube.com/watch?v=zmBPOI9k7r8
 - How Google and LLMs Decide Which Page Deserves the Query — https://www.youtube.com/watch?v=dEUHYzBRI0w
+- How to Get Cited by AI: External Topical Maps Explained — https://www.youtube.com/watch?v=D7P6-b1XtxE
 
 ## Core ideas
 - **Topical authority.** You earn rankings by covering a topic *comprehensively and
@@ -156,3 +157,19 @@ context · "Koraynese" (his precise, coined terminology).
   specific than all of them. For AfriShield this is the working method behind the
   ShortAnswer rule BR-2026-12-05-1: this week all five posts opened their ShortAnswer
   with a generic sentence and named the entity only later. — https://www.youtube.com/watch?v=dEUHYzBRI0w
+- **2026-12-12** — Off-site mentions, as an interview guest. He splits what a third-party
+  article gives a brand into a link, a mention and a claim, and says the mention (and the
+  words around it) and the claim matter more than the link. He also says engines check an
+  answer against other sources and accept a value only when sources agree within a
+  plausible range (his reading of a 2009 answer-scoring paper, not verified here). To find
+  which attributes an engine compares, he asks Google's AI Mode "X vs Y, which attributes
+  matter". For AfriShield the safe lesson is consistency. The same founding facts,
+  services, prices and contact details should appear on the site, the Google Business
+  Profile and every real directory or press mention, because conflicting values cancel
+  each other out. — https://www.youtube.com/watch?v=D7P6-b1XtxE
+  - *not adopted: manipulative* — networks of owned exact-match "extension" domains
+    written to steer AI answers; mass publishing of uncontrolled articles to manufacture
+    consensus; scripting prompt variations in order to tune claims until AI answers
+    change; paying sites to place superlative claims. The interview also names fabricated
+    awards and statistics as common practice in some niches. Recorded here as a warning,
+    not a method.
