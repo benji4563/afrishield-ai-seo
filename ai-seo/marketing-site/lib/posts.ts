@@ -69,6 +69,48 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'coworking-space-marketing-in-lagos',
+    title: 'Coworking Space Marketing in Lagos: AI and Google Visibility',
+    cardTitle: 'Coworking in Lagos: Google Maps and ChatGPT',
+    metaTitle: 'Coworking space marketing in Lagos',
+    description:
+      'Coworking space marketing in Lagos: win Google Maps, publish dated naira prices, state power by NERC band and get named by ChatGPT. From 12 Dec 2026 searches.',
+    lede:
+      'Four Lagos coworking searches were read on 12 December 2026. For the monthly-price question, no independent operator’s own website reached page one, while independent spaces with 90 to 252 reviews appeared on the map. This guide covers the Google Business Profile, island and mainland pages, naira prices, power by NERC band, reviews and ChatGPT.',
+    category: 'Local visibility',
+    published: '2026-12-12',
+    modified: '2026-12-12',
+    readingMinutes: 10,
+    primaryKeyword: 'coworking space marketing in lagos: ai and google visibility',
+    image: {
+      src: '/images/blog-coworking-space-marketing-in-lagos.webp',
+      alt: 'Five people talk around a white meeting table with laptops, phones and water bottles, in a glass-walled meeting room in Lagos.',
+    },
+    linkedin: `Every coworking owner in Lagos has done this:
+posted the new day-pass price in an Instagram story on Friday,
+and watched it vanish on Saturday, along with the enquiries.
+
+On 12 December we read Google's first page for four Lagos coworking searches.
+For "how much is a coworking space in Lagos per month", not one independent space's own website made the top ten.
+International chains held the first two places. A listing site quoted Lagos desks in British pounds. The only independent price on the page came from a TikTok video.
+
+It is like selling akara with the price chalked on the board, then wiping the board every evening. Customers still come, but only the ones already standing in front of you.
+
+What we found works instead:
+→ Google Maps first: independent spaces in Lekki, Yaba, Ikeja and Festac showed up on the map with 90 to 252 reviews each
+→ dated naira prices on your own website, not only in a story
+→ power stated the way NERC grades it: Band A means a minimum of 20 hours of supply a day. "24/7 power" means whatever the reader fears it means
+→ one page per district, because nobody crosses the bridge for a hot desk
+
+The full guide is free. Our sales team read it and asked why we keep giving the recipe away.
+
+https://afrishieldai.com/blog/coworking-space-marketing-in-lagos
+
+#Lagos #Coworking #Nigeria #GoogleMaps #AIVisibility
+
+Next Friday, post the price in the story by all means. Just let the story point to a page that is still there on Saturday.`,
+  },
+  {
     slug: 'visibilite-google-cabinet-dentaire-douala',
     title: 'Visibilité Google pour un cabinet dentaire à Douala',
     cardTitle: 'Cabinet dentaire à Douala : Google et IA',

@@ -243,7 +243,9 @@ export default function Post() {
           question in its own words. Our French-language guide to{' '}
           <a href="/blog/visibilite-ia-coworking-yaounde">AI visibility for a coworking space in Yaound&eacute;</a>{' '}
           covers a market where the buyers are different, mostly local consultants and civil-service
-          contractors, which is why the two guides are not interchangeable.
+          contractors, which is why the two guides are not interchangeable. Lagos differs again: our guide to{' '}
+          <a href="/blog/coworking-space-marketing-in-lagos">coworking space marketing in Lagos</a> found
+          independent spaces winning on Google Maps but missing from the price searches.
         </p>
 
         <h2 id="listings">Listing sites are a channel, not a home</h2>

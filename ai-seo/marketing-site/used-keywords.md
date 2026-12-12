@@ -70,6 +70,7 @@ reconcile.
 | hotel marketing in zanzibar for direct bookings | NICHE — hospitality × Zanzibar | `/blog/hotel-marketing-in-zanzibar` | 2026-12-03 | Live |
 | espace de coworking à douala : être trouvé sur google et chatgpt | NICHE — coworking × Douala × FR | `/blog/espace-coworking-douala-google-chatgpt` | 2026-12-04 | Live |
 | visibilité google pour cabinet dentaire à douala | NICHE — clinics (dentists) × Douala × FR | `/blog/visibilite-google-cabinet-dentaire-douala` | 2026-12-07 | Live |
+| coworking space marketing in lagos: ai and google visibility | NICHE — coworking × Lagos | `/blog/coworking-space-marketing-in-lagos` | 2026-12-12 | Live |
 
 ## Deliberately not targeted
 

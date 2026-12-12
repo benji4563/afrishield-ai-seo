@@ -719,5 +719,17 @@
     "photographerUrl": "https://www.pexels.com/@xtrovarts",
     "alt": "Une dentiste en blouse bleue, masque et charlotte, examine une patiente allongée dans le fauteuil d’un cabinet dentaire.",
     "avgColor": "#526D74"
+  },
+  {
+    "slot": "blog-coworking-space-marketing-in-lagos",
+    "file": "images/blog-coworking-space-marketing-in-lagos.webp",
+    "source": "Pexels",
+    "query": "coworking space nigeria",
+    "pexelsId": 30688596,
+    "pexelsUrl": "https://www.pexels.com/photo/business-meeting-in-lagos-office-setting-30688596/",
+    "photographer": "Ninthgrid",
+    "photographerUrl": "https://www.pexels.com/@ninthgrid-2149521550",
+    "alt": "Five people talk around a white meeting table with laptops, phones and water bottles, in a glass-walled meeting room in Lagos.",
+    "avgColor": "#A0A5A8"
   }
 ]
