@@ -731,5 +731,17 @@
     "photographerUrl": "https://www.pexels.com/@ninthgrid-2149521550",
     "alt": "Five people talk around a white meeting table with laptops, phones and water bottles, in a glass-walled meeting room in Lagos.",
     "avgColor": "#A0A5A8"
+  },
+  {
+    "slot": "blog-ai-visibility-for-eye-clinics-in-nairobi",
+    "file": "images/blog-ai-visibility-for-eye-clinics-in-nairobi.webp",
+    "source": "Pexels",
+    "query": "african eye doctor",
+    "pexelsId": 7580252,
+    "pexelsUrl": "https://www.pexels.com/photo/woman-in-white-suit-looking-at-mans-eye-with-pen-flashlight-7580252/",
+    "photographer": "cottonbro studio",
+    "photographerUrl": "https://www.pexels.com/@cottonbro",
+    "alt": "A doctor in a white coat and gloves examines a man’s eye with a pen torch in a consulting room with vertical blinds.",
+    "avgColor": "#9D968E"
   }
 ]

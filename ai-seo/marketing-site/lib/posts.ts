@@ -69,6 +69,55 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'ai-visibility-for-eye-clinics-in-nairobi',
+    title: 'AI Visibility for Eye Clinics in Nairobi: Google Maps, ChatGPT and the KMPDC Rules',
+    cardTitle: 'Eye clinics in Nairobi: Google, ChatGPT and KMPDC',
+    metaTitle: 'AI visibility for eye clinics in Nairobi',
+    description:
+      'AI visibility for eye clinics in Nairobi: what Kenya’s 2016 KMPDC advertising rules allow, the Google profile, reviews and ChatGPT. From 13 Dec 2026 searches.',
+    lede:
+      'Four Nairobi eye-care searches were read on 13 December 2026. Hospitals held six of the ten web results for “eye clinic Nairobi”, while independent clinics with 6 to 325 reviews appeared on the map. This guide covers what Kenya’s 2016 KMPDC Advertising Rules let a clinic publish, the Google profile, the price question, reviews and ChatGPT.',
+    category: 'Local visibility',
+    published: '2026-12-13',
+    modified: '2026-12-13',
+    readingMinutes: 10,
+    primaryKeyword: 'ai visibility for eye clinics in nairobi',
+    image: {
+      src: '/images/blog-ai-visibility-for-eye-clinics-in-nairobi.webp',
+      alt: 'A doctor in a white coat and gloves examines a man’s eye with a pen torch in a consulting room with vertical blinds.',
+    },
+    linkedin: `Every eye clinic in Nairobi knows the Saturday call at eleven:
+"Are you open today?"
+"Since nine."
+"Oh. Google gave me the hospital."
+
+On 13 December we read Google's first page for four Nairobi eye-care searches.
+For "eye clinic Nairobi", six of the ten web results were hospitals or hospital eye departments. On the map, one hospital branch carried 5,553 reviews. The independent clinics beside it had between 6 and 325.
+
+Then we read Kenya's 2016 medical advertising rules, Legal Notice 130.
+They list what a registered clinic may publish: who you are, where you are, your hours, your languages, your qualifications, your registration number.
+
+That list is almost exactly what ChatGPT needs to recommend a clinic. The regulator drafted your Google profile for you, in 2016. It is like being handed the exam questions a decade early, then answering in an Instagram highlight.
+
+What the rules rule out matters as much:
+→ no patient names or photos in your advertising, so no before-and-after carousel
+→ no promise of a result, or of faster treatment than the clinic down the road
+→ no paid referrers
+
+What works instead:
+→ a complete Google profile with the building, the floor and the Saturday hours
+→ the permitted facts written as text on your own website
+→ a review request to every patient, with nothing offered in exchange
+
+Yes, we are giving away the method we sell. Our business model is under review, by us, monthly.
+
+https://afrishieldai.com/blog/ai-visibility-for-eye-clinics-in-nairobi
+
+#Nairobi #Kenya #EyeCare #GoogleMaps #AIVisibility
+
+Next Saturday at eleven, may the caller be asking which floor you are on, not for the hospital's number.`,
+  },
+  {
     slug: 'coworking-space-marketing-in-lagos',
     title: 'Coworking Space Marketing in Lagos: AI and Google Visibility',
     cardTitle: 'Coworking in Lagos: Google Maps and ChatGPT',

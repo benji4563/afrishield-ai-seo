@@ -434,7 +434,10 @@ export default function Post() {
         <p>
           The work is the same in both cities: a complete profile, readable pages, honest reviews.
           What a Lagos clinic adds is the double proof, premises and practitioner, which few of its
-          competitors bother to write down.
+          competitors bother to write down. In Kenya the equivalent proof sits in the KMPDC
+          advertising rules, which our guide to{' '}
+          <a href="/blog/ai-visibility-for-eye-clinics-in-nairobi">AI visibility for eye clinics in Nairobi</a>{' '}
+          reads line by line.
         </p>
 
         <h2 id="order">The order of work for a Lagos optical centre</h2>
