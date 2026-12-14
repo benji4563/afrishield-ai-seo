@@ -73,6 +73,8 @@ reconcile.
 | coworking space marketing in lagos: ai and google visibility | NICHE — coworking × Lagos | `/blog/coworking-space-marketing-in-lagos` | 2026-12-12 | Live |
 | ai visibility for eye clinics in nairobi | NICHE — clinics × Nairobi | `/blog/ai-visibility-for-eye-clinics-in-nairobi` | 2026-12-13 | Live |
 | hotel marketing in lagos: getting found on google and ai | NICHE — hospitality × Lagos | `/blog/hotel-marketing-in-lagos` | 2026-12-14 | Live |
+| comment attirer des clients dans un restaurant | DEC-2026 Q&A — restaurants × Douala/Yaoundé × FR (strategy-2027 A6, Ben approved 2026-12-09; not from content-queue) | `/blog/attirer-clients-restaurant-douala-yaounde-fetes` | 2026-12-14 | Live |
+| comment avoir plus de clientes dans son salon de coiffure | DEC-2026 Q&A — salons/instituts × Douala/Yaoundé × FR (strategy-2027 A6, Ben approved 2026-12-09; not from content-queue) | `/blog/plus-de-clientes-salon-coiffure-institut-douala-yaounde` | 2026-12-14 | Live |
 
 ## Deliberately not targeted
 

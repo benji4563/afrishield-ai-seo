@@ -755,5 +755,29 @@
     "photographerUrl": "https://www.pexels.com/@farscalgraphy",
     "alt": "A passenger boat crosses the lagoon in front of the Victoria Island waterfront in Lagos, with a green glass tower and buildings under construction.",
     "avgColor": "#A7B1A8"
+  },
+  {
+    "slot": "blog-attirer-clients-restaurant-douala-yaounde-fetes",
+    "file": "images/blog-attirer-clients-restaurant-douala-yaounde-fetes.webp",
+    "source": "Pexels",
+    "query": "african restaurant couple eating",
+    "pexelsId": 18609561,
+    "pexelsUrl": "https://www.pexels.com/photo/french-fries-in-hands-of-couple-18609561/",
+    "photographer": "David Crypto",
+    "photographerUrl": "https://www.pexels.com/@david-crypto-2995151",
+    "alt": "Deux personnes partagent des frites et un wrap posés sur une assiette blanche, à la table d’un restaurant.",
+    "avgColor": "#AD9C94"
+  },
+  {
+    "slot": "blog-plus-de-clientes-salon-coiffure-institut-douala-yaounde",
+    "file": "images/blog-plus-de-clientes-salon-coiffure-institut-douala-yaounde.webp",
+    "source": "Pexels",
+    "query": "african hair salon",
+    "pexelsId": 36587243,
+    "pexelsUrl": "https://www.pexels.com/photo/hair-stylist-working-in-a-vibrant-salon-36587243/",
+    "photographer": "Critical Smith",
+    "photographerUrl": "https://www.pexels.com/@criticalimagery",
+    "alt": "Une coiffeuse en blouse bleue peigne les cheveux d’une cliente avec un peigne rose, dans un salon aux murs couverts d’affiches de coiffures.",
+    "avgColor": "#60494F"
   }
 ]

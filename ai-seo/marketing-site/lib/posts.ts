@@ -69,6 +69,46 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'attirer-clients-restaurant-douala-yaounde-fetes',
+    title: 'Comment attirer plus de clients dans son restaurant à Douala ou Yaoundé, surtout pour les fêtes ?',
+    cardTitle: 'Restaurant à Douala ou Yaoundé : plus de clients',
+    metaTitle: 'Restaurant Douala, Yaoundé : plus de clients',
+    description:
+      'Attirer des clients dans un restaurant à Douala ou Yaoundé : menu avec prix, horaires Google justes, réservation sur WhatsApp. D’après 309 avis Google.',
+    lede:
+      'Nous avons lu 309 avis Google de 12 restaurants de Douala et Yaoundé le 8 décembre 2026. Les plaintes portaient surtout sur les prix, l’attente et les réservations, pas sur la cuisine, et seuls 2 des 34 avis à une ou deux étoiles avaient reçu une réponse. Ce guide couvre le menu avec prix, la fiche Google, la réservation sur WhatsApp et les avis.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-14',
+    modified: '2026-12-14',
+    readingMinutes: 8,
+    primaryKeyword: 'comment attirer des clients dans un restaurant',
+    image: {
+      src: '/images/blog-attirer-clients-restaurant-douala-yaounde-fetes.webp',
+      alt: 'Deux personnes partagent des frites et un wrap posés sur une assiette blanche, à la table d’un restaurant.',
+    },
+  },
+  {
+    slug: 'plus-de-clientes-salon-coiffure-institut-douala-yaounde',
+    title: 'Comment avoir plus de clientes dans son salon de coiffure ou son institut à Douala et Yaoundé ?',
+    cardTitle: 'Salon ou institut à Douala et Yaoundé : plus de clientes',
+    metaTitle: 'Salon de coiffure Douala, Yaoundé : clientes',
+    description:
+      'Plus de clientes pour un salon de coiffure ou un institut à Douala et Yaoundé : tarifs publiés, rendez-vous confirmés sur WhatsApp, avis Google. 282 avis lus.',
+    lede:
+      'Nous avons lu 282 avis Google de 10 salons et spas de Douala et Yaoundé le 8 décembre 2026. Les reproches visaient surtout les prix flous et les rendez-vous mal tenus, et seuls 3 des 27 avis négatifs avaient reçu une réponse. Ce guide couvre la grille de tarifs, la confirmation des rendez-vous sur WhatsApp, la fiche Google et les avis.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-14',
+    modified: '2026-12-14',
+    readingMinutes: 8,
+    primaryKeyword: 'comment avoir plus de clientes dans son salon de coiffure',
+    image: {
+      src: '/images/blog-plus-de-clientes-salon-coiffure-institut-douala-yaounde.webp',
+      alt: 'Une coiffeuse en blouse bleue peigne les cheveux d’une cliente avec un peigne rose, dans un salon aux murs couverts d’affiches de coiffures.',
+    },
+  },
+  {
     slug: 'hotel-marketing-in-lagos',
     title: 'Hotel Marketing in Lagos: Getting Found on Google and AI',
     cardTitle: 'Hotel marketing in Lagos: business guests and AI',
