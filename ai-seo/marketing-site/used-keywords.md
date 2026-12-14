@@ -72,6 +72,7 @@ reconcile.
 | visibilité google pour cabinet dentaire à douala | NICHE — clinics (dentists) × Douala × FR | `/blog/visibilite-google-cabinet-dentaire-douala` | 2026-12-07 | Live |
 | coworking space marketing in lagos: ai and google visibility | NICHE — coworking × Lagos | `/blog/coworking-space-marketing-in-lagos` | 2026-12-12 | Live |
 | ai visibility for eye clinics in nairobi | NICHE — clinics × Nairobi | `/blog/ai-visibility-for-eye-clinics-in-nairobi` | 2026-12-13 | Live |
+| hotel marketing in lagos: getting found on google and ai | NICHE — hospitality × Lagos | `/blog/hotel-marketing-in-lagos` | 2026-12-14 | Live |
 
 ## Deliberately not targeted
 

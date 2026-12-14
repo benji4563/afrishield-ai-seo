@@ -69,6 +69,52 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'hotel-marketing-in-lagos',
+    title: 'Hotel Marketing in Lagos: Getting Found on Google and AI',
+    cardTitle: 'Hotel marketing in Lagos: business guests and AI',
+    metaTitle: 'Hotel marketing in Lagos: Google and AI',
+    description:
+      'Hotel marketing in Lagos: landmark pages, dated naira rates, meeting rooms and corporate terms that Google and ChatGPT can find. From 14 Dec 2026 searches.',
+    lede:
+      'Four Lagos hotel searches were read on 14 December 2026. Booking and travel-review sites held six of the ten results for a hotel near the airport, and a coworking chain ranked first for a conference room in Ikoyi. This guide covers landmark pages, dated naira rates, meeting rooms, corporate terms, the Google profile and what ChatGPT needs to name a hotel.',
+    category: 'Local visibility',
+    published: '2026-12-14',
+    modified: '2026-12-14',
+    readingMinutes: 10,
+    primaryKeyword: 'hotel marketing in lagos: getting found on google and ai',
+    image: {
+      src: '/images/blog-hotel-marketing-in-lagos.webp',
+      alt: 'A passenger boat crosses the lagoon in front of the Victoria Island waterfront in Lagos, with a green glass tower and buildings under construction.',
+    },
+    linkedin: `Every Lagos hotel front desk knows this WhatsApp, usually from an executive assistant at 4:55 on a Monday:
+"Do you have a meeting room for 12?
+Can you invoice the company?
+How far from the airport?"
+Answered beautifully. For the four-hundredth time. Never once on the website.
+
+On 14 December we read Google's first page for four Lagos hotel searches.
+For "hotel near Lagos airport Ikeja", six of the ten results were booking and travel-review sites.
+For a Victoria Island price search, the booking sites quoted in US dollars. The two independent hotels whose own websites made page one both showed a naira rate right in the result.
+For "hotel in Ikoyi with conference room", a coworking chain ranked first. Above every hotel. Because it listed a price per hour.
+
+Think of a receptionist who knows every answer but has been locked in the back office. The knowledge is there. Nobody searching can reach it, and neither can ChatGPT.
+
+What works:
+→ dated naira rates on your own site
+→ meeting rooms with seats per layout and a delegate rate
+→ a corporate stays page: invoicing, payment, airport transfer
+→ distances to named landmarks, with the hour you measured the drive, because "15 minutes from the airport" is true at 4am on a Sunday
+→ a review request to every guest, with nothing offered in exchange
+
+Yes, we just published the whole method for free. Our sales team has asked us to stop doing this. We have filed their request on WhatsApp.
+
+https://afrishieldai.com/blog/hotel-marketing-in-lagos
+
+#Lagos #Nigeria #Hospitality #HotelMarketing #AIVisibility
+
+May your four-hundred-and-first WhatsApp be a booking, not a question.`,
+  },
+  {
     slug: 'ai-visibility-for-eye-clinics-in-nairobi',
     title: 'AI Visibility for Eye Clinics in Nairobi: Google Maps, ChatGPT and the KMPDC Rules',
     cardTitle: 'Eye clinics in Nairobi: Google, ChatGPT and KMPDC',

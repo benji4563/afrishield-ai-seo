@@ -743,5 +743,17 @@
     "photographerUrl": "https://www.pexels.com/@cottonbro",
     "alt": "A doctor in a white coat and gloves examines a man’s eye with a pen torch in a consulting room with vertical blinds.",
     "avgColor": "#9D968E"
+  },
+  {
+    "slot": "blog-hotel-marketing-in-lagos",
+    "file": "images/blog-hotel-marketing-in-lagos.webp",
+    "source": "Pexels",
+    "query": "lagos hotel",
+    "pexelsId": 37405043,
+    "pexelsUrl": "https://www.pexels.com/photo/modern-lagos-skyline-with-watercraft-in-lagoon-37405043/",
+    "photographer": "Fawaz Onakoya",
+    "photographerUrl": "https://www.pexels.com/@farscalgraphy",
+    "alt": "A passenger boat crosses the lagoon in front of the Victoria Island waterfront in Lagos, with a green glass tower and buildings under construction.",
+    "avgColor": "#A7B1A8"
   }
 ]
