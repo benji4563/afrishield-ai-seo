@@ -180,6 +180,14 @@ export default function Post() {
           <a href="/blog/visibilite-google-opticien-douala">
             notre guide de la visibilité Google pour un opticien à Douala
           </a>
+          ; pour un restaurant, voyez{' '}
+          <a href="/blog/attirer-clients-restaurant-douala-yaounde-fetes">
+            comment attirer plus de clients dans son restaurant à Douala ou Yaoundé
+          </a>
+          , et pour un salon de coiffure ou un institut,{' '}
+          <a href="/blog/plus-de-clientes-salon-coiffure-institut-douala-yaounde">
+            comment avoir plus de clientes à Douala et Yaoundé
+          </a>
           .
         </p>
 

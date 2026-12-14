@@ -177,7 +177,8 @@ export default function Post() {
             October 2026 study of hospitality searches in five African cities
           </a>
           , aggregators held most of page one: businesses&rsquo; own sites made up 28 percent of
-          the results, up from 23 percent in August. An assistant that reads those results reads
+          the results, up from 23 percent in our{' '}
+          <a href="/blog/ai-search-visibility-study">August 2026 study</a>. An assistant that reads those results reads
           the directories first. The operator&rsquo;s job is to give it something specific and
           checkable that the directory does not have.
         </p>

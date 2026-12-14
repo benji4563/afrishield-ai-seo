@@ -231,6 +231,15 @@ export default function Post() {
           aggregators that take a cut of the booking also take the citation.
         </p>
 
+        <p>
+          For the hospitality cities in this study, our practical guides cover{' '}
+          <a href="/blog/hotel-marketing-in-lagos">hotel marketing in Lagos</a>,{' '}
+          <a href="/blog/hotel-marketing-in-arusha">hotel marketing in Arusha</a>,{' '}
+          <a href="/blog/seo-for-safari-companies-in-tanzania">SEO for safari companies in Tanzania</a>{' '}
+          and{' '}
+          <a href="/blog/how-to-get-a-safari-company-recommended-by-ai">getting a safari company recommended by AI</a>.
+        </p>
+
         <h2 id="services">Professional services: you can still own your name</h2>
 
         <p>

@@ -369,7 +369,12 @@ export default function Post() {
           <a href="/blog/how-to-get-hotel-cited-by-chatgpt">getting a hotel cited by ChatGPT</a>,{' '}
           <a href="/blog/how-to-reduce-ota-commission">reducing OTA commission</a> and{' '}
           <a href="/blog/small-business-seo">small business SEO</a> go further than this study
-          does.
+          does. For the hospitality cities measured here, the practical guides are{' '}
+          <a href="/blog/hotel-marketing-in-lagos">hotel marketing in Lagos</a>,{' '}
+          <a href="/blog/hotel-marketing-in-arusha">hotel marketing in Arusha</a>,{' '}
+          <a href="/blog/seo-for-safari-companies-in-tanzania">SEO for safari companies in Tanzania</a>{' '}
+          and{' '}
+          <a href="/blog/how-to-get-a-safari-company-recommended-by-ai">getting a safari company recommended by AI</a>.
         </p>
 
         <h2 id="method">Method and limits</h2>

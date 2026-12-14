@@ -410,7 +410,9 @@ export default function Post() {
           businesses needed a new website to do it. Operators in Kenya can start from the{' '}
           <a href="/ai-seo/nairobi">Nairobi page</a>; operators in Arusha and Moshi, from our guide
           to <a href="/blog/seo-for-safari-companies-in-tanzania">SEO for safari companies in
-          Tanzania</a>.
+          Tanzania</a>. Hotels in Tanzania have practical guides of their own, on{' '}
+          <a href="/blog/hotel-marketing-in-zanzibar">hotel marketing in Zanzibar</a> and{' '}
+          <a href="/blog/hotel-marketing-in-arusha">hotel marketing in Arusha</a>.
         </p>
 
         <h2 id="not-yet">When this is not your problem</h2>

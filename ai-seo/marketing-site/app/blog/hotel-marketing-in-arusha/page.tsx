@@ -202,7 +202,8 @@ export default function Post() {
           <a href="/blog/ai-search-visibility-study-october-2026">October 2026 search study</a>, TripAdvisor
           was the first organic result in all four city-hotel searches, in Nairobi, Lagos, Accra and
           Johannesburg, and hotels and safari operators owned 28% of page one against 62% for accounting
-          firms. Our guide to{' '}
+          firms (23% in our{' '}
+          <a href="/blog/ai-search-visibility-study">August 2026 study</a>). Our guide to{' '}
           <a href="/blog/hotel-marketing-in-lagos">hotel marketing in Lagos</a> shows the same pattern for
           business hotels near the airport and in Victoria Island.
         </p>

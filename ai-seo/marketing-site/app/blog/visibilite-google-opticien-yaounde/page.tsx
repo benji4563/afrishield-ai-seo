@@ -493,7 +493,12 @@ export default function Post() {
         <p>
           Pour comparer avec d’autres secteurs, notre{' '}
           <a href="/blog/barometre-ia-cameroun-2026">Baromètre IA Cameroun 2026</a> montre ce que les
-          assistants d’IA répondent aujourd’hui sur les entreprises camerounaises.
+          assistants d’IA répondent aujourd’hui sur les entreprises camerounaises. Pour les
+          opticiens en particulier, notre{' '}
+          <Link href="/blog/indice-visibilite-ia-opticiens-cameroun-2026">
+            Indice de visibilité IA des opticiens, Cameroun 2026
+          </Link>{' '}
+          a mesuré 31 cabinets de Douala et Yaoundé le 24 novembre 2026.
         </p>
 
         <p>

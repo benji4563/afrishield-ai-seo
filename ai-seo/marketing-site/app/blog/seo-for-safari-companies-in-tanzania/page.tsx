@@ -201,8 +201,8 @@ export default function Post() {
         <p>
           There is also proof it can be done here. When we re-ran nine hospitality searches across
           five African cities on 17 October 2026, a locally owned Arusha operator had taken position
-          one for &ldquo;best safari operator in Arusha&rdquo; from the directory that held it in
-          August. Our{' '}
+          one for &ldquo;best safari operator in Arusha&rdquo; from the directory that held it in our{' '}
+          <a href="/blog/ai-search-visibility-study">August study</a>. Our{' '}
           <a href="/blog/ai-search-visibility-study-october-2026">October visibility study</a> sets
           out what that operator did. It was one search in five. It was also the first crack in a wall
           that had looked solid.

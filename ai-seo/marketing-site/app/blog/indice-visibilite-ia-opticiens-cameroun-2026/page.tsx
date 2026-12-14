@@ -285,7 +285,11 @@ export default function Post() {
           <Link href="/blog/visibilite-google-opticien-douala">
             visibilité Google d&rsquo;un opticien à Douala
           </Link>{' '}
-          reprend les trois critères un par un.
+          reprend les trois critères un par un, et celui sur la{' '}
+          <Link href="/blog/visibilite-google-opticien-yaounde">
+            visibilité Google d&rsquo;un opticien à Yaoundé
+          </Link>{' '}
+          les applique à la capitale.
         </p>
 
         <h2 id="ophtalmo">Chez les ophtalmologues, le nom du médecin compte</h2>

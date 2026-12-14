@@ -186,7 +186,11 @@ export default function Post() {
           a district or a meeting room. That is the gap our{' '}
           <a href="/blog/africa-safari-hotel-ai-visibility-index-2026">Safari and Hotel AI Visibility Index</a>{' '}
           measured across seven African hotels and operators in 2026: five of the seven ranked first on Google for
-          their own name, and five of the seven reached page one for none of the rooms or trips they sell.
+          their own name, and five of the seven reached page one for none of the rooms or trips they sell. Our two
+          five-city search studies, in{' '}
+          <a href="/blog/ai-search-visibility-study">August 2026</a> and{' '}
+          <a href="/blog/ai-search-visibility-study-october-2026">October 2026</a>, found the same for
+          &ldquo;best boutique hotel in Lagos&rdquo;: an aggregator was the first organic result both times.
         </p>
 
         <p>

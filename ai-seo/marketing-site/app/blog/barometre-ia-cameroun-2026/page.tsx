@@ -558,6 +558,9 @@ export default function Post() {
           Pour une PME de Douala qui part de zéro, l&rsquo;ordre de travail complet, de la fiche
           Google aux pages par quartier dans les deux langues, est détaillé dans notre{' '}
           <a href="/blog/referencement-naturel-douala">guide du référencement naturel à Douala</a>.
+          Pour confier ce travail à un prestataire, notre guide pour{' '}
+          <a href="/blog/agence-seo-cameroun">choisir une agence SEO au Cameroun</a> liste les
+          questions à poser et les prix publiés en FCFA.
         </p>
 
         <h2 id="methode">Méthodologie et limites</h2>
