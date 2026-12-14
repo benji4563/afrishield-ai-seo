@@ -779,5 +779,17 @@
     "photographerUrl": "https://www.pexels.com/@criticalimagery",
     "alt": "Une coiffeuse en blouse bleue peigne les cheveux d’une cliente avec un peigne rose, dans un salon aux murs couverts d’affiches de coiffures.",
     "avgColor": "#60494F"
+  },
+  {
+    "slot": "blog-visibilite-google-cabinet-dentaire-yaounde",
+    "file": "images/blog-visibilite-google-cabinet-dentaire-yaounde.webp",
+    "source": "Pexels",
+    "query": "african dentist patient",
+    "pexelsId": 11756810,
+    "pexelsUrl": "https://www.pexels.com/photo/woman-in-dentist-chair-during-procedure-11756810/",
+    "photographer": "Elizabeth Lizzie",
+    "photographerUrl": "https://www.pexels.com/@owayn",
+    "alt": "Une dentiste en blouse blanche, masque et lunettes examine les dents d’une patiente allongée dans le fauteuil, un miroir à la main.",
+    "avgColor": "#837366"
   }
 ]

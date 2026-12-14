@@ -69,6 +69,49 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'visibilite-google-cabinet-dentaire-yaounde',
+    title: 'Visibilité Google pour un cabinet dentaire à Yaoundé',
+    cardTitle: 'Cabinet dentaire à Yaoundé : tarifs, annuaires et Google',
+    metaTitle: 'Cabinet dentaire Yaoundé : Google et IA',
+    description:
+      'Visibilité Google d’un cabinet dentaire à Yaoundé : ce que les annuaires publient déjà, le tarif de consultation en FCFA, la fiche Google, le site et ChatGPT.',
+    lede:
+      'Le 14 décembre 2026, nous avons relevé deux recherches Google sur les dentistes de Yaoundé et lu deux annuaires. MonDocteur237 publiait le tarif de consultation de chaque chirurgien-dentiste inscrit, de 1 000 à 15 000 FCFA, et sur « dentiste Yaoundé » aucun site de cabinet n’apparaissait en première page. Ce guide couvre la fiche Google, les tarifs, le site, les annuaires et ChatGPT.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-14',
+    modified: '2026-12-14',
+    readingMinutes: 10,
+    primaryKeyword: 'visibilité google pour cabinet dentaire à yaoundé',
+    image: {
+      src: '/images/blog-visibilite-google-cabinet-dentaire-yaounde.webp',
+      alt: 'Une dentiste en blouse blanche, masque et lunettes examine les dents d’une patiente allongée dans le fauteuil, un miroir à la main.',
+    },
+    linkedin: `Tout dentiste de Yaoundé connaît ce message WhatsApp :
+« Bonjour docteur, c'est combien la consultation ? »
+
+Pas « êtes-vous compétent ? ». Pas « avez-vous un bon fauteuil ? ». Combien.
+
+Le 14 décembre, nous avons lu les annuaires dentaires de la capitale. L'un d'eux publie le tarif de consultation de chaque chirurgien-dentiste inscrit : de 1 000 à 15 000 FCFA, médiane 10 000 FCFA, avec une page par quartier, de Biyem-Assi à Mvan.
+
+Votre patient compare donc déjà. Sur le même écran, un cabinet privé de Bastos à 10 000 FCFA voisine avec un hôpital de district à 2 000 FCFA. Si votre site n'explique pas la différence, personne ne l'expliquera à votre place.
+
+C'est comme au marché du Mfoundi : le commerçant qui n'affiche pas son prix n'est pas plus cher que les autres. Il est juste celui devant qui on ne s'arrête pas.
+
+Ce que nous avons aussi relevé :
+→ sur « dentiste Yaoundé », aucun site de cabinet en première page Google ce jour-là : cinq pages Facebook, quatre annuaires et une petite annonce
+→ les annuaires classent leurs partenaires d'abord : s'y fier seul, c'est laisser quelqu'un d'autre décider de votre place
+→ le tarif, le quartier, un repère et WhatsApp suffisent souvent à repasser devant
+
+Le guide est gratuit, en français, et la moitié des étapes ne coûte rien. Une agence qui affiche gratuitement sa méthode, oui : nous avons nous aussi un problème d'affichage des prix, mais dans l'autre sens.
+
+https://afrishieldai.com/blog/visibilite-google-cabinet-dentaire-yaounde
+
+#Yaoundé #Dentiste #Cameroun #GoogleMaps #VisibilitéIA
+
+« C'est combien la consultation ? » La meilleure réponse est celle que le patient a déjà lue sur votre site, avant même d'écrire.`,
+  },
+  {
     slug: 'attirer-clients-restaurant-douala-yaounde-fetes',
     title: 'Comment attirer plus de clients dans son restaurant à Douala ou Yaoundé, surtout pour les fêtes ?',
     cardTitle: 'Restaurant à Douala ou Yaoundé : plus de clients',

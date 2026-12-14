@@ -440,6 +440,11 @@ export default function Post() {
           <a href="/blog/visibilite-google-opticien-douala">
             notre guide de la visibilité Google pour un opticien à Douala
           </a>
+          . Pour les cabinets de la capitale, où les annuaires comparent déjà les tarifs quartier par
+          quartier, voyez{' '}
+          <a href="/blog/visibilite-google-cabinet-dentaire-yaounde">
+            notre guide pour un cabinet dentaire à Yaoundé
+          </a>
           .
         </p>
 
