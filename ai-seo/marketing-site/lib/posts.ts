@@ -69,6 +69,55 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'ai-visibility-for-eye-clinics-in-arusha',
+    title: 'AI Visibility for Eye Clinics in Arusha: Google Maps, ChatGPT and Tanzania’s Optometry Rules',
+    cardTitle: 'Eye clinics in Arusha: register, Google and ChatGPT',
+    metaTitle: 'AI visibility for eye clinics in Arusha',
+    description:
+      'AI visibility for eye clinics in Arusha: the HFR register, the Google profile, fees under Tanzania’s 2011 Optometry Regulations, reviews and ChatGPT.',
+    lede:
+      'On 15 December 2026, Google’s first page for “eye clinic Arusha” held Instagram posts, a hospital page, the Ministry of Health facility register and directories, but no independent clinic’s own website. This guide covers the register, the Google profile, what Tanzania’s 2011 Optometry Regulations allow a clinic to publish, fees, reviews and ChatGPT.',
+    category: 'Local visibility',
+    published: '2026-12-15',
+    modified: '2026-12-15',
+    readingMinutes: 10,
+    primaryKeyword: 'ai visibility for eye clinics in arusha',
+    image: {
+      src: '/images/blog-ai-visibility-for-eye-clinics-in-arusha.webp',
+      alt: 'An optometrist in a white coat adjusts a trial frame on a seated man’s face during an eye examination.',
+    },
+    linkedin: `Every optometrist in Arusha knows this WhatsApp at 9pm:
+"Are you open early tomorrow? My client leaves for the crater at six."
+Your hours are on Instagram. He found the hospital.
+
+On 15 December we read Google's first page for "eye clinic Arusha".
+Three Instagram posts. A hospital page, plus a copy of the same page somewhere else. The Ministry of Health facility register. Two directories.
+Independent clinics with their own website: zero.
+
+The register is the useful surprise. It lists your facility code, your type, your council and whether you are operating. It does not list your phone, your hours or your street. So it proves you exist, then leaves the patient standing in the road.
+
+It is like a hotel that only takes bookings by Instagram DM. Your regulars manage. The safari guide with a broken pair of glasses and a client leaving at dawn does not.
+
+Then we read Tanzania's 2011 Optometry Regulations, GN 130:
+→ no testimonials, no comparisons, no "best in Arusha"
+→ fees are allowed, if each fee says exactly what it covers
+→ that is more permissive than Kenya, where fees are not on the permitted list
+
+What works:
+→ check your HFR entry and put the facility code on your site
+→ a Google profile whose website field is a website, not Instagram
+→ one page per service, each fee with what it includes, in English and Kiswahili
+→ a review request to every patient, nothing offered in exchange
+
+Yes, we are publishing the method we sell, again. Our marketing department has been told; it is also us.
+
+https://afrishieldai.com/blog/ai-visibility-for-eye-clinics-in-arusha
+
+#Arusha #Tanzania #EyeCare #GoogleMaps #AIVisibility
+
+May the next 9pm WhatsApp ask which floor you are on, not whether you exist.`,
+  },
+  {
     slug: 'visibilite-google-cabinet-dentaire-yaounde',
     title: 'Visibilité Google pour un cabinet dentaire à Yaoundé',
     cardTitle: 'Cabinet dentaire à Yaoundé : tarifs, annuaires et Google',

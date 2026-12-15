@@ -791,5 +791,17 @@
     "photographerUrl": "https://www.pexels.com/@owayn",
     "alt": "Une dentiste en blouse blanche, masque et lunettes examine les dents d’une patiente allongée dans le fauteuil, un miroir à la main.",
     "avgColor": "#837366"
+  },
+  {
+    "slot": "blog-ai-visibility-for-eye-clinics-in-arusha",
+    "file": "images/blog-ai-visibility-for-eye-clinics-in-arusha.webp",
+    "source": "Pexels",
+    "query": "optometrist eye exam african",
+    "pexelsId": 6749727,
+    "pexelsUrl": "https://www.pexels.com/photo/man-in-optical-trial-frame-6749727/",
+    "photographer": "Antoni Shkraba",
+    "photographerUrl": "https://www.pexels.com/@shkrabaanthony",
+    "alt": "An optometrist in a white coat adjusts a trial frame on a seated man’s face during an eye examination.",
+    "avgColor": "#BCAFAA"
   }
 ]
