@@ -77,6 +77,7 @@ reconcile.
 | comment attirer des clients dans un restaurant | DEC-2026 Q&A — restaurants × Douala/Yaoundé × FR (strategy-2027 A6, Ben approved 2026-12-09; not from content-queue) | `/blog/attirer-clients-restaurant-douala-yaounde-fetes` | 2026-12-14 | Live |
 | comment avoir plus de clientes dans son salon de coiffure | DEC-2026 Q&A — salons/instituts × Douala/Yaoundé × FR (strategy-2027 A6, Ben approved 2026-12-09; not from content-queue) | `/blog/plus-de-clientes-salon-coiffure-institut-douala-yaounde` | 2026-12-14 | Live |
 | ai visibility for eye clinics in arusha | NICHE — clinics × Arusha | `/blog/ai-visibility-for-eye-clinics-in-arusha` | 2026-12-15 | Live |
+| visibilité google et ia pour hôtel à yaoundé | NICHE — hospitality × Yaoundé × FR | `/blog/visibilite-google-ia-hotel-yaounde` | 2026-12-16 | Live |
 
 ## Deliberately not targeted
 

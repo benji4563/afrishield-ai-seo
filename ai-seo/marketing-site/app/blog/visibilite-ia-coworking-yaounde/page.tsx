@@ -341,7 +341,12 @@ export default function Post() {
           </li>
           <li>
             <strong>Une page Accès.</strong> Le quartier, les repères connus, le parking, le
-            temps de trajet depuis les principaux hôtels et ministères du secteur.
+            temps de trajet depuis les principaux hôtels et ministères du secteur. Côté hôtels,
+            le même travail est décrit dans{' '}
+            <a href="/blog/visibilite-google-ia-hotel-yaounde">
+              notre guide de la visibilité Google et IA d’un hôtel à Yaoundé
+            </a>
+            .
           </li>
         </ul>
 

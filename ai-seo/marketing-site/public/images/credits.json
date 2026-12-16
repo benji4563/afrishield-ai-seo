@@ -803,5 +803,17 @@
     "photographerUrl": "https://www.pexels.com/@shkrabaanthony",
     "alt": "An optometrist in a white coat adjusts a trial frame on a seated man’s face during an eye examination.",
     "avgColor": "#BCAFAA"
+  },
+  {
+    "slot": "blog-visibilite-google-ia-hotel-yaounde",
+    "file": "images/blog-visibilite-google-ia-hotel-yaounde.webp",
+    "source": "Pexels",
+    "query": "hotel conference room africa",
+    "pexelsId": 40591475,
+    "pexelsUrl": "https://www.pexels.com/photo/elegant-conference-room-in-zanzibar-hotel-40591475/",
+    "photographer": "Maru Maru Hotel Zanzibar",
+    "photographerUrl": "https://www.pexels.com/@maru-maru-hotel-zanzibar-2164869686",
+    "alt": "Une salle de réunion d’hôtel prête pour un séminaire : longues tables nappées de blanc, chaises vertes, bouteilles d’eau et blocs-notes à chaque place.",
+    "avgColor": "#A6A6A4"
   }
 ]

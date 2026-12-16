@@ -69,6 +69,50 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'visibilite-google-ia-hotel-yaounde',
+    title: 'Visibilité Google et IA pour un hôtel à Yaoundé',
+    cardTitle: 'Hôtel à Yaoundé : repères, plateformes et aperçu IA',
+    metaTitle: 'Hôtel à Yaoundé : visibilité Google et IA',
+    description:
+      'Visibilité Google et IA d’un hôtel à Yaoundé : ce que l’aperçu IA lit sur Booking, la distance au Palais des Congrès, la fiche Google et les liens gratuits.',
+    lede:
+      'Le 16 décembre 2026, nous avons relevé trois recherches Google d’hôtel à Yaoundé depuis le Cameroun. Les plateformes de réservation occupaient 7 des 10 résultats pour un hôtel près du Palais des Congrès, et l’aperçu IA décrivait les hôtels de Bastos d’après Booking.com. Ce guide couvre les repères, la fiche Google, les liens de réservation gratuits, le site et ChatGPT.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-16',
+    modified: '2026-12-16',
+    readingMinutes: 10,
+    primaryKeyword: 'visibilité google et ia pour hôtel à yaoundé',
+    image: {
+      src: '/images/blog-visibilite-google-ia-hotel-yaounde.webp',
+      alt: 'Une salle de réunion d’hôtel prête pour un séminaire : longues tables nappées de blanc, chaises vertes, bouteilles d’eau et blocs-notes à chaque place.',
+    },
+    linkedin: `Tout hôtel de Yaoundé connaît ce message WhatsApp, un lundi à 17 h :
+« Bonjour, vous êtes à combien du Palais des Congrès ? Vous facturez l'organisation ? Il me faut six chambres pour mercredi. »
+Répondu avec soin. Pour la trois-centième fois. Jamais écrit sur le site.
+
+Le 16 décembre, nous avons relevé trois recherches Google depuis le Cameroun.
+→ « hôtel yaoundé près du palais des congrès » : 7 résultats sur 10 sont des plateformes de réservation et des comparateurs
+→ « hôtel bastos yaoundé » : un seul site d'hôtel sur 8 résultats
+→ l'aperçu IA de Google rédige sa réponse à partir de Booking et de Hotels.com, caution en espèces comprise
+
+C'est comme laisser le voisin répondre au téléphone de votre réception. Il est poli, il connaît vaguement vos tarifs, et il ne sait pas que la caution a changé le mois dernier.
+
+Ce qui marche :
+→ écrire vos distances aux repères, mesurées à deux heures de la journée
+→ une page séminaires avec la capacité de chaque salle
+→ la facturation entreprise et les conditions de séjour en texte, en français et en anglais
+→ une fiche Google complète et les liens de réservation gratuits de Google, qui ne coûtent rien par clic
+
+Le guide est gratuit, et il commence par ce qui ne coûte rien. Notre service commercial a lu le plan ; il est encore assis.
+
+https://afrishieldai.com/blog/visibilite-google-ia-hotel-yaounde
+
+#Yaoundé #Hôtellerie #Cameroun #GoogleMaps #VisibilitéIA
+
+Que le prochain message WhatsApp de 17 h ne demande plus que le numéro de chambre.`,
+  },
+  {
     slug: 'ai-visibility-for-eye-clinics-in-arusha',
     title: 'AI Visibility for Eye Clinics in Arusha: Google Maps, ChatGPT and Tanzania’s Optometry Rules',
     cardTitle: 'Eye clinics in Arusha: register, Google and ChatGPT',
