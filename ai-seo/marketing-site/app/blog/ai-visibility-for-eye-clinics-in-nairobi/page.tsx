@@ -344,7 +344,10 @@ export default function Post() {
           <li>
             <strong>Options.</strong> Do it yourself in the order below; rely on booking directories and accept
             that they control the listing; hire help for the website and measurement; or run ads, which stop
-            working the day the budget stops.
+            working the day the budget stops. If you hire, our guide to{' '}
+            <a href="/blog/marketing-agencies-in-nairobi">marketing companies in Nairobi</a> sorts them by
+            the job each type actually does, so a clinic whose patients search does not end up paying for a
+            jingle.
           </li>
           <li>
             <strong>Who should wait.</strong> A clinic whose registration is not yet in order should fix that

@@ -333,7 +333,13 @@ export default function Post() {
           citations, reviews, and geo-tagged schema so local businesses surface in
           AI-generated local summaries. It suits physical storefronts, safari operators,
           boutique hotels, and regional practices in Kenya and Tanzania chasing foot
-          traffic and direct enquiries. Best fit: hospitality, tourism, and retail.
+          traffic and direct enquiries. Best fit: hospitality, tourism, and retail. A Kenyan
+          business whose real need is advertising, social media or events rather than search
+          will find the other kinds of{' '}
+          <a href="/blog/marketing-agencies-in-nairobi">
+            advertising and marketing agencies in Nairobi
+          </a>{' '}
+          sorted by type in our separate guide.
         </p>
 
         <h3>SEO Smart Limited</h3>
