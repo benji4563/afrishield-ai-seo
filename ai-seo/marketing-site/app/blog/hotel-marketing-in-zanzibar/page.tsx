@@ -307,6 +307,13 @@ export default function Post() {
           and the off-season work, so it is not repeated here.
         </p>
 
+        <p>
+          A hotel that also rents desks to remote workers should give them a page of their own, away from
+          the room pages. Our guide to{' '}
+          <a href="/blog/coworking-space-marketing-in-zanzibar">coworking space marketing in Zanzibar</a>{' '}
+          explains why a desk listed among the facilities is invisible to a nomad already staying elsewhere.
+        </p>
+
         <h2 id="ai">Answer the questions guests ask in Facebook groups</h2>
 
         <p>

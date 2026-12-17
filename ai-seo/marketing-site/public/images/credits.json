@@ -815,5 +815,17 @@
     "photographerUrl": "https://www.pexels.com/@maru-maru-hotel-zanzibar-2164869686",
     "alt": "Une salle de réunion d’hôtel prête pour un séminaire : longues tables nappées de blanc, chaises vertes, bouteilles d’eau et blocs-notes à chaque place.",
     "avgColor": "#A6A6A4"
+  },
+  {
+    "slot": "blog-coworking-space-marketing-in-zanzibar",
+    "file": "images/blog-coworking-space-marketing-in-zanzibar.webp",
+    "source": "Pexels",
+    "query": "laptop beach cafe",
+    "pexelsId": 10975691,
+    "pexelsUrl": "https://www.pexels.com/photo/a-laptop-on-a-table-near-glass-windows-with-the-sea-view-10975691/",
+    "photographer": "mark chaves",
+    "photographerUrl": "https://www.pexels.com/@mark-chaves-410307",
+    "alt": "A laptop and a cup of coffee on a counter facing the sea, with small boats moored offshore.",
+    "avgColor": "#9FB9CC"
   }
 ]

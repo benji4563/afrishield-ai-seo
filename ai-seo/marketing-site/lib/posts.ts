@@ -69,6 +69,58 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'coworking-space-marketing-in-zanzibar',
+    title: 'Coworking Space Marketing in Zanzibar: Getting Found on Google and AI',
+    cardTitle: 'Coworking in Zanzibar: the desk inside the hotel',
+    metaTitle: 'Coworking space marketing in Zanzibar',
+    description:
+      'Coworking space marketing in Zanzibar: why hotel desks are invisible in search, and the page, dollar prices, internet and hours that Google and ChatGPT need.',
+    lede:
+      'On 17 December 2026, Google’s first page for “coworking space Zanzibar” showed no standalone coworking website. The only operator pages were two beach hotels’ sub-pages, and a Paje day-pass search showed no coworking space at all. This guide covers the desk’s own page, US dollar prices, internet, power, low-season hours, Google, nomad groups and ChatGPT.',
+    category: 'Local visibility',
+    published: '2026-12-17',
+    modified: '2026-12-17',
+    readingMinutes: 10,
+    primaryKeyword: 'coworking space marketing in zanzibar: getting found on google and ai',
+    image: {
+      src: '/images/blog-coworking-space-marketing-in-zanzibar.webp',
+      alt: 'A laptop and a cup of coffee on a counter facing the sea, with small boats moored offshore.',
+    },
+    linkedin: `Every guesthouse in Paje has a Facilities page.
+Outdoor shower. Bicycle hire. Coworking room with eight desks and a fibre line.
+In that order.
+
+On 17 December we read Google's first page for "coworking space Zanzibar".
+Directories: three. Travel blogs: three. Facebook and Instagram: two.
+Coworking spaces with a website of their own: zero.
+The only two operators on the page were beach hotels, each with a sub-page.
+
+Then we searched a Paje day pass with price and wifi.
+No coworking space at all. Booking apps, a workcation itinerary, and a nomad in a Facebook group asking strangers where the reliable internet is.
+
+One blog on that same first page tells readers Zanzibar has no dedicated coworking hub.
+Two hotels running one sit a few results away.
+
+It is like a restaurant that keeps its menu in the kitchen. The food is good. The diners will never know.
+
+What a Zanzibar desk needs to be found:
+→ a page of its own, away from the room pages
+→ day, week and month prices in US dollars, shillings for local members
+→ a dated speed test at a busy hour, not "high-speed wifi"
+→ backup power and hours, including whether it opens in low season
+→ a Google profile with the Wi-Fi attribute and the right pin
+→ robots.txt that lets OAI-SearchBot in, so ChatGPT can quote it
+
+We wrote this up for Zanzibar operators, including the part where we tell some of them to wait.
+A desk used only by your own guests does not need marketing. We sell visibility, so that sentence cost us something.
+
+https://afrishieldai.com/blog/coworking-space-marketing-in-zanzibar
+
+#Zanzibar #Coworking #DigitalNomads #LocalSEO #AIVisibility
+
+The desks are excellent. The bicycles are fine.`,
+  },
+  {
     slug: 'visibilite-google-ia-hotel-yaounde',
     title: 'Visibilité Google et IA pour un hôtel à Yaoundé',
     cardTitle: 'Hôtel à Yaoundé : repères, plateformes et aperçu IA',
