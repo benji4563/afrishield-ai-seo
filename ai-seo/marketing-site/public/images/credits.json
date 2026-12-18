@@ -827,5 +827,17 @@
     "photographerUrl": "https://www.pexels.com/@mark-chaves-410307",
     "alt": "A laptop and a cup of coffee on a counter facing the sea, with small boats moored offshore.",
     "avgColor": "#9FB9CC"
+  },
+  {
+    "slot": "blog-ai-visibility-for-dental-clinics-in-arusha",
+    "file": "images/blog-ai-visibility-for-dental-clinics-in-arusha.webp",
+    "source": "Pexels",
+    "query": "dentist africa",
+    "pexelsId": 16903641,
+    "pexelsUrl": "https://www.pexels.com/photo/dentist-in-medical-uniform-curing-patient-teeth-in-clinic-16903641/",
+    "photographer": "Shedrack Salami",
+    "photographerUrl": "https://www.pexels.com/@xtrovarts",
+    "alt": "A dentist in a white cap, mask and gloves treats a patient lying back in a dental chair.",
+    "avgColor": "#718D99"
   }
 ]

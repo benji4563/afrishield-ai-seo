@@ -69,6 +69,56 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'ai-visibility-for-dental-clinics-in-arusha',
+    title: 'AI Visibility for Dental Clinics in Arusha',
+    cardTitle: 'Arusha dentists: the Sunday crown and the missing price',
+    metaTitle: 'AI visibility for dental clinics in Arusha',
+    description:
+      'AI visibility for Arusha dental clinics: why price and emergency searches skip clinic sites, and the hours, prices and registration Google and ChatGPT need.',
+    lede:
+      'On 18 December 2026, five Arusha dental clinics had their own websites on Google’s first page for “dentist Arusha”, but a search for dental prices in shillings returned no Arusha clinic, and emergency searches were led by hospitals and Ministry of Health registry files. This guide covers emergency pages, prices, registration, the Google profile and ChatGPT.',
+    category: 'Local visibility',
+    published: '2026-12-18',
+    modified: '2026-12-18',
+    readingMinutes: 10,
+    primaryKeyword: 'ai visibility for dental clinics in arusha',
+    image: {
+      src: '/images/blog-ai-visibility-for-dental-clinics-in-arusha.webp',
+      alt: 'A dentist in a white cap, mask and gloves treats a patient lying back in a dental chair.',
+    },
+    linkedin: `Saturday evening, Arusha. A conference delegate bites into a sandwich and a crown comes off.
+Flight home on Tuesday. The crown is now in a napkin.
+
+She asks ChatGPT for an emergency dentist open on Sunday.
+It suggests a hospital and tells her to call ahead.
+
+On 18 December we read Google's first page for Arusha dentists.
+"dentist Arusha": five clinics with their own websites. Respectable.
+"emergency dentist Arusha": hospitals, a polyclinic, and two Ministry of Health registry files.
+Dental prices in shillings: not one Arusha clinic. Dar es Salaam Instagram posts instead.
+The only Arusha price we found was an international directory quoting a local practice "from 7 €".
+
+So the websites exist. They answer "who are you".
+They go quiet on "can you see me now" and "what will it cost".
+
+It is like a pharmacy with the lights on and no opening hours on the door. You might be open. Nobody walks in to check.
+
+What an Arusha dental clinic can add this month:
+→ an emergency page: what counts, the hours, a number a person answers, where you refer when no dentist is free
+→ prices in shillings, each with what it includes, dated; dollars only where visitors pay in dollars
+→ the dentists' registration and the facility code, matching the Health Facility Registry
+→ a Google profile pinned to the entrance, with the landmark and true weekend hours
+→ robots.txt that lets OAI-SearchBot in, so ChatGPT can quote the page
+
+We also tell some clinics to skip the emergency page entirely. If nobody answers on Sunday, say so. We sell visibility, and that advice does not help our invoices.
+
+https://afrishieldai.com/blog/ai-visibility-for-dental-clinics-in-arusha
+
+#Arusha #Tanzania #Dentistry #LocalSEO #AIVisibility
+
+Somewhere in Arusha, a crown is still waiting in a napkin. It would like a phone number.`,
+  },
+  {
     slug: 'coworking-space-marketing-in-zanzibar',
     title: 'Coworking Space Marketing in Zanzibar: Getting Found on Google and AI',
     cardTitle: 'Coworking in Zanzibar: the desk inside the hotel',

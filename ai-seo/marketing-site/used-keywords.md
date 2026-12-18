@@ -79,6 +79,7 @@ reconcile.
 | ai visibility for eye clinics in arusha | NICHE — clinics × Arusha | `/blog/ai-visibility-for-eye-clinics-in-arusha` | 2026-12-15 | Live |
 | visibilité google et ia pour hôtel à yaoundé | NICHE — hospitality × Yaoundé × FR | `/blog/visibilite-google-ia-hotel-yaounde` | 2026-12-16 | Live |
 | coworking space marketing in zanzibar: getting found on google and ai | NICHE — coworking × Zanzibar | `/blog/coworking-space-marketing-in-zanzibar` | 2026-12-17 | Live |
+| ai visibility for dental clinics in arusha | NICHE — clinics (dentists) × Arusha | `/blog/ai-visibility-for-dental-clinics-in-arusha` | 2026-12-18 | Live |
 
 ## Deliberately not targeted
 

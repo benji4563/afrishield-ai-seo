@@ -402,7 +402,9 @@ export default function Post() {
         <p>
           Arusha&rsquo;s hotels face a version of the same problem with booking sites, covered in our guide to{' '}
           <a href="/blog/hotel-marketing-in-arusha">hotel marketing in Arusha</a>. If you run both a clinic and a
-          relationship with the lodges that send you visitors, the two guides fit together.
+          relationship with the lodges that send you visitors, the two guides fit together. Arusha&rsquo;s dentists face
+          the emergency and price version of the problem, set out in our guide to{' '}
+          <a href="/blog/ai-visibility-for-dental-clinics-in-arusha">AI visibility for dental clinics in Arusha</a>.
         </p>
 
         <h2 id="compare">Common habits against what the rules and searches point to</h2>
