@@ -56,6 +56,10 @@ const FAQ = [
     a: 'A full-service agency in Kenya usually runs both offline and online work: brand, media buying, radio and outdoor, activations and digital. A digital marketing agency works online only, typically social media, paid social and Google ads, websites and sometimes SEO. A business that never runs radio, billboards or roadshows rarely needs the full-service layer.',
   },
   {
+    q: 'What do advertising agencies in Nairobi do differently from digital marketing companies?',
+    a: 'An advertising agency in Nairobi mainly plans, makes and buys paid ads: TV, radio, outdoor, and paid social or Google ads. A digital marketing company works online only and often adds social media, websites and SEO. Ads rent attention for as long as you pay; SEO and AI search visibility earn a place in Google and AI answers that keeps working; automation answers the enquiries both bring in. Many firms sell several of these, so ask which one earns most of their revenue.',
+  },
+  {
     q: 'How much do marketing agencies in Nairobi charge?',
     a: 'There is no single price, because agencies charge for very different work. On the Sortlist Nairobi directory in November 2026, listed minimum budgets ran from about 200 euros to 3,000 euros per project. SEO retainers in Nairobi typically run from KES 40,000 to KES 250,000 a month, and any advertising budget is paid on top of the agency fee, with 16 percent VAT if the agency is VAT-registered.',
   },

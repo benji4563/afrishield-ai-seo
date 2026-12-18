@@ -1198,14 +1198,14 @@ Check the logbook before the paint. The paint can wait.`,
     title:
       'Marketing agencies in Nairobi: the seven types, and which one your business actually needs',
     cardTitle: 'Marketing agencies in Nairobi, sorted by type',
-    metaTitle: 'Marketing Agencies in Nairobi: 7 Types',
+    metaTitle: 'Marketing Companies in Nairobi: 7 Types',
     description:
-      'Marketing agencies in Nairobi sorted into seven types, what each one does, which Kenyan businesses need which, and how to shortlist one.',
+      'Advertising, digital, SEO or events? Marketing companies in Nairobi sorted by what they actually do, with KES costs and a 6-step shortlist.',
     lede:
       'Marketing agencies in Nairobi range from full-service firms running radio and outdoor campaigns to small studios that only post on social media. This guide sorts them into seven types, shows which job each type does, sets out where Kenyan customers can be reached in 2026, and explains how to shortlist an agency and which accounts must stay in your name.',
     category: 'Comparison',
     published: '2026-11-09',
-    modified: '2026-11-09',
+    modified: '2026-12-18',
     readingMinutes: 9,
     primaryKeyword: 'marketing agencies in nairobi',
     image: {
