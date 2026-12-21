@@ -851,5 +851,17 @@
     "photographerUrl": "https://www.pexels.com/@ninthgrid-2149521550",
     "alt": "Six people sit around a white meeting table with laptops and water bottles while one man speaks.",
     "avgColor": "#A29E9B"
+  },
+  {
+    "slot": "blog-ai-visibility-for-eye-clinics-in-kampala",
+    "file": "images/blog-ai-visibility-for-eye-clinics-in-kampala.webp",
+    "source": "Pexels",
+    "query": "african man wearing glasses using smartphone",
+    "pexelsId": 13741756,
+    "pexelsUrl": "https://www.pexels.com/photo/a-bearded-man-in-a-phone-call-13741756/",
+    "photographer": "David Awokoya",
+    "photographerUrl": "https://www.pexels.com/@davelexe",
+    "alt": "A bearded man in round patterned glasses makes a phone call indoors.",
+    "avgColor": "#BEB9B5"
   }
 ]

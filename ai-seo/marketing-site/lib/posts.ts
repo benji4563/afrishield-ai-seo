@@ -69,6 +69,47 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'ai-visibility-for-eye-clinics-in-kampala',
+    title: 'AI Visibility for Eye Clinics in Kampala: Insurance, Google and ChatGPT',
+    cardTitle: 'Eye clinics in Kampala: “do you take my insurance?”',
+    metaTitle: 'AI visibility for eye clinics in Kampala',
+    description:
+      'AI visibility for eye clinics in Kampala: why Facebook holds page one, and the insurers, hours and licence details Google and ChatGPT need to name you.',
+    lede:
+      'On 21 December 2026, no Kampala eye clinic’s own website appeared on Google’s first page for four eye-care searches, although 16 of the first 20 Google Maps listings link to one. This guide covers publishing accepted insurers, the medical council’s 2019 advertising guidelines, free eye tests, holiday hours, the public licence register and ChatGPT.',
+    category: 'Local visibility',
+    published: '2026-12-21',
+    modified: '2026-12-21',
+    readingMinutes: 10,
+    primaryKeyword: 'ai visibility for eye clinics in kampala',
+    image: {
+      src: '/images/blog-ai-visibility-for-eye-clinics-in-kampala.webp',
+      alt: 'A bearded man in round patterned glasses makes a phone call indoors.',
+    },
+    linkedin: `Imagine an eye clinic in Kampala that accepts your insurance.
+Only two things on earth know this: a PDF on the insurer's website, and the receptionist.
+The receptionist is at lunch.
+
+On 21 December we read Google's first page for "optician near me Kampala that accepts insurance". Nine Facebook results and a street directory. Not one page from a clinic listing the insurers it takes.
+
+It is like a shop with a full stockroom and a sign outside that says "ask inside". Fine, if you are already inside. ChatGPT is standing in the road.
+
+What else we found:
+→ "eye clinics in kampala": six of ten results are Facebook, zero are a clinic's own website
+→ yet 16 of the first 20 listings on Google Maps do link to a website
+→ 14 of those 20 showed opening hours for Christmas Day. Some may mean it
+
+And Uganda's medical council does not let clinics call themselves best, modern, first or the only one. That removes a good part of the average agency proposal. We checked our own, quietly.
+
+What is left is the useful part: which insurers, which floor, which hours, who is licensed. Type it on your own site. That is most of the job.
+
+https://afrishieldai.com/blog/ai-visibility-for-eye-clinics-in-kampala
+
+#Kampala #Uganda #EyeCare #AIVisibility #LocalSEO
+
+Start with the Christmas hours. The receptionist will thank you, after lunch.`,
+  },
+  {
     slug: 'coworking-space-marketing-in-arusha',
     title: 'Coworking Space Marketing in Arusha: AI and Google Visibility',
     cardTitle: 'Arusha coworking: a room for twelve, price on request',

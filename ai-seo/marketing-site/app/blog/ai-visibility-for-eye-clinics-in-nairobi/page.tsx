@@ -323,7 +323,9 @@ export default function Post() {
           guide to <a href="/blog/ai-visibility-for-opticians-in-lagos">AI visibility for opticians in Lagos</a>{' '}
           covers the same review routine under Nigerian registration rules, if you run clinics in both cities. Tanzania
           takes a different line on fees, set out in our guide to{' '}
-          <a href="/blog/ai-visibility-for-eye-clinics-in-arusha">AI visibility for eye clinics in Arusha</a>.
+          <a href="/blog/ai-visibility-for-eye-clinics-in-arusha">AI visibility for eye clinics in Arusha</a>, and
+          Uganda&rsquo;s council has its own list of banned words, covered in{' '}
+          <a href="/blog/ai-visibility-for-eye-clinics-in-kampala">AI visibility for eye clinics in Kampala</a>.
         </p>
 
         <h2 id="decide">Before you decide: costs, options and who should wait</h2>
