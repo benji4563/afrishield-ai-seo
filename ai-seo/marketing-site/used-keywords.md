@@ -82,6 +82,7 @@ reconcile.
 | ai visibility for dental clinics in arusha | NICHE — clinics (dentists) × Arusha | `/blog/ai-visibility-for-dental-clinics-in-arusha` | 2026-12-18 | Live |
 | coworking space marketing in arusha: ai and google visibility | NICHE — coworking × Arusha | `/blog/coworking-space-marketing-in-arusha` | 2026-12-21 | Live |
 | ai visibility for eye clinics in kampala | NICHE — clinics × Kampala | `/blog/ai-visibility-for-eye-clinics-in-kampala` | 2026-12-21 | Live |
+| faut-il afficher le prix de ses chambres en ligne quand on a un hôtel à douala ou kribi | Q&A (core-hospitality) — hotels × Douala/Kribi × FR (strategy-2027 qa-queue QH1, Ben approved 2026-12-18; not from content-queue) | `/blog/afficher-prix-chambres-hotel-douala-kribi` | 2026-12-21 | Live |
 
 ## Deliberately not targeted
 

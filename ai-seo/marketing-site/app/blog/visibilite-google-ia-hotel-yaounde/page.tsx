@@ -388,7 +388,11 @@ export default function Post() {
           <li>
             <strong>Une page par type de chambre</strong>, avec un tarif public en FCFA et la date
             à laquelle il est valable. Un tarif daté est un tarif crédible ; « à partir de », sans
-            date, ressemble à un souvenir.
+            date, ressemble à un souvenir. Voir aussi{' '}
+            <Link href="/blog/afficher-prix-chambres-hotel-douala-kribi">
+              faut-il afficher le prix de ses chambres en ligne
+            </Link>{' '}
+            pour un hôtel à Douala ou Kribi.
           </li>
           <li>
             <strong>Une page séminaires.</strong> Chaque salle avec sa capacité selon la

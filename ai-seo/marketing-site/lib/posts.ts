@@ -69,6 +69,47 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'afficher-prix-chambres-hotel-douala-kribi',
+    title:
+      'Faut-il afficher le prix de ses chambres en ligne quand on a un hôtel à Douala ou Kribi ?',
+    cardTitle: 'Hôtel à Douala ou Kribi : faut-il afficher ses prix ?',
+    metaTitle: 'Afficher ses prix : hôtel à Douala ou Kribi',
+    description:
+      'Hôtel à Douala ou Kribi : faut-il afficher le prix des chambres en ligne ? Ce que dit la loi, prix fixe ou « à partir de », Google, WhatsApp et Booking.',
+    lede:
+      'Le 21 décembre 2026, les huit premiers résultats web lus sur Google pour « hôtel douala prix » étaient des plateformes et des comparateurs, sans aucun site d’hôtel. Ce guide répond aux questions des propriétaires : obligation légale, prix fixe ou « à partir de », affichage sur Google, le site et WhatsApp, écart avec Booking et comparaison avec les chambres meublées.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-21',
+    modified: '2026-12-21',
+    readingMinutes: 9,
+    primaryKeyword: 'afficher le prix des chambres hôtel douala kribi',
+    image: {
+      src: '/images/blog-afficher-prix-chambres-hotel-douala-kribi.webp',
+      alt: 'Un homme assis dans un salon clair regarde son téléphone en souriant, une femme travaille sur un ordinateur derrière lui.',
+    },
+    linkedin: `« Bonsoir, c’est combien la nuit ? »
+Il est 22 h 10. L’hôtel répond à 7 h 30 : « Cela dépend de la chambre. »
+C’est exact. Le client dort déjà ailleurs.
+
+Une chambre sans prix, c’est un menu de restaurant avec écrit « demandez au chef ». Le chef est en cuisine. Le client a faim.
+
+Le 21 décembre, nous avons tapé « hôtel douala prix » sur Google. Les huit premiers résultats web que nous avons lus : des plateformes et des comparateurs. Aucun site d’hôtel.
+
+Ce que beaucoup d’hôteliers découvriront peut-être ici :
+→ au Cameroun, l’article 22 de la loi du 18 avril 2016 demande déjà aux établissements de tourisme d’assurer la publicité de leurs prix, taxes comprises
+→ « à partir de » fonctionne, si vous dites quelle chambre et jusqu’à quelle date
+→ une fiche Google complète s’affiche sans prix : il faut un partenaire technique pour les montrer
+
+Nous avons vérifié que nos propres tarifs étaient en ligne avant de publier. Ils l’étaient. Un moment de tension quand même.
+
+https://afrishieldai.com/blog/afficher-prix-chambres-hotel-douala-kribi
+
+#Douala #Kribi #Hôtellerie #Cameroun #Tourisme
+
+Et si on vous écrit ce soir à 22 h 10, vous saurez quoi répondre. Ou mieux : ce sera déjà écrit.`,
+  },
+  {
     slug: 'ai-visibility-for-eye-clinics-in-kampala',
     title: 'AI Visibility for Eye Clinics in Kampala: Insurance, Google and ChatGPT',
     cardTitle: 'Eye clinics in Kampala: “do you take my insurance?”',

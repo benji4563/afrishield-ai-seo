@@ -863,5 +863,17 @@
     "photographerUrl": "https://www.pexels.com/@davelexe",
     "alt": "A bearded man in round patterned glasses makes a phone call indoors.",
     "avgColor": "#BEB9B5"
+  },
+  {
+    "slot": "blog-afficher-prix-chambres-hotel-douala-kribi",
+    "file": "images/blog-afficher-prix-chambres-hotel-douala-kribi.webp",
+    "source": "Pexels",
+    "query": "african man phone hotel room",
+    "pexelsId": 7433146,
+    "pexelsUrl": "https://www.pexels.com/photo/a-man-using-a-smartphone-7433146/",
+    "photographer": "August de Richelieu",
+    "photographerUrl": "https://www.pexels.com/@august-de-richelieu",
+    "alt": "Un homme assis dans un salon clair regarde son téléphone en souriant, une femme travaille sur un ordinateur derrière lui.",
+    "avgColor": "#9C9B99"
   }
 ]
