@@ -194,7 +194,9 @@ export default function Post() {
 
         <p>
           Le marché camerounais du référencement est jeune, fait de petites équipes et concentré
-          à Douala et à Yaoundé, avec quelques prestataires à Bamenda et à Buea.
+          à Douala et à Yaoundé, avec quelques prestataires à Bamenda et à Buea, où les
+          clients cherchent surtout en anglais (voir notre page{' '}
+          <Link href="/ai-seo/buea">SEO specialist in Buea</Link>, en anglais).
           Le 22 octobre 2026, la plateforme Sortlist recensait 25 agences SEO au Cameroun, en
           majorité des équipes de un à dix employés.
         </p>

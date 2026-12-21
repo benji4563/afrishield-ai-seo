@@ -241,7 +241,8 @@ export default function Post() {
 
         <p>
           La solution n’est pas de traduire chaque page mot à mot avec un outil automatique. Les
-          clients anglophones de Buea ou de Limbe n’utilisent pas toujours les mêmes termes que
+          clients anglophones de Limbe ou de Buea (notre page{' '}
+          <Link href="/ai-seo/buea">SEO in Buea</Link> leur est consacrée) n’utilisent pas toujours les mêmes termes que
           la traduction, et une page traduite à la machine se lit comme telle. Il vaut mieux
           écrire une page française et une page anglaise pour les services les plus rentables,
           chacune avec le vocabulaire réel de ses clients, et les relier entre elles. Deux pages
