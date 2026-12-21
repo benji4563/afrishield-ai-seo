@@ -300,7 +300,9 @@ export default function Post() {
           A published price does two jobs. It answers the price search, where on our Paje reading no
           coworking space appeared at all, and it gives an AI assistant a figure it can quote when
           someone asks what a desk costs. State the date the prices apply from and the season, because
-          a price that has quietly changed since last year costs more trust than no price at all.
+          a price that has quietly changed since last year costs more trust than no price at all. Before you
+          publish any dollar figure, check Tanzania&rsquo;s foreign-currency pricing rules, set out in our
+          guide to <a href="/blog/coworking-space-marketing-in-arusha">coworking space marketing in Arusha</a>.
         </p>
 
         <h2 id="groups">Facebook nomad groups and Google reviews</h2>

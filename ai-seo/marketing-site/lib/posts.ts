@@ -69,6 +69,50 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'coworking-space-marketing-in-arusha',
+    title: 'Coworking Space Marketing in Arusha: AI and Google Visibility',
+    cardTitle: 'Arusha coworking: a room for twelve, price on request',
+    metaTitle: 'Coworking space marketing in Arusha',
+    description:
+      'Coworking space marketing in Arusha: why no operator site showed up in search, and the room rates, shilling prices and hours that Google and ChatGPT need.',
+    lede:
+      'On 21 December 2026, no coworking operator’s own website appeared in Google’s first ten results for “coworking space Arusha”, and one space showed three different sets of opening hours across three sites. This guide covers meeting-room rates, shilling pricing under Government Notices 198 of 2025 and 372 of 2026, matching listings, the conference calendar and ChatGPT.',
+    category: 'Local visibility',
+    published: '2026-12-21',
+    modified: '2026-12-21',
+    readingMinutes: 11,
+    primaryKeyword: 'coworking space marketing in arusha: ai and google visibility',
+    image: {
+      src: '/images/blog-coworking-space-marketing-in-arusha.webp',
+      alt: 'Six people sit around a white meeting table with laptops and water bottles while one man speaks.',
+    },
+    linkedin: `We searched Google for a coworking space in Arusha.
+It gave us the European Space Agency.
+
+Not a joke we wrote. On 21 December, the first ten results for "coworking space Arusha" held four directories, three social posts, and three pages about space or music with "space" in the name.
+Coworking operators with their own website in that list: zero.
+
+Then we tried meeting rooms. One site had "meeting spaces" in Arusha, priced by the night. One came with six bedrooms.
+
+And yet the city hosts the East African Community and a conference centre that welcomed parliamentarians from around the world in October. Somebody needs a table for twelve on Thursday.
+
+It is like a shop that is open, stocked and well liked, with the sign facing the wall.
+
+What we would fix first:
+→ a page title that says coworking and meeting rooms in Arusha
+→ room rates by the hour, half day and day
+→ one set of opening hours. We found three versions for a single space
+→ prices in Tanzanian shillings. Publishing local prices in foreign currency has been an offence since March 2025, and the exemptions changed again on 20 November
+
+That last one stung. Four days earlier we had published a Zanzibar guide suggesting dollar prices. We say so in the new article. Being corrected by a Government Notice is a very specific kind of Monday.
+
+https://afrishieldai.com/blog/coworking-space-marketing-in-arusha
+
+#Arusha #Tanzania #Coworking #LocalSEO #AIVisibility
+
+If you run a desk in Arusha, do write the page. The astronauts already have theirs.`,
+  },
+  {
     slug: 'ai-visibility-for-dental-clinics-in-arusha',
     title: 'AI Visibility for Dental Clinics in Arusha',
     cardTitle: 'Arusha dentists: the Sunday crown and the missing price',

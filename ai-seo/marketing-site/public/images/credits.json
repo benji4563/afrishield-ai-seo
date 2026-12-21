@@ -839,5 +839,17 @@
     "photographerUrl": "https://www.pexels.com/@xtrovarts",
     "alt": "A dentist in a white cap, mask and gloves treats a patient lying back in a dental chair.",
     "avgColor": "#718D99"
+  },
+  {
+    "slot": "blog-coworking-space-marketing-in-arusha",
+    "file": "images/blog-coworking-space-marketing-in-arusha.webp",
+    "source": "Pexels",
+    "query": "african business meeting room",
+    "pexelsId": 30677714,
+    "pexelsUrl": "https://www.pexels.com/photo/diverse-team-in-business-meeting-at-lagos-office-30677714/",
+    "photographer": "Ninthgrid",
+    "photographerUrl": "https://www.pexels.com/@ninthgrid-2149521550",
+    "alt": "Six people sit around a white meeting table with laptops and water bottles while one man speaks.",
+    "avgColor": "#A29E9B"
   }
 ]
