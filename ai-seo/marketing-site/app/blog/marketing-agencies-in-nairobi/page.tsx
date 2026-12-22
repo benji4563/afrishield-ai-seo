@@ -37,6 +37,7 @@ export const metadata: Metadata = {
 const TOC = [
   { id: 'one-label', label: 'One label, many different businesses' },
   { id: 'seven-types', label: 'The seven types of marketing agency in Nairobi' },
+  { id: 'named-companies', label: 'Marketing companies in Nairobi, by type' },
   { id: 'search-or-scroll', label: 'Start from how your customers find you' },
   { id: 'kenya-reach', label: 'Where Kenyan customers can be reached in 2026' },
   { id: 'full-service', label: 'When a full-service agency is worth it' },
@@ -255,6 +256,114 @@ export default function Post() {
           full-service agencies have a strong digital team. The useful question is which of
           these rows the agency would put itself in if it could choose only one, because that is
           the work its best people do.
+        </p>
+
+        <h2 id="named-companies">Marketing companies in Nairobi, by type</h2>
+
+        <p>
+          Marketing companies in Nairobi include Transcend Media Group and WPP Scangroup for
+          full-service work, Belva Digital and Zilojo for digital marketing, Dellyna for paid ads,
+          Twiva for influencer campaigns, SEO Smart and OnMedia for search, ARK Africa for branding,
+          and Oxygène for PR. Use the list as a starting point, not a ranking.
+        </p>
+
+        <figure>
+          <table>
+            <thead>
+              <tr>
+                <th>Type</th>
+                <th>Company</th>
+                <th>What it says it does</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Full-service or integrated</td>
+                <td>
+                  <a href="https://www.transcendmedia.co.ke/about-us" target="_blank" rel="nofollow noopener noreferrer">Transcend Media Group</a>
+                </td>
+                <td>Integrated marketing and communication agency, affiliated with McCann Worldgroup</td>
+              </tr>
+              <tr>
+                <td>Full-service or integrated</td>
+                <td>
+                  <a href="https://wpp-scangroup.com/at-a-glance/" target="_blank" rel="nofollow noopener noreferrer">WPP Scangroup</a>
+                </td>
+                <td>A group of agencies: brand communication, media, PR, research and shopper marketing</td>
+              </tr>
+              <tr>
+                <td>Digital marketing</td>
+                <td>
+                  <a href="https://belvadigital.com/" target="_blank" rel="nofollow noopener noreferrer">Belva Digital</a>
+                </td>
+                <td>Marketing technology, content, performance marketing, websites and SEO</td>
+              </tr>
+              <tr>
+                <td>Digital marketing</td>
+                <td>
+                  <a href="https://zilojo.com/services/" target="_blank" rel="nofollow noopener noreferrer">Zilojo</a>
+                </td>
+                <td>Social media, digital media buying, video, websites and SEO</td>
+              </tr>
+              <tr>
+                <td>Performance and paid media</td>
+                <td>
+                  <a href="https://www.dellyna.com/services" target="_blank" rel="nofollow noopener noreferrer">Dellyna</a>
+                </td>
+                <td>Ads on Google, Facebook, Instagram and LinkedIn, plus social media and web design</td>
+              </tr>
+              <tr>
+                <td>Social media and content</td>
+                <td>
+                  <a href="https://twiva.co.ke/" target="_blank" rel="nofollow noopener noreferrer">Twiva</a>
+                </td>
+                <td>A platform that connects brands with creators and influencers</td>
+              </tr>
+              <tr>
+                <td>SEO and GEO specialist</td>
+                <td>
+                  <a href="https://www.seosmart.co.ke/" target="_blank" rel="nofollow noopener noreferrer">SEO Smart</a>
+                </td>
+                <td>SEO, content and visibility in AI answers</td>
+              </tr>
+              <tr>
+                <td>SEO and GEO specialist</td>
+                <td>
+                  <a href="https://onmedia.co.ke/" target="_blank" rel="nofollow noopener noreferrer">OnMedia</a>
+                </td>
+                <td>SEO, AI search, Google Ads and websites, mainly for online stores and travel companies</td>
+              </tr>
+              <tr>
+                <td>Branding and creative</td>
+                <td>
+                  <a href="https://www.arkafrica.com/services" target="_blank" rel="nofollow noopener noreferrer">ARK Africa</a>
+                </td>
+                <td>Strategy and design for business, brand and product</td>
+              </tr>
+              <tr>
+                <td>PR, experiential and events</td>
+                <td>
+                  <a href="https://oxygene.africa/" target="_blank" rel="nofollow noopener noreferrer">Oxygène</a>
+                </td>
+                <td>Integrated communications and reputation work</td>
+              </tr>
+            </tbody>
+          </table>
+        </figure>
+
+        <p>
+          We checked each company on 22 December 2026: its own website was live, and it had a
+          listing in at least one business directory (Clutch, TechBehemoths or DesignRush). The
+          descriptions come from the companies&rsquo; own sites, and the type is our reading of
+          them, so several could sit in more than one row. We have not worked with these firms or
+          tested their results. Nobody paid to be here, and a company missing from the table is
+          not a bad sign: Nairobi has far more agencies than this page has rows.
+        </p>
+
+        <p>
+          For the record, SEO Smart and OnMedia sell the same kind of work we do. Listing your
+          competitors is poor salesmanship and a fairly good test of a guide. Before you call any
+          of them, run the six checks in <a href="#shortlist">how to shortlist Nairobi agencies</a>.
         </p>
 
         <h2 id="search-or-scroll">Start from how your customers find you</h2>
