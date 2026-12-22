@@ -69,6 +69,48 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'hotel-marketing-in-accra',
+    title: 'Hotel Marketing in Accra: Getting Found on Google and AI',
+    cardTitle: 'Accra hotels: cedi rates, two airport names, December',
+    metaTitle: 'Hotel marketing in Accra: Google and AI',
+    description:
+      'Hotel marketing in Accra: cedi rates and the Bank of Ghana notice, airport pickup, Osu and East Legon searches, and the December page ChatGPT can read.',
+    lede:
+      'Three Accra hotel searches and one Osu map search were read on 22 December 2026. Eighteen of twenty Osu listings had a website, but no hotel website appeared in the three searches. This guide covers cedi pricing under the Bank of Ghana notice of August 2025, the airport with two names, neighbourhood and December pages, and access for ChatGPT.',
+    category: 'Local visibility',
+    published: '2026-12-22',
+    modified: '2026-12-22',
+    readingMinutes: 10,
+    primaryKeyword: 'hotel marketing in accra: getting found on google and ai',
+    image: {
+      src: '/images/blog-hotel-marketing-in-accra.webp',
+      alt: 'The Independence Arch in Accra under a deep blue sky, with a black star on top and the words Freedom and Justice carved above the columns.',
+    },
+    linkedin: `"How much is a room, and will someone meet me at the airport?"
+Every Accra hotel has answered this on WhatsApp so many times the front desk types it with one thumb.
+It is just not on the website. The website says "Welcome to our website".
+
+On 22 December we ran three searches a hotel guest might run for Accra.
+Not one hotel's own website came up.
+We even asked for East Legon prices in cedis. We got dollars, Philippine pesos and Vietnamese dong.
+
+The odd part: on the map, 18 of 20 places to stay in Osu had a website. The sites exist. They are like a driver waiting at arrivals with the sign facing his own chest. He is there. He is on time. Nobody can read him.
+
+What we would put on the site first:
+→ room rates in cedis, with a date. The Bank of Ghana's August 2025 notice bars unlicensed pricing in foreign currency and names hotel accommodation
+→ airport pickup, and both names of the airport, because guests will type either one
+→ the neighbourhood you are really in, including how loud Saturday is
+→ one December page that stays at the same address every year
+
+We are an AI visibility company, and our advice this week is "write down what your receptionist says". Our invoicing department would like a word.
+
+https://afrishieldai.com/blog/hotel-marketing-in-accra
+
+#Accra #Ghana #HotelMarketing #DecemberInGH #AIVisibility
+
+If you run a hotel, go and turn the sign around.`,
+  },
+  {
     slug: 'afficher-prix-chambres-hotel-douala-kribi',
     title:
       'Faut-il afficher le prix de ses chambres en ligne quand on a un hôtel à Douala ou Kribi ?',

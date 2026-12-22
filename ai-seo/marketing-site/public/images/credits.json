@@ -875,5 +875,17 @@
     "photographerUrl": "https://www.pexels.com/@august-de-richelieu",
     "alt": "Un homme assis dans un salon clair regarde son téléphone en souriant, une femme travaille sur un ordinateur derrière lui.",
     "avgColor": "#9C9B99"
+  },
+  {
+    "slot": "blog-hotel-marketing-in-accra",
+    "file": "images/blog-hotel-marketing-in-accra.webp",
+    "source": "Pexels",
+    "query": "accra ghana",
+    "pexelsId": 20131678,
+    "pexelsUrl": "https://www.pexels.com/photo/independence-arch-in-accra-ghana-20131678/",
+    "photographer": "Axel Dagrou",
+    "photographerUrl": "https://www.pexels.com/@axel-dagrou-956045343",
+    "alt": "The Independence Arch in Accra under a deep blue sky, with a black star on top.",
+    "avgColor": "#46688D"
   }
 ]

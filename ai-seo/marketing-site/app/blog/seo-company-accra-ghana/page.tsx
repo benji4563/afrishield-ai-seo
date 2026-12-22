@@ -339,7 +339,9 @@ export default function Post() {
 
         <p>
           Our <Link href="/ai-seo/accra">AI SEO service in Accra</Link> page sets out how this
-          works across Osu, East Legon, Cantonments, Airport Residential and Tema.
+          works across Osu, East Legon, Cantonments, Airport Residential and Tema. If you run a hotel or guest
+          house, start with our guide to{' '}
+          <a href="/blog/hotel-marketing-in-accra">hotel marketing in Accra</a> instead.
         </p>
 
         <h2 id="shortlist">How to shortlist in an afternoon</h2>
