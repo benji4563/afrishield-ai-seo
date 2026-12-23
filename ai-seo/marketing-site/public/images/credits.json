@@ -899,5 +899,16 @@
     "photographerUrl": "https://www.pexels.com/@edmond-dantes",
     "alt": "Three colleagues looking at a laptop together at a wooden table in a bright shared office, with another person working at a desk behind them.",
     "avgColor": "#ABA29B"
+  },
+  {
+    "slot": "blog-repondre-avis-negatif-google-hotel",
+    "file": "images/blog-repondre-avis-negatif-google-hotel.webp",
+    "source": "Pexels",
+    "query": "african man hotel lobby phone",
+    "pexelsId": 8730937,
+    "pexelsUrl": "https://www.pexels.com/photo/8730937/",
+    "photographer": "Mikhail Nilov",
+    "photographerUrl": "https://www.pexels.com/@mikhail-nilov",
+    "alt": "A man in a grey jacket leans on a counter and reads a message on his phone."
   }
 ]

@@ -336,7 +336,12 @@ export default function Post() {
           </li>
           <li>
             <strong>Les avis, demandés à tous les clients</strong>, et une réponse à chacun. Google
-            indique que répondre aux avis montre que vous accordez de l’importance aux commentaires.
+            indique que répondre aux avis montre que vous accordez de l’importance aux commentaires.{' '}
+            Voyez{' '}
+            <Link href="/blog/repondre-avis-negatif-google-hotel">
+              comment répondre à un avis négatif sur son hôtel
+            </Link>
+            .
           </li>
         </ul>
 

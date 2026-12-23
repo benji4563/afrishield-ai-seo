@@ -69,6 +69,47 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'repondre-avis-negatif-google-hotel',
+    title: 'Comment répondre à un avis négatif sur la fiche Google de son hôtel ?',
+    cardTitle: 'Avis négatif sur votre hôtel : que répondre ?',
+    metaTitle: 'Répondre à un avis négatif sur son hôtel',
+    description:
+      'Avis négatif sur la fiche Google de votre hôtel au Cameroun : quoi répondre, en quelle langue, sous quel délai, et que faire d’un faux avis. Avec modèles.',
+    lede:
+      'Le 16 décembre 2026, nous avons lu 260 avis Google sur 14 hôtels de Douala, Yaoundé, Kribi, Limbé et Buea : huit hôtels n’avaient répondu à aucun. Ce guide donne des modèles de réponse en français et en anglais, et traite les accusations, les faux avis, le délai et l’effet sur la note.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-23',
+    modified: '2026-12-23',
+    readingMinutes: 10,
+    primaryKeyword: 'répondre à un avis négatif hôtel google',
+    image: {
+      src: '/images/blog-repondre-avis-negatif-google-hotel.webp',
+      alt: 'Un homme en veste grise, appuyé sur un comptoir, lit un message sur son téléphone.',
+    },
+    linkedin: `23 h. Un gérant d’hôtel découvre une étoile sur sa fiche Google.
+Il écrit une réponse de quarante lignes, avec des majuscules.
+Il ne l’envoie pas. Bravo.
+Il n’envoie rien d’autre non plus. Dommage.
+
+Un avis sans réponse, c’est une réunion où un seul des deux a parlé. Tous ceux qui arrivent en retard croient la seule version qu’ils entendent.
+
+Le 16 décembre, nous avons lu 260 avis Google sur 14 hôtels du Cameroun :
+→ 8 hôtels n’avaient répondu à aucun des avis lus
+→ au moins 140 avis étaient en anglais, y compris 23 sur 60 à Douala
+→ une accusation comme « Établissement des bandits » attendait toujours une réponse
+
+Ce qui marche tient en cinq phrases : merci, le problème précis, des excuses si vous êtes en faute, ce qui a changé, un numéro. Dans la langue du client.
+
+Nous avons écrit dix minutes de lecture pour vous conseiller d’être bref. Nous en sommes conscients.
+
+https://afrishieldai.com/blog/repondre-avis-negatif-google-hotel
+
+#Hôtellerie #Cameroun #AvisGoogle #Douala #Limbé
+
+Les quarante lignes, gardez-les. Elles font du bien. Mais publiez les cinq phrases.`,
+  },
+  {
     slug: 'coworking-space-marketing-in-kampala',
     title: 'Coworking Space Marketing in Kampala: AI and Google Visibility',
     cardTitle: 'Kampala coworking: when directories get your price wrong',
