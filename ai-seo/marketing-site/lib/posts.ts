@@ -87,7 +87,7 @@ export const POSTS: PostMeta[] = [
       src: '/images/blog-repondre-avis-negatif-google-hotel.webp',
       alt: 'Un homme en veste grise, appuyé sur un comptoir, lit un message sur son téléphone.',
     },
-    linkedin: `23 h. Un gérant d’hôtel découvre une étoile sur sa fiche Google.
+    linkedin: `Imaginez. 23 h. Un gérant d’hôtel découvre une étoile sur sa fiche Google.
 Il écrit une réponse de quarante lignes, avec des majuscules.
 Il ne l’envoie pas. Bravo.
 Il n’envoie rien d’autre non plus. Dommage.
