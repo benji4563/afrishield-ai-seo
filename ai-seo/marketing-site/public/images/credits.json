@@ -887,5 +887,17 @@
     "photographerUrl": "https://www.pexels.com/@axel-dagrou-956045343",
     "alt": "The Independence Arch in Accra under a deep blue sky, with a black star on top.",
     "avgColor": "#46688D"
+  },
+  {
+    "slot": "blog-coworking-space-marketing-in-kampala",
+    "file": "images/blog-coworking-space-marketing-in-kampala.webp",
+    "source": "Pexels",
+    "query": "coworking space african professionals",
+    "pexelsId": 8547282,
+    "pexelsUrl": "https://www.pexels.com/photo/people-looking-at-the-screen-of-a-laptop-8547282/",
+    "photographer": "Edmond Dantès",
+    "photographerUrl": "https://www.pexels.com/@edmond-dantes",
+    "alt": "Three colleagues looking at a laptop together at a wooden table in a bright shared office, with another person working at a desk behind them.",
+    "avgColor": "#ABA29B"
   }
 ]

@@ -261,7 +261,9 @@ export default function Post() {
           The cost is not only the fee. A listing page puts your space in a grid next to eleven others,
           sorted by price, under somebody else&rsquo;s logo. It is a good place to be discovered and a poor
           place to be chosen. The listing sites have, to their credit, worked out that publishing prices wins
-          searches. They simply published yours before you did.
+          searches. They simply published yours before you did. They can also publish it wrongly: our guide to{' '}
+          <a href="/blog/coworking-space-marketing-in-kampala">coworking space marketing in Kampala</a> found two desks
+          listed at $250,000 a month.
         </p>
 
         <p>

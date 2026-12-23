@@ -69,6 +69,52 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'coworking-space-marketing-in-kampala',
+    title: 'Coworking Space Marketing in Kampala: AI and Google Visibility',
+    cardTitle: 'Kampala coworking: when directories get your price wrong',
+    metaTitle: 'Coworking Space Marketing in Kampala',
+    description:
+      'Coworking space marketing in Kampala: directories hold page one and some get prices wrong. What to publish in UGX so Google and ChatGPT name your space.',
+    lede:
+      'Three Kampala coworking searches and the first 20 Google Maps results were read on 23 December 2026. Two independent desks were listed at $250,000 a month, and one operator had three different addresses. This guide covers directory corrections, the Google Business Profile link, UGX rates, EFRIS receipts for company members and access for ChatGPT.',
+    category: 'Local visibility',
+    published: '2026-12-23',
+    modified: '2026-12-23',
+    readingMinutes: 11,
+    primaryKeyword: 'coworking space marketing in kampala: ai and google visibility',
+    image: {
+      src: '/images/blog-coworking-space-marketing-in-kampala.webp',
+      alt: 'Three colleagues looking at a laptop together at a wooden table in a bright shared office, with another person working at a desk behind them.',
+    },
+    linkedin: `"How much is a desk?"
+
+If you run a coworking space in Kampala, you have answered that on WhatsApp today. Probably twice. Probably with one hand on the generator switch.
+
+On 23 December we read what the directories answer when you are not in the room.
+
+One global listing site shows two Kampala desks from $250,000 a month.
+
+Not shillings. Dollars. For that money I would expect the chair to come with a pension.
+
+A directory is like the cousin who gives visitors directions to your house. Kind, confident, always available, and still sending people to the place you left four years ago. You do not disown him. You just make sure he has the right address.
+
+What else we saw that day:
+→ directories and brokers held six of Google's first ten results for coworking space kampala
+→ one space's search result showed a day rate that belonged to its neighbour
+→ one operator had three different addresses in three places
+→ two local spaces simply wrote UGX 25,000 a day on their own page, and turned up when we searched for prices
+
+So the fix is not glamorous. Write your rates in UGX on your own page. Point your Google profile at it. Then go and correct the cousin.
+
+We sell AI visibility for a living, and this week's advanced strategy is checking the currency symbol. It is not the slide we lead with in meetings.
+
+https://afrishieldai.com/blog/coworking-space-marketing-in-kampala
+
+#Kampala #Uganda #Coworking #GoogleMaps #AIVisibility
+
+If your desk really is $250,000, please send photos.`,
+  },
+  {
     slug: 'hotel-marketing-in-accra',
     title: 'Hotel Marketing in Accra: Getting Found on Google and AI',
     cardTitle: 'Accra hotels: cedi rates, two airport names, December',
