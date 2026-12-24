@@ -314,6 +314,15 @@ export default function Post() {
           <a href="/blog/how-to-reduce-ota-commission">how to reduce OTA commission</a>.
         </p>
 
+        <p>
+          Operators across the border sell a permit-led trip with different rules, which we cover in our
+          guide for{' '}
+          <a href="/blog/gorilla-trekking-tour-operators-in-kampala">
+            gorilla trekking tour operators in Kampala
+          </a>
+          .
+        </p>
+
         <h2 id="crawlers-schema">Let the crawlers in and label the trip</h2>
 
         <p>

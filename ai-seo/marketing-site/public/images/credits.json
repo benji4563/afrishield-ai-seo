@@ -910,5 +910,16 @@
     "photographer": "Mikhail Nilov",
     "photographerUrl": "https://www.pexels.com/@mikhail-nilov",
     "alt": "A man in a grey jacket leans on a counter and reads a message on his phone."
+  },
+  {
+    "slot": "blog-gorilla-trekking-tour-operators-in-kampala",
+    "file": "images/blog-gorilla-trekking-tour-operators-in-kampala.webp",
+    "source": "Pexels",
+    "query": "mountain gorilla uganda forest",
+    "pexelsId": 34644455,
+    "pexelsUrl": "https://www.pexels.com/photo/34644455/",
+    "photographer": "Rino Adamo",
+    "photographerUrl": "https://www.pexels.com/@rinoadamo",
+    "alt": "A mountain gorilla sits among dense green leaves, looking to one side with a hand raised near its mouth."
   }
 ]

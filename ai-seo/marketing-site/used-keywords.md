@@ -86,6 +86,7 @@ reconcile.
 | hotel marketing in accra: getting found on google and ai | NICHE — hospitality × Accra | `/blog/hotel-marketing-in-accra` | 2026-12-22 | Live |
 | coworking space marketing in kampala: ai and google visibility | NICHE — coworking × Kampala | `/blog/coworking-space-marketing-in-kampala` | 2026-12-23 | Live |
 | comment répondre à un avis négatif sur la fiche google de son hôtel | Q&A (core-hospitality) — hotels × Cameroun × FR (strategy-2027 qa-queue QH2, Ben approved 2026-12-18; not from content-queue) | `/blog/repondre-avis-negatif-google-hotel` | 2026-12-23 | Live |
+| gorilla trekking tour operators in kampala: getting recommended by ai | NICHE — hospitality (safari operators) × Kampala | `/blog/gorilla-trekking-tour-operators-in-kampala` | 2026-12-24 | Live |
 
 ## Deliberately not targeted
 

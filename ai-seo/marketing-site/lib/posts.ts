@@ -69,6 +69,47 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'gorilla-trekking-tour-operators-in-kampala',
+    title: 'Gorilla Trekking Tour Operators in Kampala: Getting Recommended by AI',
+    cardTitle: 'Kampala gorilla operators: licence, permit and price facts',
+    metaTitle: 'Gorilla Trekking Operators in Kampala and AI',
+    description:
+      'How gorilla trekking tour operators in Kampala get recommended by AI: the licence, permit terms and dated prices to publish before 1 January 2027.',
+    lede:
+      'Gorilla permits in Uganda have been payable in full at booking since 1 March 2026, and the habituation permit rises to US$1,800 for foreign non-residents on 1 January 2027. This guide covers what a Kampala operator should publish about its licence, permits, refunds and trips so that ChatGPT and other assistants can check it.',
+    category: 'AI visibility',
+    published: '2026-12-24',
+    modified: '2026-12-24',
+    readingMinutes: 11,
+    primaryKeyword: 'gorilla trekking tour operators in kampala: getting recommended by ai',
+    image: {
+      src: '/images/blog-gorilla-trekking-tour-operators-in-kampala.webp',
+      alt: 'A mountain gorilla sits among dense green leaves, looking to one side with a hand raised near its mouth.',
+    },
+    linkedin: `Search for the best gorilla trekking company in Uganda and you will find a lot of lists.
+
+Every list has a different number one. By pure coincidence, it is usually the company that wrote the list.
+
+Now picture the traveller. Four years of savings, two weeks in July, eleven Kampala operators in a spreadsheet. She gives up on the lists and asks ChatGPT who is licensed, who can get the permits, and what happens to her money if she cancels.
+
+An assistant answering that is like a new receptionist on day one. Willing, polite, and entirely dependent on whatever is in the folder. If the folder says "we are passionate about gorillas", that is what the client gets.
+
+And the folder is about to go out of date:
+→ since 1 March 2026 nobody can hold a gorilla permit for seven days without paying. The Uganda Wildlife Authority ended it, but its 2024 guidelines are still online and still describe it
+→ on 1 January 2027 the habituation permit for foreign non-residents goes from US$1,500 to US$1,800. On 24 December the authority's own homepage still linked to the old tariff
+→ the tourism board's register had 1,436 entries that day, and one operator's name is recorded as a nine-digit number
+
+So the work for this week is small. Put your licence number in plain text. Put a date beside every permit price. Say what happens if the date is full or the client cancels.
+
+We build AI visibility for a living, and our big recommendation this Christmas is to write the date next to the price. The invoice practically writes itself.
+
+https://afrishieldai.com/blog/gorilla-trekking-tour-operators-in-kampala
+
+#Uganda #Kampala #GorillaTrekking #SafariMarketing #AIVisibility
+
+We considered publishing our own top ten. You will never guess who came first.`,
+  },
+  {
     slug: 'repondre-avis-negatif-google-hotel',
     title: 'Comment répondre à un avis négatif sur la fiche Google de son hôtel ?',
     cardTitle: 'Avis négatif sur votre hôtel : que répondre ?',
