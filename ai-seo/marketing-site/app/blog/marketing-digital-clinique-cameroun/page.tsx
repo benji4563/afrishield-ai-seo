@@ -171,7 +171,11 @@ export default function Post() {
           cabinets de groupe et de centres médicaux à Douala et à Yaoundé. Il explique ce que la
           déontologie camerounaise permet, pourquoi la plupart des conseils importés ne
           s’appliquent pas, et dans quel ordre faire le travail qui amène réellement des patients.
-          Pour un cabinet d’optique, voyez aussi{' '}
+          Pour une clinique d’accouchement, voyez{' '}
+          <a href="/blog/visibilite-google-maternite-clinique-accouchement-yaounde">
+            notre guide de la visibilité Google d’une maternité à Yaoundé
+          </a>
+          . Pour un cabinet d’optique, voyez aussi{' '}
           <a href="/blog/visibilite-google-opticien-douala">
             notre guide de la visibilité Google d’un opticien à Douala
           </a>

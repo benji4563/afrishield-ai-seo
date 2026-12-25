@@ -921,5 +921,16 @@
     "photographer": "Rino Adamo",
     "photographerUrl": "https://www.pexels.com/@rinoadamo",
     "alt": "A mountain gorilla sits among dense green leaves, looking to one side with a hand raised near its mouth."
+  },
+  {
+    "slot": "blog-visibilite-google-maternite-clinique-accouchement-yaounde",
+    "file": "images/blog-visibilite-google-maternite-clinique-accouchement-yaounde.webp",
+    "source": "Pexels",
+    "query": "midwife newborn africa",
+    "pexelsId": 34185226,
+    "pexelsUrl": "https://www.pexels.com/photo/34185226/",
+    "photographer": "Speak Media Uganda",
+    "photographerUrl": "https://www.pexels.com/@speakmediauganda",
+    "alt": "Une infirmière souriante en blouse claire et coiffe blanche se penche sur le berceau d’un nouveau-né, devant une salle équipée de couveuses."
   }
 ]

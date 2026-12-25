@@ -69,6 +69,50 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'visibilite-google-maternite-clinique-accouchement-yaounde',
+    title: 'Visibilité Google pour une maternité et clinique d’accouchement à Yaoundé',
+    cardTitle: 'Maternité à Yaoundé : quartier, garde de nuit et forfait',
+    metaTitle: 'Maternité à Yaoundé : Google et ChatGPT',
+    description:
+      'Visibilité Google d’une maternité à Yaoundé : quartier, garde de nuit, forfait, Chèque Santé et page accouchement, pour être trouvée sur Maps et ChatGPT.',
+    lede:
+      'Le 25 décembre 2026, nous avons lu les 20 premiers résultats Google Maps pour « maternité Yaoundé » : treize n’affichaient qu’un code de localisation en guise d’adresse et quinze n’avaient pas de site. Ce guide couvre la fiche Google, la page accouchement, les règles sur les forfaits, le Chèque Santé, les groupes Facebook et ChatGPT.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-25',
+    modified: '2026-12-25',
+    readingMinutes: 11,
+    primaryKeyword: 'visibilité google pour maternité et clinique d’accouchement à yaoundé',
+    image: {
+      src: '/images/blog-visibilite-google-maternite-clinique-accouchement-yaounde.webp',
+      alt: 'Une infirmière souriante en blouse claire et coiffe blanche se penche sur le berceau d’un nouveau-né, devant une salle équipée de couveuses.',
+    },
+    linkedin: `« Bonsoir les mamans, une bonne clinique pour accoucher vers Mendong ? »
+
+Trente réponses en une heure. Onze cliniques, deux avis contraires sur la même, une prière, et quelqu’un qui vend des poussettes.
+
+Si vous dirigez une maternité à Yaoundé, ce message décide d’une partie de vos admissions. Et vous n’êtes pas dans la conversation.
+
+Un groupe de mamans fonctionne comme une grande tante au marché : elle connaît tout le monde, elle a un avis sur tout, et elle indique le chemin en disant « tu vois l’ancien bar ? ». Google, lui, n’a pas connu l’ancien bar.
+
+Le 25 décembre, nous avons lu les 20 premiers résultats Google Maps pour « maternité Yaoundé » :
+→ 13 n’avaient pour adresse qu’un code de localisation, sans quartier
+→ 15 n’avaient pas de site
+→ 3 étaient affichés fermés le dimanche. Les bébés n’ont pas été consultés
+
+Et à la question « quelle bonne clinique pour accoucher à Yaoundé », la première réponse de Google était une clinique de Douala. Elle a simplement une page qui parle de sa maternité.
+
+Le remède tient en peu de choses : le quartier, un repère, la garde réelle, un numéro qui répond la nuit, et une page accouchement que les familles peuvent coller dans le groupe.
+
+Nous sommes une agence de visibilité dans l’IA, et notre grand conseil de Noël est d’écrire le nom du quartier. Nous l’avons présenté comme une méthode, cela fait plus sérieux.
+
+https://afrishieldai.com/blog/visibilite-google-maternite-clinique-accouchement-yaounde
+
+#Yaoundé #Maternité #Cameroun #GoogleMaps #VisibilitéIA
+
+La vendeuse de poussettes, elle, avait mis son numéro et son quartier. Prenez exemple.`,
+  },
+  {
     slug: 'gorilla-trekking-tour-operators-in-kampala',
     title: 'Gorilla Trekking Tour Operators in Kampala: Getting Recommended by AI',
     cardTitle: 'Kampala gorilla operators: licence, permit and price facts',
