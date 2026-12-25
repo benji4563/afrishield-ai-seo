@@ -69,6 +69,48 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'chambre-pas-prete-arrivee-hotel',
+    title: 'Chambre réservée pas prête à l’arrivée : comment l’éviter, et quoi répondre à l’avis qui suit ?',
+    cardTitle: 'Chambre pas prête à l’arrivée : l’éviter, y répondre',
+    metaTitle: 'Chambre d’hôtel pas prête à l’arrivée',
+    description:
+      'Chambre réservée pas prête à l’arrivée dans votre hôtel à Douala ou Kribi : causes, heure d’arrivée, message WhatsApp la veille et réponse à l’avis.',
+    lede:
+      'Le 16 décembre 2026, nous avons lu 260 avis Google sur 14 hôtels du Cameroun : dans quatre hôtels, des clients racontent une chambre réservée occupée, sale ou introuvable à l’arrivée. Ce guide, écrit pour les hôtels de Douala et de Kribi, traite les doubles réservations, l’heure d’arrivée, le message de la veille, l’accueil et la réponse à l’avis.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-25',
+    modified: '2026-12-25',
+    readingMinutes: 10,
+    primaryKeyword: 'chambre réservée pas prête à l’arrivée hôtel',
+    image: {
+      src: '/images/blog-chambre-pas-prete-arrivee-hotel.webp',
+      alt: 'Une employée d’hôtel en uniforme bleu nuit borde un grand lit blanc dans une chambre moderne aux lampes cuivrées.',
+    },
+    linkedin: `« Cinq minutes, monsieur. »
+
+Toute personne qui a déjà attendu dans un hall d’hôtel avec une valise connaît la durée réelle de ces cinq minutes. On peut y faire grandir un enfant.
+
+Une chambre réservée mais pas prête, c’est comme être invité à dîner et trouver l’hôte encore au marché. Le repas sera peut-être excellent. Vous raconterez quand même le marché.
+
+Le 16 décembre, nous avons lu 260 avis Google sur 14 hôtels du Cameroun. Dans 4 hôtels, des clients racontent une chambre occupée, sale ou introuvable à l’arrivée. L’un d’eux a attendu 1 h 30.
+
+Ce qui change la suite :
+→ un seul calendrier, où les réservations WhatsApp sont aussi écrites
+→ une heure d’arrivée calculée sur votre équipe de ménage, pas sur celle du voisin
+→ un message la veille : « À quelle heure pensez-vous arriver ? »
+
+Ce message oblige quelqu’un à vérifier que la chambre existe. C’est tout son génie.
+
+Nous travaillons dans l’intelligence artificielle, et notre recommandation de la semaine peut tenir dans un cahier. Nous vivons avec.
+
+https://afrishieldai.com/blog/chambre-pas-prete-arrivee-hotel
+
+#Hôtellerie #Cameroun #Douala #Kribi #AvisGoogle
+
+Lecture : dix minutes. De vraies minutes, pas celles de la réception.`,
+  },
+  {
     slug: 'visibilite-google-maternite-clinique-accouchement-yaounde',
     title: 'Visibilité Google pour une maternité et clinique d’accouchement à Yaoundé',
     cardTitle: 'Maternité à Yaoundé : quartier, garde de nuit et forfait',

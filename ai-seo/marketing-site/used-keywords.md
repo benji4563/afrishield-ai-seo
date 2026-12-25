@@ -88,6 +88,7 @@ reconcile.
 | comment répondre à un avis négatif sur la fiche google de son hôtel | Q&A (core-hospitality) — hotels × Cameroun × FR (strategy-2027 qa-queue QH2, Ben approved 2026-12-18; not from content-queue) | `/blog/repondre-avis-negatif-google-hotel` | 2026-12-23 | Live |
 | gorilla trekking tour operators in kampala: getting recommended by ai | NICHE — hospitality (safari operators) × Kampala | `/blog/gorilla-trekking-tour-operators-in-kampala` | 2026-12-24 | Live |
 | visibilité google pour maternité et clinique d’accouchement à yaoundé | NICHE — clinics (maternity) × Yaoundé × FR | `/blog/visibilite-google-maternite-clinique-accouchement-yaounde` | 2026-12-25 | Live |
+| chambre réservée pas prête à l'arrivée : comment l'éviter et quoi répondre à l'avis | Q&A (core-hospitality) — hotels × Douala/Kribi × FR (strategy-2027 qa-queue QH3, approved by Ben; not from content-queue) | `/blog/chambre-pas-prete-arrivee-hotel` | 2026-12-25 | Live |
 
 ## Deliberately not targeted
 

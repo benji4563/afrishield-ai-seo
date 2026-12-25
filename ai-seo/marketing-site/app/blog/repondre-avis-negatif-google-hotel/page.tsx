@@ -458,6 +458,11 @@ export default function Post() {
 
         <p>
           Beaucoup de reproches naissent avant l’arrivée, d’un prix ou d’un service mal annoncé.
+          D’autres naissent à la réception : voyez comment éviter{' '}
+          <Link href="/blog/chambre-pas-prete-arrivee-hotel">
+            une chambre réservée pas prête à l’arrivée
+          </Link>
+          .
           Lisez aussi{' '}
           <Link href="/blog/afficher-prix-chambres-hotel-douala-kribi">
             faut-il afficher le prix de ses chambres en ligne

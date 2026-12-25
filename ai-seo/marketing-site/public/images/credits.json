@@ -932,5 +932,16 @@
     "photographer": "Speak Media Uganda",
     "photographerUrl": "https://www.pexels.com/@speakmediauganda",
     "alt": "Une infirmière souriante en blouse claire et coiffe blanche se penche sur le berceau d’un nouveau-né, devant une salle équipée de couveuses."
+  },
+  {
+    "slot": "blog-chambre-pas-prete-arrivee-hotel",
+    "file": "images/blog-chambre-pas-prete-arrivee-hotel.webp",
+    "source": "Pexels",
+    "query": "hotel housekeeping making bed black woman",
+    "pexelsId": 29006838,
+    "pexelsUrl": "https://www.pexels.com/photo/29006838/",
+    "photographer": "Ken Mwaura",
+    "photographerUrl": "https://www.pexels.com/@mwauraken",
+    "alt": "Une employée d’hôtel en uniforme bleu nuit borde un grand lit blanc dans une chambre moderne aux lampes cuivrées."
   }
 ]
