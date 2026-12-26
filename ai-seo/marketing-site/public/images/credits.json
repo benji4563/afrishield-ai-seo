@@ -943,5 +943,16 @@
     "photographer": "Ken Mwaura",
     "photographerUrl": "https://www.pexels.com/@mwauraken",
     "alt": "Une employée d’hôtel en uniforme bleu nuit borde un grand lit blanc dans une chambre moderne aux lampes cuivrées."
+  },
+  {
+    "slot": "blog-kilimanjaro-tour-operators-in-arusha",
+    "file": "images/blog-kilimanjaro-tour-operators-in-arusha.webp",
+    "source": "Pexels",
+    "query": "Kilimanjaro trekking porters",
+    "pexelsId": 15994023,
+    "pexelsUrl": "https://www.pexels.com/photo/people-in-a-travel-on-the-mount-kilimanjaro-15994023/",
+    "photographer": "Balazs Simon",
+    "photographerUrl": "https://www.pexels.com/@balazsimon",
+    "alt": "Six trekkers with backpacks and poles walk in single file along a rocky moorland path towards the bare slopes of Mount Kilimanjaro."
   }
 ]

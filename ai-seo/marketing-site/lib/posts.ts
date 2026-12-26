@@ -69,6 +69,50 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'kilimanjaro-tour-operators-in-arusha',
+    title: 'Kilimanjaro Tour Operators in Arusha: Getting Recommended by AI',
+    cardTitle: 'Arusha climbing operators: the summit rate needs a method',
+    metaTitle: 'Kilimanjaro Operators in Arusha and AI',
+    description:
+      'How Kilimanjaro tour operators in Arusha get recommended by AI: a current licence, an honest summit rate, porter limits and park fees in shillings.',
+    lede:
+      'Tanzanian tourism licences run to 31 December, and the Kilimanjaro park tariff is now listed in shillings for July 2026 to June 2027. This guide covers what an Arusha climbing operator should publish about its licence, summit rate, porters, evacuation and price so that ChatGPT and other assistants can check it.',
+    category: 'AI visibility',
+    published: '2026-12-26',
+    modified: '2026-12-26',
+    readingMinutes: 12,
+    primaryKeyword: 'kilimanjaro tour operators in arusha: getting recommended by ai',
+    image: {
+      src: '/images/blog-kilimanjaro-tour-operators-in-arusha.webp',
+      alt: 'Six trekkers with backpacks and poles walk in single file along a rocky moorland path towards the bare slopes of Mount Kilimanjaro.',
+    },
+    linkedin: `98.5% summit success rate.
+
+Somewhere on a Kilimanjaro website, that decimal point is working harder than the porters.
+
+If you run climbs from Arusha, you know the game. The company next door says 95. The one after that says 99. By 2028 somebody will offer 103, with a free duffel bag.
+
+Now picture the climber. She turns fifty in August, she has fourteen quotes, and she asks ChatGPT which operator is licensed, how many of its people reach the top, and what happens if she gets sick.
+
+An AI assistant is like a careful bank clerk. It does not mind what you say about yourself. It wants to see the second document.
+
+So we read the documents this week:
+→ the licence form is valid until 31 December. The licence on your website is about to be last year's
+→ the park now lists its fees in shillings. The rescue fee is TZS 51,100. One operator page says US$20, another says US$60
+→ official limits for a porter's load are 20 kg, 25 kg, or 18 to 25 kg, depending on which paper you open
+→ one published study of the Marangu route counted 181 trekkers. 61% reached the summit
+
+An honest number with a method beats a beautiful one without. Say how many started, how many reached Uhuru Peak, on which route, in which months. Then say you count the people you brought down early. That line does more selling than the summit photo.
+
+We run an AI visibility company, and our advice for the last week of the year is to check an expiry date. Our own summit rate for getting out of bed on 26 December is available on request, without a method.
+
+https://afrishieldai.com/blog/kilimanjaro-tour-operators-in-arusha
+
+#Kilimanjaro #Arusha #Tanzania #TourOperators #AIVisibility
+
+Decimal points sold separately.`,
+  },
+  {
     slug: 'chambre-pas-prete-arrivee-hotel',
     title: 'Chambre réservée pas prête à l’arrivée : comment l’éviter, et quoi répondre à l’avis qui suit ?',
     cardTitle: 'Chambre pas prête à l’arrivée : l’éviter, y répondre',

@@ -89,6 +89,7 @@ reconcile.
 | gorilla trekking tour operators in kampala: getting recommended by ai | NICHE — hospitality (safari operators) × Kampala | `/blog/gorilla-trekking-tour-operators-in-kampala` | 2026-12-24 | Live |
 | visibilité google pour maternité et clinique d’accouchement à yaoundé | NICHE — clinics (maternity) × Yaoundé × FR | `/blog/visibilite-google-maternite-clinique-accouchement-yaounde` | 2026-12-25 | Live |
 | chambre réservée pas prête à l'arrivée : comment l'éviter et quoi répondre à l'avis | Q&A (core-hospitality) — hotels × Douala/Kribi × FR (strategy-2027 qa-queue QH3, approved by Ben; not from content-queue) | `/blog/chambre-pas-prete-arrivee-hotel` | 2026-12-25 | Live |
+| kilimanjaro tour operators in arusha: getting recommended by ai | NICHE — hospitality (trekking operators) × Arusha | `/blog/kilimanjaro-tour-operators-in-arusha` | 2026-12-26 | Live |
 
 ## Deliberately not targeted
 

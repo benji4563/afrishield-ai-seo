@@ -240,6 +240,15 @@ export default function Post() {
         </p>
 
         <p>
+          Many Arusha companies sell climbs as well. What a climber checks before trusting one is a
+          separate subject, covered in our guide for{' '}
+          <a href="/blog/kilimanjaro-tour-operators-in-arusha">
+            Kilimanjaro tour operators in Arusha
+          </a>
+          .
+        </p>
+
+        <p>
           Our Moshi audit shows the cost of skipping this. An operator with thousands of reviews and
           real authority still did not reach page one for climb searches, because its route
           information was not laid out as pages a search engine could match to a question. Its
