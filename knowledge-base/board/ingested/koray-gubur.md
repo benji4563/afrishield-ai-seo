@@ -20,6 +20,7 @@ transcript) / `shallow` (title+description fallback).
 | 2026-12-05 | zmBPOI9k7r8 | Why the Same Content Ranks Differently: Visual Semantics | ingested | deep |
 | 2026-12-05 | dEUHYzBRI0w | How Google and LLMs Decide Which Page Deserves the Query | ingested | deep |
 | 2026-12-12 | D7P6-b1XtxE | How to Get Cited by AI: External Topical Maps Explained | ingested | deep |
+| 2026-12-26 | OrznVZZdKLo | The Man Who Lost 3,000 Sites & Created "Topical Authority" | ingested | deep |
 
 Note: `Mq0umjlnnUM` is already listed as a source in `wiki/koray-gubur.md` from
 an earlier (pre-ledger) seeding pass — logged here now so it isn't re-flagged
@@ -44,3 +45,5 @@ Note (2026-11-28): both read in full from yt-dlp `en-orig` captions, no Firecraw
 Note (2026-12-05): `zmBPOI9k7r8` and `dEUHYzBRI0w` read in full from yt-dlp `en-orig` captions (the two newest on-niche videos left over from 2026-11-28). `YoF3RpV_jCg` is an interview about marketing an SEO course, judged off-niche from the title. `D7P6-b1XtxE` (external topical maps, 17 Oct) is still not reached under the 2-per-advisor cap and stays unlogged.
 
 Note (2026-12-12): `D7P6-b1XtxE` read in full from yt-dlp `en-orig` captions (the on-niche video left unlogged since 2026-11-28). It is an interview; most of the tactics discussed are recorded as `not adopted: manipulative` in the wiki. No other new upload.
+
+Note (2026-12-26): `OrznVZZdKLo` read in full from yt-dlp `en-orig` captions. A 93-minute career interview; most of it repeats earlier entries, and several tactics are recorded in the wiki as `not adopted: manipulative`.

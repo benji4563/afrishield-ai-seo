@@ -41,6 +41,12 @@ transcript) / `shallow` (title+description fallback).
 | 2026-12-12 | KP9-pQqZ0Bo | 10 NEW Hermes Agent Skills are INSANE! | skipped-off-niche | shallow |
 | 2026-12-12 | KEfnUkcqdbE | THIS Google Flow Update Is INSANE! | skipped-off-niche | shallow |
 | 2026-12-12 | o1WNB2sHs-Y | GPT-6.3 Astra AI SEO! | skipped-off-niche | shallow |
+| 2026-12-26 | cFNs0kw7pbg | These NEW Claude Code Updates Are Absolutely INSANE! | skipped-off-niche | shallow |
+| 2026-12-26 | dm2jsdClpB0 | OpenAI's NEW GPT-Ada Model Is ABSURD! | skipped-off-niche | shallow |
+| 2026-12-26 | a5Sm6XRLaA4 | Ollama JARVIS That Runs FREE Forever! | skipped-off-niche | shallow |
+| 2026-12-26 | v4sm18YTTNk | Claude OS + Blotato Just Made Social Media Automation WAY Easier! | skipped-off-niche | shallow |
+| 2026-12-26 | -1ZJptsGjN4 | Hermes SEO Agents Are WILD! (10 Free AI Agents) | skipped-off-niche | shallow |
+| 2026-12-26 | qRlhEQjQkKM | NEW Grok Bot Mission Control Is WILD! | skipped-off-niche | shallow |
 
 Note: depth is `shallow` for all entries — the environment's network policy
 blocks direct access to youtube.com (yt-dlp/direct curl get a 403 at the
@@ -58,3 +64,5 @@ Note (2026-11-28): all ten newest uploads are AI-tool launch or agent-demo video
 Note (2026-12-05): all six newest uploads are AI-tool or agent videos. Filtered on title, nothing read.
 
 Note (2026-12-12): all six new uploads are AI-tool or agent videos, including the one with "AI SEO" in the title (a model demo). Filtered on title, nothing read.
+
+Note (2026-12-26): all six new uploads are AI-tool or agent videos, including the one with "SEO" in the title (an agent demo). Filtered on title, nothing read. The channel posts daily and only the six newest are listed, so uploads between 13 and about 20 December were not seen.

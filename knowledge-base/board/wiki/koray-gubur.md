@@ -12,6 +12,7 @@ topical authority and semantic coverage a search *or* answer engine can trust?
 - Why the Same Content Ranks Differently: Visual Semantics — https://www.youtube.com/watch?v=zmBPOI9k7r8
 - How Google and LLMs Decide Which Page Deserves the Query — https://www.youtube.com/watch?v=dEUHYzBRI0w
 - How to Get Cited by AI: External Topical Maps Explained — https://www.youtube.com/watch?v=D7P6-b1XtxE
+- The Man Who Lost 3,000 Sites & Created "Topical Authority" (interview) — https://www.youtube.com/watch?v=OrznVZZdKLo
 
 ## Core ideas
 - **Topical authority.** You earn rankings by covering a topic *comprehensively and
@@ -173,3 +174,19 @@ context · "Koraynese" (his precise, coined terminology).
     change; paying sites to place superlative claims. The interview also names fabricated
     awards and statistics as common practice in some niches. Recorded here as a warning,
     not a method.
+- **2026-12-26** — A career interview, mostly repeating earlier entries. Three points are
+  worth keeping. First, a local business should be described with the words people in that
+  town search: an Indian restaurant in a town where nobody searches "Indian" has to connect
+  itself to the general restaurant and location queries that do have demand. Second,
+  "responsiveness": a local page should let the visitor act on the query (book, reserve,
+  order), not only read. Third, a site competes first with sites of its own type for a
+  limited number of places, and small daily ranking moves are not a reason to change
+  course (his reading, not verified here). For AfriShield: check that a vertical's own
+  label is a term its city really searches before a queue row is built on it, and compare
+  against the other agencies on a results page, not the directories. —
+  https://www.youtube.com/watch?v=OrznVZZdKLo
+  - *not adopted: manipulative* — his early click and traffic manipulation and private
+    link networks, told as history; hiding affiliate exits behind scripts so Google does
+    not see where visitors go; adding a token shop or product so an affiliate site is
+    classed as a merchant; buying city-plus-trade exact-match domains in bulk to steer AI
+    answers; building links to a site while blocking Googlebot until launch.

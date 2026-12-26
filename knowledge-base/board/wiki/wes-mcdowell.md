@@ -10,6 +10,7 @@ a small-business visitor into a client?
 - How to Increase Website Conversions (playlist) — https://www.youtube.com/playlist?list=PL2MA6QzfYgVowKifwvLSjPwETVnCaAsmn
 - How to Outrank 99% of Local Businesses on Google (SEO Tier List) — https://www.youtube.com/@WesMcDowellInc/videos
 - The Era of the Website Is Over. Here's What's Replacing It. — https://www.youtube.com/watch?v=vIy3i1RScwA
+- Content Marketing Is About to Change Forever (Big 2027 Updates) — https://www.youtube.com/watch?v=MaaNdYcWNYw
 
 ## Core ideas
 - **Homepage blueprint.** A service-business homepage must instantly answer *what you
@@ -100,3 +101,13 @@ message-first design · social proof · local SEO tier list.
   are his own, not checked here. For AfriShield this is a checklist for the free-check
   and contact pages. **Tension with the settled strategy** (third time): video over the
   blog; flagged, not acted on. — https://www.youtube.com/watch?v=vIy3i1RScwA
+- **2026-12-26** — His 2027 content rules rest on one idea: attention is cheap now that
+  anyone can publish without limit, belief is not, and belief needs a visible person and
+  visible proof together. Two parts carry over to articles. Title a piece with the sentence
+  a real prospect used, taken from calls, the inbox or messages, and write it for that one
+  person. And show real work being done on a real problem instead of describing the service.
+  For AfriShield: the French question posts already borrow the reader's question, but real
+  prospect wording from WhatsApp is still unused, and a worked visibility check on a
+  consenting business would be proof no competitor can copy. His survey and viewing figures
+  are not checked here. **Tension with the settled strategy** (fourth time): YouTube as the
+  hub instead of the blog; flagged, not acted on. — https://www.youtube.com/watch?v=MaaNdYcWNYw

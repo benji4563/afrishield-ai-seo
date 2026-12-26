@@ -23,6 +23,8 @@ transcript) / `shallow` (title+description fallback).
 | 2026-11-28 | yjOj5ZFybZI | Claude Code Removed The Last Reason To Use WordPress (And Elementor) | skipped-off-niche | shallow |
 | 2026-12-05 | IxUKbs-VF2g | Upwork Just Got 10x Easier Thanks To Claude Code (Free Agent) | skipped-off-niche | shallow |
 | 2026-12-12 | puItPghfkuQ | Claude Code Video Editing: Automate Everything (100% Free) | skipped-off-niche | shallow |
+| 2026-12-26 | iGZPr1lb_GQ | Claude Code AI SEO: Get Leads From ChatGPT, Gemini & Google | ingested | deep |
+| 2026-12-26 | flj2-nNsN4w | The Only 8 Claude Code Business Systems You'll Ever Need | skipped-nothing-new | deep |
 
 Note: `8VyHKDSyCCo` and `LabRBZp2ODk` were first logged 2026-07-29 at `shallow`
 depth (both `ingested`); the 2026-08-05 run re-read them at `deep` depth with a
@@ -41,3 +43,5 @@ Note (2026-11-28): `PvGnb8tKtgw` read in full (captions). Competitor top pages, 
 Note (2026-12-05): the one new upload is about winning Upwork jobs with Claude Code, not SEO/GEO or this service's client base. Nothing read.
 
 Note (2026-12-12): the one new upload is about video editing with Claude Code, not SEO/GEO. Nothing read.
+
+Note (2026-12-26): both read in full from yt-dlp `en-orig` captions. `flj2-nNsN4w` is a tour of his earlier videos; its SEO part is already covered.

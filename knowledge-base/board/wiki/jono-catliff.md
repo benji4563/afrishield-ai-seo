@@ -9,6 +9,7 @@ automated with our stack, and does it move real local results?
 - The Only 3 Things I'd Automate When Starting A Business — https://www.youtube.com/watch?v=SzZteeo5W3k
 - From Beginner to Pro: Your 5-Step Local SEO Crash Course — https://www.youtube.com/watch?v=9Xl9JlB2X1Y
 - "Ultimate SEO Keyword Research Tutorial 2026" + the **Automatable** community (Make.com / n8n) — Automatable.co
+- Claude Code AI SEO: Get Leads From ChatGPT, Gemini & Google — https://www.youtube.com/watch?v=iGZPr1lb_GQ
 
 ## Core ideas
 - **Automate the SEO stack.** He runs local/service SEO through **Claude Code +
@@ -77,3 +78,20 @@ clicks/month as the scoreboard.
     is review gating, which Google's review policy forbids. The same pipeline appears
     in the 2026-08-05 entry above and is not adopted there either: the company rule
     is that the Google review link is offered to every customer whatever they score.
+- **2026-12-26** — An AI-search masterclass. He sorts what people ask an assistant into four
+  stages: a problem, finding a provider, comparing providers, and checking whether one can
+  be trusted. The last is new here: before buying, people ask if a firm is legitimate, has
+  complaints, or offers a given service, and the assistant answers from old profiles,
+  reviews and forum threads the firm may have forgotten. He also reports that rewording a
+  "best" prompt barely changes the names returned, while asking for cheap, highly rated or
+  urgent providers changes them a lot, and that logged-in, logged-out and API answers
+  differ (his tests, not checked here). Repeating each prompt agrees with Mike King
+  (2026-11-28), and matching details across listings agrees with Koray (2026-12-12). For
+  AfriShield: run the trust questions on its own name, and test a price and an urgency
+  wording as well as "best" in a client's visibility check. —
+  https://www.youtube.com/watch?v=iGZPr1lb_GQ
+  - *not adopted: manipulative* — publishing your own "best of" list with yourself on it,
+    and paying for places on lists presented as neutral. He says himself that assistants
+    discount the first kind.
+  - *not adopted: doorway risk* — one service page for every service and city pair. The
+    company rule stands: a city page ships only after the doorway check.

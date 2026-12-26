@@ -40,3 +40,5 @@ the 2026-07-29 run.
 Note (2026-10-12): the two newest unread uploads were read in full (Firecrawl transcripts). Both are short pre-conference interviews from April 2026. The three older April uploads are marked `skipped-backlog` unread: older than 60 days and outside this run's cap.
 
 Note (2026-11-28): the two GEO videos read in full from yt-dlp `en-orig` captions. `aNhNZmz5Twg` is about staffing an enterprise marketing department with agents, judged from the title. `9WA6u0rdEqE` is an April Inside SEO Week clip, older than 60 days.
+
+Note (2026-12-26): no new uploads.

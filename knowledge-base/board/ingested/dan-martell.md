@@ -28,6 +28,8 @@ transcript) / `shallow` (title+description fallback).
 | 2026-12-05 | 71sy24VxYDA | Give me 28 minutes, and I'll save you 30 years of business mistakes | skipped-off-niche | shallow |
 | 2026-12-05 | YD8uRumP8cM | How to Build a 1-Person Business with AI Agents | ingested | deep |
 | 2026-12-12 | goojKkAct_U | I'm Launching Something HUGE | skipped-off-niche | shallow |
+| 2026-12-26 | N66luPetsOA | I Built a 1-Person Content Engine with AI | skipped-nothing-new | deep |
+| 2026-12-26 | pkek7RCaRfE | How to make 2027 the best year of your life | skipped-off-niche | shallow |
 
 Note (2026-07-29, shallow pass): the environment's network policy blocked
 direct access to youtube.com, so no auto-transcript could be fetched;
@@ -48,3 +50,5 @@ Note (2026-11-28): `nsFKkeQg-V0` read in full from captions because it bears on 
 Note (2026-12-05): `YD8uRumP8cM` read in full from captions because it bears on running this service with agents. `71sy24VxYDA` is a general business-lessons video like `TSr_qLZ-8YY`, off-niche from the title.
 
 Note (2026-12-12): the one new upload is a one-minute launch teaser. Nothing read.
+
+Note (2026-12-26): `N66luPetsOA` read in full from a Firecrawl transcript (yt-dlp was refused with a sign-in check). It is about clipping short videos; its transferable points (approve in stages, feed corrections back into the instructions) are already in the 2026-08-05 and 2026-12-05 entries. The other upload is motivation, judged from the title.
