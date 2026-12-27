@@ -954,5 +954,16 @@
     "photographer": "Balazs Simon",
     "photographerUrl": "https://www.pexels.com/@balazsimon",
     "alt": "Six trekkers with backpacks and poles walk in single file along a rocky moorland path towards the bare slopes of Mount Kilimanjaro."
+  },
+  {
+    "slot": "blog-ai-visibility-for-eye-clinics-in-accra",
+    "file": "images/blog-ai-visibility-for-eye-clinics-in-accra.webp",
+    "source": "Pexels",
+    "query": "african woman glasses phone Ghana",
+    "pexelsId": 32103487,
+    "pexelsUrl": "https://www.pexels.com/photo/happy-african-couple-enjoying-time-together-outdoors-32103487/",
+    "photographer": "David  Crypto",
+    "photographerUrl": "https://www.pexels.com/@david-crypto-2995151",
+    "alt": "A man in glasses smiles at his phone on a café bench in Accra while the woman beside him looks on."
   }
 ]

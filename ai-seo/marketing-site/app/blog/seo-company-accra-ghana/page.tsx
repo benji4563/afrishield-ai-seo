@@ -342,6 +342,8 @@ export default function Post() {
           works across Osu, East Legon, Cantonments, Airport Residential and Tema. If you run a hotel or guest
           house, start with our guide to{' '}
           <a href="/blog/hotel-marketing-in-accra">hotel marketing in Accra</a> instead.
+          For an eye clinic or optical shop, read{' '}
+          <a href="/blog/ai-visibility-for-eye-clinics-in-accra">AI visibility for eye clinics in Accra</a>.
         </p>
 
         <h2 id="shortlist">How to shortlist in an afternoon</h2>

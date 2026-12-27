@@ -69,6 +69,49 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'ai-visibility-for-eye-clinics-in-accra',
+    title: 'AI Visibility for Eye Clinics in Accra: Out of the Caption, Onto the Page',
+    cardTitle: 'Eye clinics in Accra: the answer is stuck in a caption',
+    metaTitle: 'AI visibility for eye clinics in Accra',
+    description:
+      'AI visibility for eye clinics in Accra: why ChatGPT search cannot read Instagram captions, and the branch, price, DVLA and licence facts to publish.',
+    lede:
+      'Instagram’s robots.txt file blocks the crawler behind ChatGPT search, and Ghana’s public list of licensed health facilities dates from October 2025. This guide covers what an Accra eye clinic should publish on its own website: branch days, driver’s licence eye tests, cedi prices, NHIS and private insurance, current licences and a findable address.',
+    category: 'Local visibility',
+    published: '2026-12-27',
+    modified: '2026-12-27',
+    readingMinutes: 11,
+    primaryKeyword: 'ai visibility for eye clinics in accra',
+    image: {
+      src: '/images/blog-ai-visibility-for-eye-clinics-in-accra.webp',
+      alt: 'A man in glasses smiles at his phone on a café bench in Accra while the woman beside him looks on.',
+    },
+    linkedin: `"Open on Saturdays."
+
+Three words that would save a patient a trip across Accra.
+
+Imagine them in an Instagram caption, under a very handsome pair of frames, between a pin emoji and eleven hashtags. Now imagine a teacher in Labone who asks ChatGPT for an eye clinic open today. The clinic is four streets away. ChatGPT sends her across town.
+
+Here is why. A website has a small file that tells robots what they may read. We opened Instagram's on 27 December. It blocks every crawler it does not list, and the one behind ChatGPT search is not listed.
+
+It is like writing your opening hours on the inside of your front door. Beautiful handwriting. Only the people already inside can read it.
+
+What else we read this week:
+→ Accra clinics are not offline. 29 of 50 search results were clinic, optician or hospital websites
+→ the public list of licensed facilities dates from October 2025. Of 48 eye-care lines in Greater Accra, 22 show an expiry date on or before 31 December 2026. Many clinics may have renewed. The list cannot tell anyone
+→ optometrists have until 31 December to renew with their council
+
+So keep the Instagram. Then spend one afternoon copying the facts out of your captions: which branch, which days, which insurers, how much in cedis. Put them on your own website, in plain words.
+
+We run an AI visibility company and spent the Sunday after Christmas reading robots.txt files. We do not recommend it as a holiday.
+
+https://afrishieldai.com/blog/ai-visibility-for-eye-clinics-in-accra
+
+#Accra #Ghana #EyeCare #AIVisibility #LocalSEO
+
+If you are open on Saturday, please tell someone who is not already following you.`,
+  },
+  {
     slug: 'kilimanjaro-tour-operators-in-arusha',
     title: 'Kilimanjaro Tour Operators in Arusha: Getting Recommended by AI',
     cardTitle: 'Arusha climbing operators: the summit rate needs a method',
