@@ -965,5 +965,16 @@
     "photographer": "David  Crypto",
     "photographerUrl": "https://www.pexels.com/@david-crypto-2995151",
     "alt": "A man in glasses smiles at his phone on a café bench in Accra while the woman beside him looks on."
+  },
+  {
+    "slot": "blog-booking-com-wrong-location-hotel",
+    "file": "images/blog-booking-com-wrong-location-hotel.webp",
+    "source": "Pexels",
+    "query": "african traveler phone map street",
+    "pexelsId": 5448155,
+    "pexelsUrl": "https://www.pexels.com/photo/a-person-holding-a-cellphone-5448155/",
+    "photographer": "Theo  Decker",
+    "photographerUrl": "https://www.pexels.com/@theo-decker",
+    "alt": "A man in a checked jacket holds a phone showing a street map with a red location pin."
   }
 ]

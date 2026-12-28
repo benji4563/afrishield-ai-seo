@@ -69,6 +69,46 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'booking-com-wrong-location-hotel',
+    title: 'Booking.com shows the wrong location (or the wrong breakfast) for my hotel: what do I fix first?',
+    cardTitle: 'Booking.com has your hotel in the wrong place: fix this first',
+    metaTitle: 'Booking.com shows the wrong hotel location',
+    description:
+      'Booking.com wrong location or wrong breakfast for your hotel in Buea or Limbé? What to fix first, how to move each map pin, and what must match on Google.',
+    lede:
+      'On 16 December 2026 we read 260 Google reviews of 14 hotels in Cameroon. One guest in Buea warned that the hotel’s location on Booking.com was wrong. Another, in Douala, was charged for a breakfast expected in the price. This guide gives the order of repair for hotels in Buea and Limbé: map pin, breakfast, Google, then the remaining details.',
+    category: 'Local visibility',
+    published: '2026-12-28',
+    modified: '2026-12-28',
+    readingMinutes: 9,
+    primaryKeyword: 'booking.com wrong location hotel',
+    image: {
+      src: '/images/blog-booking-com-wrong-location-hotel.webp',
+      alt: 'A man in a checked jacket holds a phone showing a street map with a red location pin.',
+    },
+    linkedin: `"I am at your hotel. There is no hotel."
+
+Every hotel manager dreads that call. The guest is in a taxi, it is raining, and the map on the booking has delivered them to a closed shop and a goat.
+
+A wrong map pin is like a wedding invitation with the wrong church on it. The food is ready, the music is good, and your uncle is sitting politely at somebody else's ceremony.
+
+On 16 December we read 260 Google reviews of 14 hotels in Cameroon. One guest in Buea liked the hotel, then warned everyone that its location on Booking.com was wrong. Another, in Douala, expected breakfast in the price and was charged for it.
+
+The order of repair:
+→ tonight: send arriving guests your correct Google Maps pin
+→ then the Booking.com pin, requested from the Extranet inbox and reviewed within 48 hours according to Booking.com
+→ then breakfast, in every rate plan
+→ then name, phone and check-in time, side by side on every platform
+
+We make a living from online visibility, and our main advice today is to check where your own front door is. We accept how that sounds.
+
+https://afrishieldai.com/blog/booking-com-wrong-location-hotel
+
+#Hotels #Buea #Limbe #Cameroon #Hospitality
+
+If the pin is already right, leave it alone. The same goes for the goat.`,
+  },
+  {
     slug: 'ai-visibility-for-eye-clinics-in-accra',
     title: 'AI Visibility for Eye Clinics in Accra: Out of the Caption, Onto the Page',
     cardTitle: 'Eye clinics in Accra: the answer is stuck in a caption',

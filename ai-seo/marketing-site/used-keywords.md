@@ -91,6 +91,7 @@ reconcile.
 | chambre réservée pas prête à l'arrivée : comment l'éviter et quoi répondre à l'avis | Q&A (core-hospitality) — hotels × Douala/Kribi × FR (strategy-2027 qa-queue QH3, approved by Ben; not from content-queue) | `/blog/chambre-pas-prete-arrivee-hotel` | 2026-12-25 | Live |
 | kilimanjaro tour operators in arusha: getting recommended by ai | NICHE — hospitality (trekking operators) × Arusha | `/blog/kilimanjaro-tour-operators-in-arusha` | 2026-12-26 | Live |
 | ai visibility for eye clinics in accra | NICHE — clinics × Accra | `/blog/ai-visibility-for-eye-clinics-in-accra` | 2026-12-27 | Live |
+| booking.com shows the wrong location or the wrong breakfast for my hotel: what do i fix first | Q&A (core-hospitality) — hotels × Buea/Limbé × EN (strategy-2027 qa-queue QH4, approved by Ben; not from content-queue) | `/blog/booking-com-wrong-location-hotel` | 2026-12-28 | Live |
 
 ## Deliberately not targeted
 

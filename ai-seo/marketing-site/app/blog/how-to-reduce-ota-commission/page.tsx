@@ -181,7 +181,11 @@ export default function Post() {
           <li>
             <strong>Real rates, visible.</strong> &ldquo;Enquire for rates&rdquo; is a polite
             way of saying &ldquo;book on the OTA instead,&rdquo; because the OTA shows a
-            number and you showed a chore.
+            number and you showed a chore. Check the platform page as well: here is what to do when{' '}
+            <a href="/blog/booking-com-wrong-location-hotel">
+              Booking.com shows the wrong location or breakfast
+            </a>
+            .
           </li>
           <li>
             <strong>A page that loads on a mid-range Android on patchy data.</strong> Test it
