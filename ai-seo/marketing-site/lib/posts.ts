@@ -75,6 +75,47 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'hotel-avis-google-sans-site-web',
+    title: 'Mon hôtel a beaucoup d’avis Google mais pas de site : qu’est-ce que je perds ?',
+    cardTitle: 'Hôtel bien noté, mais sans site : ce que vous perdez',
+    metaTitle: 'Hôtel sans site web : ce que vous perdez',
+    description:
+      'Votre hôtel a des avis Google mais pas de site web ? Ce que voit le voyageur à Douala, Limbé ou Kribi, ce que cite l’IA, et par quoi commencer.',
+    lede:
+      'Le 16 décembre 2026, 5 des 17 fiches Google d’hôtels camerounais que nous avons ouvertes n’affichaient aucun site. Le 30 décembre, nous avons cherché trois hôtels de Douala, Kribi et Limbé par leur nom pour voir qui parlait d’eux. Ce guide couvre les prix affichés, les limites de la fiche, les sources de l’IA, la page unique et les facteurs de coût.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-30',
+    modified: '2026-12-30',
+    readingMinutes: 9,
+    primaryKeyword: 'hôtel avec avis google mais sans site web',
+    image: {
+      src: '/images/blog-hotel-avis-google-sans-site-web.webp',
+      alt: 'Deux voyageuses souriantes, sac au dos, devant un comptoir de réception ; l’une tient une carte.',
+    },
+    linkedin: `« Vous avez un site ? »
+« Bien sûr. » Et l’hôtelier envoie une capture de sa fiche Google, trois photos et un message vocal de deux minutes sur le groupe électrogène.
+
+Un hôtel plein d’avis mais sans site, c’est un marié dont tout le monde parle à la cérémonie, sauf lui. Les discours sont gentils. Certains se trompent sur l’heure.
+
+Le 30 décembre, nous avons cherché trois hôtels camerounais par leur nom sur Google :
+→ à Douala, plus de 1 000 avis, aucun site relié à la fiche : l’IA de Google citait Tripadvisor, Booking, Hotels.com et trivago
+→ à Kribi, même histoire, avec Petit Futé en premier
+→ à Limbé, l’hôtel a son propre site : l’IA le citait d’abord
+
+Trois recherches, un seul jour. Une observation, pas une étude.
+
+Le plus surprenant : sur 12 sites affichés par des fiches d’hôtels mi-décembre, 3 adresses ne menaient plus nulle part quand nous les avons testées le 30. Pour ceux-là, le premier travail n’est peut-être pas un nouveau site, mais un renouvellement.
+
+Oui, une agence web vient de vous conseiller de vérifier avant d’acheter. Notre comptable a demandé à relire ce passage.
+
+https://afrishieldai.com/blog/hotel-avis-google-sans-site-web
+
+#Hôtellerie #Douala #Kribi #Limbé #Cameroun
+
+Et gardez le message vocal. Il est très complet.`,
+  },
+  {
     slug: 'tour-operator-marketing-in-zanzibar',
     title: 'Tour Operator Marketing in Zanzibar: Google and AI Visibility',
     cardTitle: 'Zanzibar tour operators: no office, no street name',
