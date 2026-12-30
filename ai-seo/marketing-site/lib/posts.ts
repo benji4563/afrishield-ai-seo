@@ -30,6 +30,12 @@ export type PostMeta = {
    * from an English draft. See content-queue.md rows 36, 37 and 47.
    */
   lang?: 'en' | 'fr';
+  /**
+   * Set to 'cameroon' on an ENGLISH post written for owners in Cameroon (Buea,
+   * Limbé, Bamenda). It adds the WhatsApp box at the end of the post. French
+   * posts are all written for Cameroon and get the box without this field.
+   */
+  market?: 'cameroon';
   category: string;
   published: string;
   modified?: string;
@@ -165,6 +171,7 @@ Et les montures étaient vraiment très belles. Nous tenions à le dire.`,
       'Booking.com wrong location or wrong breakfast for your hotel in Buea or Limbé? What to fix first, how to move each map pin, and what must match on Google.',
     lede:
       'On 16 December 2026 we read 260 Google reviews of 14 hotels in Cameroon. One guest in Buea warned that the hotel’s location on Booking.com was wrong. Another, in Douala, was charged for a breakfast expected in the price. This guide gives the order of repair for hotels in Buea and Limbé: map pin, breakfast, Google, then the remaining details.',
+    market: 'cameroon',
     category: 'Local visibility',
     published: '2026-12-28',
     modified: '2026-12-28',

@@ -469,7 +469,9 @@ export default function Post() {
           Les cinq premières étapes tiennent en une après-midi et ne coûtent rien. Pour confier le
           site, les pages et le suivi, notre{' '}
           <Link href="/ai-seo/yaounde">service de référencement à Yaoundé</Link> couvre ce travail,
-          et la <Link href="/pricing">page des tarifs</Link> présente les formules.
+          et la <Link href="/pricing">page des tarifs</Link> présente les formules. Le détail de ce
+          que nous avons livré à un cabinet d’optique de Mvog-Ada est dans{' '}
+          <Link href="/case-studies">nos réalisations clients</Link> (page en anglais).
         </p>
 
         <h2 id="inutile">Quand ce travail ne sert à rien</h2>

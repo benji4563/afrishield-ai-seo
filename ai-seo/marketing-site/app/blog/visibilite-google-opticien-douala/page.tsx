@@ -471,7 +471,9 @@ export default function Post() {
           des mois, par nature. Les pages du site prennent quelques jours à écrire et plusieurs
           semaines à être prises en compte. Pour confier tout ou partie de ce travail, notre{' '}
           <Link href="/ai-seo/douala">service de référencement à Douala</Link> le couvre, et la{' '}
-          <Link href="/pricing">page des tarifs</Link> présente les formules.
+          <Link href="/pricing">page des tarifs</Link> présente les formules. Nos{' '}
+          <Link href="/case-studies">études de cas</Link> (en anglais) montrent ce que nous avons
+          livré à une clinique des yeux de Douala et à un opticien de Yaoundé.
         </p>
 
         <h2 id="inutile">Quand ce travail ne sert à rien</h2>
