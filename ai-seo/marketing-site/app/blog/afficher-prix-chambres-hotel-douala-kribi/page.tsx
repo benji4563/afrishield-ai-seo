@@ -279,7 +279,11 @@ export default function Post() {
           <li>
             <strong>Votre site.</strong> Une page « Chambres et tarifs », avec les prix écrits en
             texte. Une photo de la grille ne suffit pas : un moteur de recherche ou un assistant
-            d’IA lit plus sûrement du texte qu’une image prise de travers.
+            d’IA lit plus sûrement du texte qu’une image prise de travers. Pas encore de site ? Voyez{' '}
+            <Link href="/blog/hotel-avis-google-sans-site-web">
+              ce que perd un hôtel bien noté mais sans site
+            </Link>
+            .
           </li>
           <li>
             <strong>WhatsApp.</strong> Un message prêt à envoyer, avec les prix et le lien vers la

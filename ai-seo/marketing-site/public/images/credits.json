@@ -998,5 +998,16 @@
     "photographer": "Denys Gromov",
     "photographerUrl": "https://www.pexels.com/@jdgromov",
     "alt": "Wooden boats rest on wet, rippled sand at low tide while groups of people walk between them and the sea."
+  },
+  {
+    "slot": "blog-hotel-avis-google-sans-site-web",
+    "file": "images/blog-hotel-avis-google-sans-site-web.webp",
+    "source": "Pexels",
+    "query": "hotel key reception black woman",
+    "pexelsId": 4907441,
+    "pexelsUrl": "https://www.pexels.com/photo/woman-in-gray-t-shirt-checking-in-and-smiling-4907441/",
+    "photographer": "Ketut Subiyanto",
+    "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
+    "alt": "Deux voyageuses souriantes, sac au dos, devant un comptoir de réception ; l’une tient une carte."
   }
 ]
