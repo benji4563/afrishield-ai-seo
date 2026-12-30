@@ -92,6 +92,7 @@ reconcile.
 | kilimanjaro tour operators in arusha: getting recommended by ai | NICHE — hospitality (trekking operators) × Arusha | `/blog/kilimanjaro-tour-operators-in-arusha` | 2026-12-26 | Live |
 | ai visibility for eye clinics in accra | NICHE — clinics × Accra | `/blog/ai-visibility-for-eye-clinics-in-accra` | 2026-12-27 | Live |
 | booking.com shows the wrong location or the wrong breakfast for my hotel: what do i fix first | Q&A (core-hospitality) — hotels × Buea/Limbé × EN (strategy-2027 qa-queue QH4, approved by Ben; not from content-queue) | `/blog/booking-com-wrong-location-hotel` | 2026-12-28 | Live |
+| visibilité google pour cabinet d’ophtalmologie à douala | NICHE — clinics (ophthalmology) × Douala × FR | `/blog/visibilite-google-cabinet-ophtalmologie-douala` | 2026-12-30 | Live |
 
 ## Deliberately not targeted
 

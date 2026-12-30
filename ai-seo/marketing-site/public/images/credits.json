@@ -976,5 +976,16 @@
     "photographer": "Theo  Decker",
     "photographerUrl": "https://www.pexels.com/@theo-decker",
     "alt": "A man in a checked jacket holds a phone showing a street map with a red location pin."
+  },
+  {
+    "slot": "blog-visibilite-google-cabinet-ophtalmologie-douala",
+    "file": "images/blog-visibilite-google-cabinet-ophtalmologie-douala.webp",
+    "source": "Pexels",
+    "query": "slit lamp eye examination african",
+    "pexelsId": 6749697,
+    "pexelsUrl": "https://www.pexels.com/photo/a-man-having-an-eye-examination-6749697/",
+    "photographer": "Antoni Shkraba",
+    "photographerUrl": "https://www.pexels.com/@shkrabaanthony",
+    "alt": "Une ophtalmologue en blouse blanche examine l’œil d’un homme en pull beige à la lampe à fente."
   }
 ]

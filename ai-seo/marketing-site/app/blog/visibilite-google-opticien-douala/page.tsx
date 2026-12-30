@@ -265,7 +265,12 @@ export default function Post() {
           <li>
             <strong>La catégorie principale.</strong> Opticien. Si un ophtalmologue consulte dans
             les mêmes locaux, c’est en général à lui d’avoir sa propre fiche, dans sa propre
-            catégorie, plutôt que de tout mélanger sur celle du magasin.
+            catégorie, plutôt que de tout mélanger sur celle du magasin. Nous avons consacré
+            un guide à la{' '}
+            <a href="/blog/visibilite-google-cabinet-ophtalmologie-douala">
+              visibilité Google d’un cabinet d’ophtalmologie à Douala
+            </a>
+            .
           </li>
           <li>
             <strong>Le nom.</strong> Celui de l’enseigne, sans « meilleur opticien de Douala » ni

@@ -69,6 +69,49 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'visibilite-google-cabinet-ophtalmologie-douala',
+    title: 'Visibilité Google pour un cabinet d’ophtalmologie à Douala',
+    cardTitle: 'Ophtalmologue à Douala : ne plus être confondu avec l’opticien',
+    metaTitle: 'Ophtalmologue à Douala : Google et ChatGPT',
+    description:
+      'Visibilité Google d’un cabinet d’ophtalmologie à Douala : se distinguer de l’opticien, publier jours, tarif et motifs, et être cité par ChatGPT.',
+    lede:
+      'Le 30 décembre 2026, sur les 20 premières fiches Google Maps pour « ophtalmologue douala », sept n’affichaient qu’un code en guise d’adresse et treize n’avaient pas de site. Ce guide couvre la confusion avec l’opticien, la fiche du médecin et celle du cabinet, les jours de présence, le tarif, les pages par motif, les règles de l’Ordre et ChatGPT.',
+    lang: 'fr',
+    category: 'Référencement local',
+    published: '2026-12-30',
+    modified: '2026-12-30',
+    readingMinutes: 11,
+    primaryKeyword: 'visibilité google pour cabinet d’ophtalmologie à douala',
+    image: {
+      src: '/images/blog-visibilite-google-cabinet-ophtalmologie-douala.webp',
+      alt: 'Une ophtalmologue en blouse blanche examine l’œil d’un homme en pull beige à la lampe à fente.',
+    },
+    linkedin: `« Docteur des yeux, Douala. »
+
+Trois mots tapés le soir, sur un téléphone, par quelqu’un qui voit moins bien. Il cherche un médecin. Il trouve un très beau choix de montures.
+
+C’est comme demander un mécanicien et se faire indiquer le lavage auto. Des gens sérieux, une voiture superbe à la sortie. Et le bruit est toujours là.
+
+Le 30 décembre, nous avons regardé ce que voit ce patient :
+→ un annuaire camerounais liste 19 ophtalmologues, dont 6 ont un nom de lunetterie
+→ sur Google Maps, 7 des 20 premières fiches n’ont pour adresse qu’un code, sans quartier
+→ 5 sont annoncées ouvertes 24 h sur 24
+→ un même médecin y figure deux fois, à deux adresses
+
+Le plus drôle, c’est que tout est déjà écrit. Nom, spécialité, jours de consultation, étage : c’est sur la plaque, à l’entrée de l’immeuble. Google ne monte pas les escaliers.
+
+Le remède : recopier la plaque sur la fiche, ajouter le quartier, le tarif, et une phrase qui dit ce que fait un ophtalmologue et pas un opticien.
+
+Nous sommes une agence de visibilité dans l’IA et nous venons de vous conseiller de recopier une plaque. L’innovation a parfois 25 centimètres sur 30.
+
+https://afrishieldai.com/blog/visibilite-google-cabinet-ophtalmologie-douala
+
+#Douala #Ophtalmologie #Cameroun #GoogleMaps #VisibilitéIA
+
+Et les montures étaient vraiment très belles. Nous tenions à le dire.`,
+  },
+  {
     slug: 'booking-com-wrong-location-hotel',
     title: 'Booking.com shows the wrong location (or the wrong breakfast) for my hotel: what do I fix first?',
     cardTitle: 'Booking.com has your hotel in the wrong place: fix this first',
