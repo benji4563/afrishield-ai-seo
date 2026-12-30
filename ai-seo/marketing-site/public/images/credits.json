@@ -987,5 +987,16 @@
     "photographer": "Antoni Shkraba",
     "photographerUrl": "https://www.pexels.com/@shkrabaanthony",
     "alt": "Une ophtalmologue en blouse blanche examine l’œil d’un homme en pull beige à la lampe à fente."
+  },
+  {
+    "slot": "blog-tour-operator-marketing-in-zanzibar",
+    "file": "images/blog-tour-operator-marketing-in-zanzibar.webp",
+    "source": "Pexels",
+    "query": "zanzibar boat beach people",
+    "pexelsId": 4860967,
+    "pexelsUrl": "https://www.pexels.com/photo/boat-on-white-sand-4860967/",
+    "photographer": "Denys Gromov",
+    "photographerUrl": "https://www.pexels.com/@jdgromov",
+    "alt": "Wooden boats rest on wet, rippled sand at low tide while groups of people walk between them and the sea."
   }
 ]

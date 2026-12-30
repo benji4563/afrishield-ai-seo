@@ -69,6 +69,51 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'tour-operator-marketing-in-zanzibar',
+    title: 'Tour Operator Marketing in Zanzibar: Google and AI Visibility',
+    cardTitle: 'Zanzibar tour operators: no office, no street name',
+    metaTitle: 'Tour Operator Marketing in Zanzibar',
+    description:
+      'Tour operator marketing in Zanzibar without an office: the Google profile that hides your address, one page per excursion, and what AI answers repeat.',
+    lede:
+      'On 30 December 2026, six of the first 20 Google Maps addresses for “tour operator Zanzibar” said little more than Zanzibar. This guide covers the Google profile for operators with no office, how to verify it by video, what each excursion page should state, the Mnemba marine fees, the Commission for Tourism licence, and what Google’s AI answer repeated.',
+    category: 'AI visibility',
+    published: '2026-12-30',
+    modified: '2026-12-30',
+    readingMinutes: 11,
+    primaryKeyword: 'tour operator marketing in zanzibar: google and ai visibility',
+    image: {
+      src: '/images/blog-tour-operator-marketing-in-zanzibar.webp',
+      alt: 'Wooden boats rest on wet, rippled sand at low tide while groups of people walk between them and the sea.',
+    },
+    linkedin: `Picture a man with a boat, a van and nine years of happy guests. His address, according to Google, is "Zanzibar".
+
+Not wrong. Just not something you can shout at a taxi driver.
+
+If you sell day trips on the island, you know the problem. Google wants a street and a number. Your street has a mango tree.
+
+An address on Google is like the name on a parcel. If all it says is "Zanzibar", the parcel is not lost. It is simply on holiday.
+
+So on 30 December we opened the first 20 tour operators on Google Maps:
+→ 6 addresses say only "Zanzibar", a postcode or a number
+→ 16 say they are open 24 hours
+→ 3 have no website link
+
+Then we asked Google for a day trip operator. Its AI answer named five firms and described four of them by their Google rating and review count. Then it asked the traveller which beach they were staying on.
+
+That last question is free business. And Google has a setting for people without an office: hide the address, list up to 20 areas you serve, one profile for all of them. Working from home, you can verify by filming the landmarks around it, if Google offers you video.
+
+Then write one page per trip. Pick-up beaches, tide, hours, price, and the marine fee in figures. At Mnemba it is US$25 or US$10 depending on the zone, and none of the four operator pages we read said which.
+
+We are an AI visibility company and today's advice was to film a tree. The future of marketing looked more expensive in the brochure.
+
+https://afrishieldai.com/blog/tour-operator-marketing-in-zanzibar
+
+#Zanzibar #TourOperators #Tanzania #GoogleMaps #AIVisibility
+
+The mango tree has asked for a review link.`,
+  },
+  {
     slug: 'visibilite-google-cabinet-ophtalmologie-douala',
     title: 'Visibilité Google pour un cabinet d’ophtalmologie à Douala',
     cardTitle: 'Ophtalmologue à Douala : ne plus être confondu avec l’opticien',

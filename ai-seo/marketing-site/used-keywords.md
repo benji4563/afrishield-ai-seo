@@ -93,6 +93,7 @@ reconcile.
 | ai visibility for eye clinics in accra | NICHE — clinics × Accra | `/blog/ai-visibility-for-eye-clinics-in-accra` | 2026-12-27 | Live |
 | booking.com shows the wrong location or the wrong breakfast for my hotel: what do i fix first | Q&A (core-hospitality) — hotels × Buea/Limbé × EN (strategy-2027 qa-queue QH4, approved by Ben; not from content-queue) | `/blog/booking-com-wrong-location-hotel` | 2026-12-28 | Live |
 | visibilité google pour cabinet d’ophtalmologie à douala | NICHE — clinics (ophthalmology) × Douala × FR | `/blog/visibilite-google-cabinet-ophtalmologie-douala` | 2026-12-30 | Live |
+| tour operator marketing in zanzibar: google and ai visibility | NICHE — hospitality (tour operators) × Zanzibar | `/blog/tour-operator-marketing-in-zanzibar` | 2026-12-30 | Live |
 
 ## Deliberately not targeted
 

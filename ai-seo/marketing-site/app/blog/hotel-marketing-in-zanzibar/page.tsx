@@ -262,7 +262,8 @@ export default function Post() {
           </li>
           <li>
             <strong>Matemwe, Michamvi and Kiwengwa</strong>: why a guest would choose this stretch over
-            the busier beaches, and which excursions start nearby.
+            the busier beaches, and which excursions start nearby. The operator&rsquo;s side is in our guide
+            to <a href="/blog/tour-operator-marketing-in-zanzibar">tour operator marketing in Zanzibar</a>.
           </li>
         </ul>
 
