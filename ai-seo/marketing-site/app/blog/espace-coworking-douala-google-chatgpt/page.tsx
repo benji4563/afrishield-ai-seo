@@ -463,7 +463,9 @@ export default function Post() {
           Personne ne peut garantir qu’un assistant recommandera un espace donné. Pour savoir ce
           qu’il répond aujourd’hui, demandez notre{' '}
           <Link href="/ai-visibility-check">vérification gratuite de visibilité dans l’IA</Link>,
-          qui interroge plusieurs assistants et vous envoie les captures d’écran. Nos études sur
+          qui interroge plusieurs assistants et vous envoie les captures d’écran. Pour le faire
+          vous-même, suivez notre guide pour{' '}
+          <Link href="/blog/que-dit-chatgpt-de-mon-entreprise-cameroun">voir ce que ChatGPT dit de votre entreprise et le corriger</Link>. Nos études sur
           la façon dont les assistants décrivent les entreprises africaines sont publiées sur{' '}
           <Link href="/research">AfriShield Research</Link>.
         </p>

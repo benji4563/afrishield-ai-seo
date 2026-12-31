@@ -505,6 +505,12 @@ export default function Post() {
         </p>
 
         <p>
+          Si l’agence vous a contacté la première, sur WhatsApp par exemple, commencez par{' '}
+          <Link href="/blog/verifier-agence-web-avant-de-payer-cameroun">vérifier l’agence web avant de payer</Link> : dix minutes de
+          contrôle suffisent avant de demander une proposition.
+        </p>
+
+        <p>
           Mireille a renvoyé la même page à ses trois agences. La première a maintenu sa
           promesse de trente jours. La troisième a accepté un accès administrateur à la place
           des identifiants. La deuxième a répondu aux sept questions et joint, sans qu’on le

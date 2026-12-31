@@ -421,7 +421,11 @@ export default function Post() {
           </Link>{' '}
           (en anglais) les applique au marché nigérian, et le{' '}
           <Link href="/blog/barometre-ia-cameroun-2026">Baromètre IA Cameroun 2026</Link>{' '}
-          mesure les grandes organisations du pays sur une autre grille.
+          mesure les grandes organisations du pays sur une autre grille. Pour lire ce que
+          l&rsquo;IA raconte de votre propre cabinet, voyez{' '}
+          <Link href="/blog/que-dit-chatgpt-de-mon-entreprise-cameroun">
+            comment corriger une erreur de ChatGPT sur votre entreprise
+          </Link>.
         </p>
 
         <h2 id="methode">Méthodologie et limites</h2>

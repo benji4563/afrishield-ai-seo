@@ -497,6 +497,8 @@ export default function Post() {
           personne pour créer sa fiche Google, parce que Google indique qu’un établissement peut
           être ajouté ou revendiqué sans frais et que le travail tient en un après-midi. Une
           « inscription sur Google » vendue par un démarcheur reste le même formulaire gratuit.
+          Si l’un d’eux vous écrit, notre guide explique{' '}
+          <Link href="/blog/verifier-agence-web-avant-de-payer-cameroun">comment vérifier une agence qui vous contacte sur WhatsApp</Link>.
         </p>
 
         <p>
