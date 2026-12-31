@@ -1009,5 +1009,27 @@
     "photographer": "Ketut Subiyanto",
     "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
     "alt": "Deux voyageuses souriantes, sac au dos, devant un comptoir de réception ; l’une tient une carte."
+  },
+  {
+    "slot": "blog-que-dit-chatgpt-de-mon-entreprise-cameroun",
+    "file": "images/blog-que-dit-chatgpt-de-mon-entreprise-cameroun.webp",
+    "source": "Pexels",
+    "query": "african man smartphone",
+    "pexelsId": 8201155,
+    "pexelsUrl": "https://www.pexels.com/photo/an-elderly-man-looking-on-a-smartphone-8201155/",
+    "photographer": "Kampus Production",
+    "photographerUrl": "https://www.pexels.com/@kampus",
+    "alt": "Un homme aux cheveux gris et à lunettes lit de près l’écran de son téléphone."
+  },
+  {
+    "slot": "blog-verifier-agence-web-avant-de-payer-cameroun",
+    "file": "images/blog-verifier-agence-web-avant-de-payer-cameroun.webp",
+    "source": "Pexels",
+    "query": "african man smartphone",
+    "pexelsId": 5447403,
+    "pexelsUrl": "https://www.pexels.com/photo/man-leaning-on-brick-wall-while-holding-a-cellphone-5447403/",
+    "photographer": "Theo  Decker",
+    "photographerUrl": "https://www.pexels.com/@theo-decker",
+    "alt": "Un homme à lunettes, adossé à un mur gris, téléphone en main, regarde devant lui avec réserve."
   }
 ]

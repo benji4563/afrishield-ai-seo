@@ -75,6 +75,93 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'verifier-agence-web-avant-de-payer-cameroun',
+    title: 'Une agence web vous contacte sur WhatsApp : comment la vérifier avant de payer ?',
+    cardTitle: 'Vérifier une agence web avant de payer',
+    metaTitle: 'Vérifier une agence web avant de payer',
+    description:
+      'Une agence web vous écrit sur WhatsApp au Cameroun ? Dix minutes de contrôle : identité, clients à appeler, proposition datée, paiement par étape, accès.',
+    lede:
+      'Un message WhatsApp vous annonce que votre entreprise est invisible sur Google. Ce guide, écrit pour les entreprises du Cameroun, montre comment contrôler l’agence en dix minutes : son identité, ses clients, sa proposition, le paiement par étape et les accès à garder. Nous appliquons ensuite le même examen à AfriShield, point faible compris.',
+    lang: 'fr',
+    category: 'Guide',
+    published: '2026-12-31',
+    modified: '2026-12-31',
+    readingMinutes: 8,
+    primaryKeyword: 'vérifier une agence web avant de payer',
+    image: {
+      src: '/images/blog-verifier-agence-web-avant-de-payer-cameroun.webp',
+      alt: 'Un homme à lunettes, adossé à un mur gris, téléphone en main, regarde devant lui avec réserve.',
+    },
+    linkedin: `« Bonjour Docteur, votre cabinet est invisible sur Google. »
+
+Le message arrive sur WhatsApp. Il y a une capture d’écran. Il y a une flèche rouge. La flèche rouge, cela fait toujours sérieux.
+
+Comment savoir si l’agence l’est aussi ? Dix minutes suffisent :
+
+→ demandez le nom complet du responsable
+→ ouvrez les sites de ses clients
+→ appelez-en deux, avec un numéro que vous avez trouvé vous-même
+→ exigez une proposition avec des dates
+→ payez par étape, jamais tout d’avance
+→ gardez le nom de domaine et la fiche Google à votre nom
+
+Le nom de domaine, c’est le terrain sous la maison. Le peintre n’a pas besoin du titre foncier.
+
+Une précision : nous démarchons aussi sur WhatsApp. Google conseille de se méfier des agences qui écrivent sans y être invitées. Nous aurions préféré qu’il cite les autres.
+
+Alors nous avons passé notre propre examen, et publié notre point faible.
+
+https://afrishieldai.com/blog/verifier-agence-web-avant-de-payer-cameroun
+
+#Cameroun #Douala #Yaoundé #PME`,
+  },
+  {
+    slug: 'que-dit-chatgpt-de-mon-entreprise-cameroun',
+    title: 'Que dit ChatGPT de mon entreprise au Cameroun, et comment le corriger ?',
+    cardTitle: 'Ce que ChatGPT dit de votre entreprise',
+    metaTitle: 'Que dit ChatGPT de mon entreprise ?',
+    description:
+      'Demandez à ChatGPT ce qu’il sait de votre entreprise au Cameroun, trouvez la page d’où vient l’erreur et corrigez-la. Avec notre mesure sur 31 cabinets.',
+    lede:
+      'Le 24 novembre 2026, ChatGPT décrivait par leur nom 31 cabinets d’optique et d’ophtalmologie de Douala et Yaoundé, et n’en recommandait que 2. Ce guide montre comment lui poser la question sans fausser la réponse, retrouver la page d’où vient une erreur, la corriger, puis passer de connu à recommandé.',
+    lang: 'fr',
+    category: 'AI answers',
+    published: '2026-12-31',
+    modified: '2026-12-31',
+    readingMinutes: 8,
+    primaryKeyword: 'que dit chatgpt de mon entreprise',
+    image: {
+      src: '/images/blog-que-dit-chatgpt-de-mon-entreprise-cameroun.webp',
+      alt: 'Un homme aux cheveux gris et à lunettes lit de près l’écran de son téléphone.',
+    },
+    linkedin: `Imaginez un opticien d’Akwa. Il demande à ChatGPT ce qu’il pense de sa boutique.
+
+« Fermée le samedi. »
+
+Il travaille tous les samedis depuis six ans. Il le dit à ChatGPT, avec fermeté. ChatGPT s’excuse. Le lendemain, un client pose la question sur un autre téléphone.
+
+Fermée le samedi.
+
+Il avait corrigé la conversation, pas la source.
+
+Le 24 novembre, nous avons interrogé ChatGPT sur 31 cabinets d’optique et d’ophtalmologie de Douala et Yaoundé, choisis parce qu’il ne les recommandait pas au départ :
+
+→ 31 décrits par leur nom
+→ 25 à partir d’annuaires ou de réseaux sociaux, pas de leur propre site
+→ 2 recommandés quand on demande le meilleur de la ville
+
+Être connu, ce n’est pas être recommandé.
+
+Le guide explique comment poser la question, trouver la page fautive et la corriger. La première correction est souvent gratuite.
+
+https://afrishieldai.com/blog/que-dit-chatgpt-de-mon-entreprise-cameroun
+
+#ChatGPT #Cameroun #Douala #Yaoundé #PME
+
+Quant à l’opticien, il vous répondra lundi. Le samedi, il a du monde.`,
+  },
+  {
     slug: 'hotel-avis-google-sans-site-web',
     title: 'Mon hôtel a beaucoup d’avis Google mais pas de site : qu’est-ce que je perds ?',
     cardTitle: 'Hôtel bien noté, mais sans site : ce que vous perdez',
