@@ -28,6 +28,10 @@ import { SITE } from '@/lib/site';
  *   c    city to preselect
  *   n    business name to prefill
  *
+ * Links on our own site use `#src=blog`, never `?src=blog`: Google indexed the
+ * `?src=blog` address instead of the clean page (found 2026-12-31). Google
+ * ignores what follows `#`. Outreach links may keep `?src=`.
+ *
  * Funnel steps go to /api/score/event (no personal data); the opt-in goes to
  * /api/contact with a `score` block (HubSpot `message` + Supabase columns).
  */
@@ -53,6 +57,10 @@ function newId(): string {
 
 function clean(value: string | null, max = 80): string {
   return (value ?? '').trim().slice(0, max);
+}
+
+function cleanSrc(value: string | null | undefined): string {
+  return clean(value ?? null, 30).toLowerCase().replace(/[^a-z0-9-]/g, '');
 }
 
 function pushDataLayer(event: Record<string, unknown>) {
@@ -85,13 +93,19 @@ export function ScoreQuiz({ lang, params = {} }: { lang: Lang; params?: ScorePar
   const [waHref, setWaHref] = useState('');
   const meta = useRef({
     scoreId: '',
-    src: clean(params.src ?? null, 30).toLowerCase().replace(/[^a-z0-9-]/g, '') || 'direct',
+    src: cleanSrc(params.src) || 'direct',
     leadRef: clean(params.l ?? null, 120),
   });
 
   // A random id per visit, made on the client only, then the first event.
   useEffect(() => {
     meta.current.scoreId = newId();
+    const hashSrc = cleanSrc(new URLSearchParams(window.location.hash.slice(1)).get('src'));
+    if (hashSrc) {
+      if (meta.current.src === 'direct') meta.current.src = hashSrc;
+      // Next finds no element for this hash and would keep the blog post's scroll position.
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
     track('view');
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);

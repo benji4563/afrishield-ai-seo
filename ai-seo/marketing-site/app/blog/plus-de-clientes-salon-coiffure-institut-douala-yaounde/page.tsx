@@ -113,7 +113,7 @@ export default function Post() {
           rendez-vous mal tenus.
         </ShortAnswer>
 
-        <NextStep href="/score?src=blog" label="Faites le score de visibilité en 60 secondes">
+        <NextStep href="/score#src=blog" label="Faites le score de visibilité en 60 secondes">
           Vous voulez savoir où votre salon perd des clientes ?
         </NextStep>
 
@@ -355,7 +355,7 @@ export default function Post() {
           </figcaption>
         </figure>
 
-        <NextStep href="/score?src=blog" label="Faire le test en 60 secondes">
+        <NextStep href="/score#src=blog" label="Faire le test en 60 secondes">
           Vous voulez votre score avant les fêtes ?
         </NextStep>
       </PostShell>

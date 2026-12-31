@@ -119,7 +119,7 @@ export default function Post() {
           déjà publié, reconnaissez l’attente, excusez-vous et dites ce qui a changé.
         </ShortAnswer>
 
-        <NextStep href="/score?src=blog" label="Faire le test gratuit en 60 secondes">
+        <NextStep href="/score#src=blog" label="Faire le test gratuit en 60 secondes">
           Que voit un voyageur quand il cherche votre hôtel ? Pour un hôtel, choisissez « Autre
           commerce ».
         </NextStep>

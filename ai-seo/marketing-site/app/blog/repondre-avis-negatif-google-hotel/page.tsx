@@ -120,7 +120,7 @@ export default function Post() {
           client, sans l’attaquer ni publier ses informations privées, comme le demande Google.
         </ShortAnswer>
 
-        <NextStep href="/score?src=blog" label="Faire le test gratuit en 60 secondes">
+        <NextStep href="/score#src=blog" label="Faire le test gratuit en 60 secondes">
           Que voit un voyageur quand il cherche votre hôtel ? Pour un hôtel, choisissez « Autre
           commerce ».
         </NextStep>

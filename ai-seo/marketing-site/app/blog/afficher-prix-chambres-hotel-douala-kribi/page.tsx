@@ -124,7 +124,7 @@ export default function Post() {
           <strong>par type de chambre</strong>, avec sa période de validité et ce qu’il comprend.
         </ShortAnswer>
 
-        <NextStep href="/score?src=blog" label="Faire le test gratuit en 60 secondes">
+        <NextStep href="/score#src=blog" label="Faire le test gratuit en 60 secondes">
           Vos clients trouvent-ils vos prix et votre numéro sans vous appeler ? Pour un hôtel,
           choisissez « Autre commerce ».
         </NextStep>

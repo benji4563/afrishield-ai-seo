@@ -119,7 +119,7 @@ export default function Post() {
           breakfast in each rate plan, and finish by comparing Google, Booking.com and your website.
         </ShortAnswer>
 
-        <NextStep href="/visibility-score?src=blog" label="Take the free 60-second test">
+        <NextStep href="/visibility-score#src=blog" label="Take the free 60-second test">
           What does a traveller find when they look for your hotel? For a hotel, choose
           &ldquo;Other business&rdquo;.
         </NextStep>

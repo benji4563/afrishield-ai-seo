@@ -113,7 +113,7 @@ export default function Post() {
           l’attente et les réservations, pas sur la cuisine.
         </ShortAnswer>
 
-        <NextStep href="/score?src=blog" label="Faites le score de visibilité en 60 secondes">
+        <NextStep href="/score#src=blog" label="Faites le score de visibilité en 60 secondes">
           Vous voulez savoir où votre restaurant perd des clients ?
         </NextStep>
 
@@ -370,7 +370,7 @@ export default function Post() {
           </figcaption>
         </figure>
 
-        <NextStep href="/score?src=blog" label="Faire le test en 60 secondes">
+        <NextStep href="/score#src=blog" label="Faire le test en 60 secondes">
           Vous voulez voir votre score avant le réveillon ?
         </NextStep>
       </PostShell>

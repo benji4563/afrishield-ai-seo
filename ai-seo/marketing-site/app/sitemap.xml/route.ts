@@ -35,6 +35,8 @@ const ROUTES = [
   { path: '/geo-services', priority: '0.9', changefreq: 'monthly', lastmod: '2026-10-12' },
   { path: '/ai-seo', priority: '0.9', changefreq: 'monthly', lastmod: '2026-10-12' },
   { path: '/ai-visibility-check', priority: '0.9', changefreq: 'monthly', lastmod: '2026-10-12' },
+  { path: '/score', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-08' },
+  { path: '/visibility-score', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-08' },
   { path: '/about', priority: '0.8', changefreq: 'monthly', lastmod: '2026-07-29' },
   { path: '/case-studies', priority: '0.8', changefreq: 'monthly', lastmod: '2026-10-12' },
   { path: '/research', priority: '0.9', changefreq: 'monthly', lastmod: '2026-11-18' },

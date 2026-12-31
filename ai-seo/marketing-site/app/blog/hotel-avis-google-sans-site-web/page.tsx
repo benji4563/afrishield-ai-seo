@@ -125,7 +125,7 @@ export default function Post() {
           prix, vos chambres et la <strong>réservation directe</strong>. Vos avis, eux, restent.
         </ShortAnswer>
 
-        <NextStep href="/score?src=blog" label="Faire le test gratuit en 60 secondes">
+        <NextStep href="/score#src=blog" label="Faire le test gratuit en 60 secondes">
           Que trouve un client qui cherche votre hôtel ce soir ? Pour un hôtel, choisissez « Autre
           commerce ».
         </NextStep>
