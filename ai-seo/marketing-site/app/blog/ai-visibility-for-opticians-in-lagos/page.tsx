@@ -281,7 +281,10 @@ export default function Post() {
           The professionals themselves are registered nationally by the Optometrists and
           Dispensing Opticians Registration Board of Nigeria, ODORBN, which issues registration
           certificates and publishes a process for reporting concerns about a practitioner. That
-          gives a Lagos clinic two separate proofs: the premises and the people.
+          gives a Lagos clinic two separate proofs: the premises and the people. Registration categories differ
+          by specialty, and our guide to{' '}
+          <a href="/blog/ai-visibility-for-fertility-clinics-in-lagos">AI visibility for fertility clinics in Lagos</a> covers
+          the IVF one.
         </p>
 
         <p>

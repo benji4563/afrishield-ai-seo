@@ -75,6 +75,49 @@ export function postOgImages(post: PostMeta) {
 
 export const POSTS: PostMeta[] = [
   {
+    slug: 'ai-visibility-for-fertility-clinics-in-lagos',
+    title: 'AI Visibility for Fertility Clinics in Lagos: Show How You Count',
+    cardTitle: 'Fertility clinics in Lagos: a success rate needs a method',
+    metaTitle: 'AI visibility for fertility clinics in Lagos',
+    description:
+      'AI visibility for fertility clinics in Lagos: what Google’s AI answers quote, and the price, success-rate method, HEFAMAA and privacy facts to publish.',
+    lede:
+      'On 31 December 2026 we read ten pages that a couple comparing fertility clinics in Lagos would find. Three gave an IVF price in naira, none said what counts as a success, and none mentioned HEFAMAA registration. This guide covers what a clinic should publish so that patients, Google and AI assistants can describe it accurately.',
+    category: 'Local visibility',
+    published: '2026-12-31',
+    modified: '2026-12-31',
+    readingMinutes: 10,
+    primaryKeyword: 'ai visibility for fertility clinics in lagos',
+    image: {
+      src: '/images/blog-ai-visibility-for-fertility-clinics-in-lagos.webp',
+      alt: 'A couple sit close together on a sofa at home, reading something on a laptop.',
+    },
+    linkedin: `Picture a couple in Surulere at eleven at night. Lights off. Phone brightness all the way down.
+
+They are asking an AI assistant which fertility clinic in Lagos to talk to. They have told nobody. Certainly not the aunt.
+
+Today we read what Google's AI answers, and ten clinic pages behind that kind of search.
+
+→ 3 of 10 give an IVF price in naira
+→ 3 of 10 give a success rate as a percentage
+→ 0 of 10 say what counts as success: a positive test, a pregnancy or a birth
+→ 0 of 10 mention their HEFAMAA registration
+
+A percentage with no method is like a shop window that just says 70%. Off? Sold? Of what? You would still have to go in and ask, and this couple is not ready to go in and ask.
+
+Meanwhile the AI answer tells patients to request a full cost breakdown and birth results by age group. It is recommending pages that hardly anyone in our sample has written.
+
+If you run a clinic, the work is not glamorous. Write the price and what it leaves out. Write how you count. Write which door to use on a first visit. If you cannot prove a rate yet, say how you count and leave the number out.
+
+We spent New Year's Eve counting how fertility clinics count. Our party invitations have been thinning out for a while.
+
+https://afrishieldai.com/blog/ai-visibility-for-fertility-clinics-in-lagos
+
+#Lagos #Nigeria #FertilityCare #AIVisibility #HealthcareMarketing
+
+Write it for someone reading with the brightness down.`,
+  },
+  {
     slug: 'verifier-agence-web-avant-de-payer-cameroun',
     title: 'Une agence web vous contacte sur WhatsApp : comment la vérifier avant de payer ?',
     cardTitle: 'Vérifier une agence web avant de payer',

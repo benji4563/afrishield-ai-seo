@@ -1031,5 +1031,16 @@
     "photographer": "Theo  Decker",
     "photographerUrl": "https://www.pexels.com/@theo-decker",
     "alt": "Un homme à lunettes, adossé à un mur gris, téléphone en main, regarde devant lui avec réserve."
+  },
+  {
+    "slot": "blog-ai-visibility-for-fertility-clinics-in-lagos",
+    "file": "images/blog-ai-visibility-for-fertility-clinics-in-lagos.webp",
+    "source": "Pexels",
+    "query": "african couple laptop home",
+    "pexelsId": 6578804,
+    "pexelsUrl": "https://www.pexels.com/photo/cheerful-african-american-couple-sitting-on-sofa-and-surfing-laptop-in-living-room-6578804/",
+    "photographer": "Andres Ayrton",
+    "photographerUrl": "https://www.pexels.com/@andres-ayrton",
+    "alt": "A couple sit close together on a sofa at home, reading something on a laptop."
   }
 ]
