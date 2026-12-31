@@ -95,6 +95,8 @@ reconcile.
 | visibilité google pour cabinet d’ophtalmologie à douala | NICHE — clinics (ophthalmology) × Douala × FR | `/blog/visibilite-google-cabinet-ophtalmologie-douala` | 2026-12-30 | Live |
 | tour operator marketing in zanzibar: google and ai visibility | NICHE — hospitality (tour operators) × Zanzibar | `/blog/tour-operator-marketing-in-zanzibar` | 2026-12-30 | Live |
 | mon hôtel a beaucoup d’avis google mais pas de site : qu’est-ce que je perds | Q&A (core-hospitality) — hotels × Douala/Limbé/Kribi × FR (strategy-2027 qa-queue QH5, approved by Ben; not from content-queue) | `/blog/hotel-avis-google-sans-site-web` | 2026-12-30 | Live |
+| que dit chatgpt de mon entreprise | Buyer question × Cameroon × FR (approved by Ben 2026-12-31; not from content-queue) | `/blog/que-dit-chatgpt-de-mon-entreprise-cameroun` | 2026-12-31 | Live |
+| vérifier une agence web avant de payer | Buyer question × Cameroon × FR (approved by Ben 2026-12-31; not from content-queue) | `/blog/verifier-agence-web-avant-de-payer-cameroun` | 2026-12-31 | Live |
 
 ## Deliberately not targeted
 

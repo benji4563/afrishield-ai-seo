@@ -481,7 +481,12 @@ export default function Post() {
           à écrire et plusieurs semaines à être prises en compte. Pour confier tout ou partie de
           ce travail, notre <Link href="/ai-seo/douala">service de référencement à Douala</Link>{' '}
           et notre <Link href="/ai-seo/yaounde">service à Yaoundé</Link> le couvrent ; la{' '}
-          <Link href="/pricing">page des tarifs</Link> présente les formules. Pour savoir quand une
+          <Link href="/pricing">page des tarifs</Link> présente les formules. Pour un exemple
+          concret, voyez{' '}
+          <Link href="/case-studies">
+            ce que nous avons construit pour une clinique des yeux à Douala
+          </Link>{' '}
+          (page en anglais). Pour savoir quand une
           agence de marketing digital complète se justifie, voyez{' '}
           <a href="/blog/agence-marketing-digital-douala">
             notre guide de l’agence marketing digital à Douala

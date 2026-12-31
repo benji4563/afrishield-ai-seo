@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/Button';
 import { Faq } from '@/components/ui/Faq';
 import { ShareButtons } from '@/components/blog/ShareButtons';
 import { POSTS, type PostMeta } from '@/lib/posts';
-import { SITE_URL } from '@/lib/site';
+import { SITE, SITE_URL } from '@/lib/site';
 
 export function TableOfContents({ items }: { items: ReadonlyArray<{ id: string; label: string }> }) {
   return (
@@ -59,6 +59,41 @@ export function NextStep({
         {label} &rarr;
       </Link>
     </p>
+  );
+}
+
+/**
+ * WhatsApp box at the end of posts written for Cameroon (approved by Ben
+ * 2026-12-15 and 2026-12-30). The message is pre-filled with the post title so
+ * we know which article the person read; they send it themselves. Clicks are
+ * tracked as whatsapp_click with location `blog_whatsapp_box`.
+ */
+export function WhatsAppBox({ post }: { post: PostMeta }) {
+  const fr = post.lang === 'fr';
+  const message = fr
+    ? `Bonjour AfriShield, je viens de lire votre article « ${post.cardTitle} ». Ma question : `
+    : `Hello AfriShield, I have just read your article "${post.cardTitle}". My question: `;
+
+  return (
+    <aside className="mt-14 border-l-4 border-green-600 bg-green-50 p-6 md:p-7">
+      <p className="font-display text-[19px] font-semibold text-green-800">
+        {fr ? 'Une question sur votre établissement ?' : 'A question about your own business?'}
+      </p>
+      <p className="mt-3 text-body text-green-800">
+        {fr
+          ? 'Écrivez-nous sur WhatsApp, en français ou en anglais. Donnez le nom de votre établissement et votre ville.'
+          : 'Write to us on WhatsApp, in English or French. Tell us the name of your business and your town.'}
+      </p>
+      <a
+        href={`${SITE.whatsapp}?text=${encodeURIComponent(message)}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-cta-location="blog_whatsapp_box"
+        className="mt-5 inline-block py-2 font-semibold text-green-700 underline decoration-green-600/40 underline-offset-4 hover:text-green-600 hover:decoration-green-600"
+      >
+        {fr ? 'Poser ma question sur WhatsApp' : 'Ask my question on WhatsApp'} &rarr;
+      </a>
+    </aside>
   );
 }
 
@@ -192,6 +227,8 @@ export function PostShell({
                     <Faq items={faq} />
                   </div>
                 </section>
+
+                {(post.lang === 'fr' || post.market === 'cameroon') && <WhatsAppBox post={post} />}
 
                 <AuthorBio />
                 <RelatedPosts current={post.slug} />
