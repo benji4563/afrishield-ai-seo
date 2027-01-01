@@ -32,10 +32,11 @@ export type PostMeta = {
   lang?: 'en' | 'fr';
   /**
    * Set to 'cameroon' on an ENGLISH post written for owners in Cameroon (Buea,
-   * Limbé, Bamenda). It adds the WhatsApp box at the end of the post. French
+   * Limbé, Bamenda), or 'kenya' on one written for owners in Kenya. Either
+   * value adds the WhatsApp box at the end of the post. French
    * posts are all written for Cameroon and get the box without this field.
    */
-  market?: 'cameroon';
+  market?: 'cameroon' | 'kenya';
   category: string;
   published: string;
   modified?: string;
@@ -2030,7 +2031,8 @@ Check the logbook before the paint. The paint can wait.`,
       'Marketing agencies in Nairobi range from full-service firms running radio and outdoor campaigns to small studios that only post on social media. This guide sorts them into seven types, shows which job each type does, sets out where Kenyan customers can be reached in 2026, and explains how to shortlist an agency and which accounts must stay in your name.',
     category: 'Comparison',
     published: '2026-11-09',
-    modified: '2026-12-22',
+    modified: '2027-01-01',
+    market: 'kenya',
     readingMinutes: 10,
     primaryKeyword: 'marketing agencies in nairobi',
     image: {

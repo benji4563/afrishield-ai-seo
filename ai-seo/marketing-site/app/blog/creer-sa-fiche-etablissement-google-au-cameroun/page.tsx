@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { PostShell, ShortAnswer } from '@/components/blog/PostLayout';
+import { NextStep, PostShell, ShortAnswer } from '@/components/blog/PostLayout';
 import { StructuredData } from '@/components/seo/StructuredData';
 import {
   blogPostingJsonLd,
@@ -132,6 +132,10 @@ export default function Post() {
           rue, comme souvent à Douala et à Yaoundé, Google permet de placer un repère directement
           sur la carte.
         </ShortAnswer>
+
+        <NextStep href="/ai-visibility-check" label="Lancer la vérification gratuite">
+          Votre fiche existe déjà ? Vérifiez si Google et ChatGPT citent votre entreprise.
+        </NextStep>
 
         <EditorialImage
           src={post.image!.src}

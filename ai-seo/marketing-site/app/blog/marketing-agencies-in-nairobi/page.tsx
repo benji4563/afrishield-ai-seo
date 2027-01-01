@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { PostShell, ShortAnswer, Scene } from '@/components/blog/PostLayout';
+import { NextStep, PostShell, ShortAnswer, Scene } from '@/components/blog/PostLayout';
 import { StructuredData } from '@/components/seo/StructuredData';
 import {
   blogPostingJsonLd,
@@ -35,6 +35,7 @@ export const metadata: Metadata = {
 };
 
 const TOC = [
+  { id: 'costs', label: 'Which agency you need, and what it costs' },
   { id: 'one-label', label: 'One label, many different businesses' },
   { id: 'seven-types', label: 'The seven types of marketing agency in Nairobi' },
   { id: 'named-companies', label: 'Marketing companies in Nairobi, by type' },
@@ -62,7 +63,7 @@ const FAQ = [
   },
   {
     q: 'How much do marketing agencies in Nairobi charge?',
-    a: 'There is no single price, because agencies charge for very different work. On the Sortlist Nairobi directory in November 2026, listed minimum budgets ran from about 200 euros to 3,000 euros per project. SEO retainers in Nairobi typically run from KES 40,000 to KES 250,000 a month, and any advertising budget is paid on top of the agency fee, with 16 percent VAT if the agency is VAT-registered.',
+    a: 'It depends on the work. Typical monthly fees before VAT are KES 25,000 to 100,000 for social media, KES 20,000 to 90,000 for managing ads, KES 40,000 to 250,000 for SEO, and KES 60,000 to 150,000 for several online channels together, based on prices Kenyan agencies publish. The advertising budget is paid on top of the agency fee, and VAT-registered agencies add 16 percent.',
   },
   {
     q: 'How do I choose a marketing agency in Nairobi?',
@@ -133,6 +134,77 @@ export default function Post() {
           full-service agency.
         </ShortAnswer>
 
+        <NextStep href="/ai-visibility-check" label="Run the free check">
+          Not sure which type you need? First see whether Google and ChatGPT already name your
+          business.
+        </NextStep>
+
+        <h2 id="costs">Which agency you need, and what it costs in Nairobi</h2>
+
+        <p>
+          Marketing agencies in Nairobi typically charge from about KES 20,000 a month for one basic
+          service to KES 250,000 a month for the most advanced SEO work. Find the row
+          that describes how customers reach you, then compare quotes only within that row.
+        </p>
+
+        <figure>
+          <table>
+            <thead>
+              <tr>
+                <th>How customers find you, or what you need</th>
+                <th>Agency type</th>
+                <th>Typical fee, before VAT</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>They search for it on Google or ask ChatGPT</td>
+                <td>SEO and GEO specialist</td>
+                <td>KES 40,000–250,000 a month</td>
+              </tr>
+              <tr>
+                <td>They discover it while scrolling</td>
+                <td>Social media and content studio</td>
+                <td>KES 25,000–100,000 a month</td>
+              </tr>
+              <tr>
+                <td>You need enquiries this month</td>
+                <td>Performance and paid-media agency</td>
+                <td>KES 20,000–90,000 a month, plus the ad budget</td>
+              </tr>
+              <tr>
+                <td>You run several online channels</td>
+                <td>Digital marketing agency</td>
+                <td>KES 60,000–150,000 a month</td>
+              </tr>
+              <tr>
+                <td>You need a name, logo or packaging</td>
+                <td>Branding studio</td>
+                <td>KES 30,000–250,000, paid once</td>
+              </tr>
+              <tr>
+                <td>You need radio, billboards, press or events</td>
+                <td>Full-service, PR or events agency</td>
+                <td>Quoted per campaign: ask for it in writing</td>
+              </tr>
+            </tbody>
+          </table>
+        </figure>
+
+        <p>
+          The SEO range comes from our review of{' '}
+          <a href="/blog/seo-agency-nairobi-cost">SEO agency prices in Nairobi</a>. The others are the
+          basic and standard ranges in the{' '}
+          <a href="https://nimus.co.ke/blog/digital-marketing-prices-in-kenya" target="_blank" rel="nofollow noopener noreferrer">2026 rate card from Nimus Creatives</a>
+          , read on 1 January 2027. That is one agency&rsquo;s view of the market, not a survey, so we
+          checked it against two published prices:{' '}
+          <a href="https://www.lirickdigitalhub.co.ke/social-media-management-nairobi" target="_blank" rel="nofollow noopener noreferrer">Lirick Digital Hub</a>{' '}
+          lists social media plans from KES 20,000 to KES 55,000 a month, and{' '}
+          <a href="https://www.josephmaina.co.ke/agency/blog/google-ads-cost-kenya-2026" target="_blank" rel="nofollow noopener noreferrer">JM Marketing</a>{' '}
+          puts Google Ads management from around KES 40,000. VAT-registered agencies add 16 percent,
+          and money for ads is always separate.
+        </p>
+
         <EditorialImage
           src={post.image!.src}
           alt={post.image!.alt}
@@ -161,10 +233,7 @@ export default function Post() {
 
         <p>
           This guide sorts Nairobi&rsquo;s marketing agencies by type, shows which job each type
-          does, and gives a short way to match one to your business. Prices are covered in detail
-          in{' '}
-          <a href="/blog/seo-agency-nairobi-cost">what an SEO agency in Nairobi costs, in KES</a>
-          , so they are only summarised here.
+          does, and gives a short way to match one to your business.
         </p>
 
         <h2 id="one-label">One label, many different businesses</h2>

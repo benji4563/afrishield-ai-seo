@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { PostShell, ShortAnswer, Scene } from '@/components/blog/PostLayout';
+import { NextStep, PostShell, ShortAnswer, Scene } from '@/components/blog/PostLayout';
 import { EditorialImage } from '@/components/ui/EditorialImage';
 import { StructuredData } from '@/components/seo/StructuredData';
 import { blogPostingJsonLd, breadcrumbJsonLd, faqPageJsonLd, howToJsonLd } from '@/lib/structured-data';
@@ -168,6 +168,19 @@ export default function Post() {
           actually search.
         </ShortAnswer>
 
+        <NextStep href="/ai-visibility-check" label="Run the free check">
+          Before you compare agencies, see whether Google and ChatGPT already name your business.
+        </NextStep>
+
+        <p>
+          Hiring in Cameroon? Our French guides compare{' '}
+          <a href="/blog/agence-seo-cameroun">SEO agencies in Cameroon</a> and list{' '}
+          <a href="/blog/verifier-agence-web-avant-de-payer-cameroun">
+            what to check before you pay a web agency
+          </a>
+          .
+        </p>
+
         <EditorialImage
           src="/images/blog-top-geo-ai-seo-agencies-africa-2026.jpg"
           alt="Two African business professionals comparing options on a laptop across a table in a meeting."
@@ -277,7 +290,7 @@ export default function Post() {
             <tbody>
               <tr>
                 <td><strong>AfriShield AI</strong></td>
-                <td>Douala &amp; Nairobi</td>
+                <td>Douala, Cameroon</td>
                 <td>Multi-layer GEO, AEO, entity SEO, AI voice agents, RAG</td>
                 <td>B2B, fintech, professional services, cross-border firms</td>
                 <td>Full-stack: entity graphs, syndication, and 24/7 voice agents in one</td>

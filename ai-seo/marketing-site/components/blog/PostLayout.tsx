@@ -64,7 +64,7 @@ export function NextStep({
 
 /**
  * WhatsApp box at the end of posts written for Cameroon (approved by Ben
- * 2026-12-15 and 2026-12-30). The message is pre-filled with the post title so
+ * 2026-12-15 and 2026-12-30) and, since January 2027, Kenya. The message is pre-filled with the post title so
  * we know which article the person read; they send it themselves. Clicks are
  * tracked as whatsapp_click with location `blog_whatsapp_box`.
  */
@@ -207,7 +207,7 @@ export function PostShell({
                 <TableOfContents items={toc} />
               </div>
 
-              <div className="max-w-prose">
+              <div className="min-w-0 max-w-prose">
                 <ShareButtons
                   url={`${SITE_URL}/blog/${post.slug}`}
                   title={post.title}
@@ -228,7 +228,7 @@ export function PostShell({
                   </div>
                 </section>
 
-                {(post.lang === 'fr' || post.market === 'cameroon') && <WhatsAppBox post={post} />}
+                {(post.lang === 'fr' || post.market) && <WhatsAppBox post={post} />}
 
                 <AuthorBio />
                 <RelatedPosts current={post.slug} />
